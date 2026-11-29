@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17607    57
+    ## [1] 17636    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17607
+    ## [1] 17636
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17607
+    ## [1] 17636
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17199
+    ##    17231
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8742                   1079                    258 
+    ##                   8750                   1080                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     3978                     1629                      371 
+    ##                     3978                     1638                      371 
     ##                    Spain              South Korea                  Germany 
     ##                      285                      251                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6803                       480                       362 
+    ##                      6811                       480                       362 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity               Nasopharynx                    Rectum 
@@ -342,24 +342,24 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                       399                       308                       236 
+    ##                       400                       308                       236 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                       186                       143                       142 
-    ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
-    ##                       132                       127                       126 
+    ##          Diet measurement Polycystic ovary syndrome    Response to transplant 
+    ##                       135                       132                       127 
     ## Type II diabetes mellitus 
     ##                       108 
     ## 
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                      1475                      1226                       490 
+    ##                      1468                      1220                       484 
     ##                  6 months                   2 weeks                    1 week 
-    ##                       447                       354                        91 
-    ##                   6 weeks     Recent antibiotic use Recent use of antibiotics 
-    ##                        58                        56                        55 
-    ##  Currently on antibiotics 
-    ##                        53
+    ##                       447                       351                        84 
+    ##  Currently on antibiotics                   6 weeks     Recent antibiotic use 
+    ##                        68                        58                        56 
+    ## Recent use of antibiotics 
+    ##                        55
 
 Proportions instead:
 
@@ -373,57 +373,57 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80500                0.09940                0.02380 
+    ##                0.80500                0.09930                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01320                0.01270                0.00396 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
-    ##                0.00378                0.00304                0.00258 
+    ##                0.00377                0.00304                0.00258 
     ##    Macaca fascicularis 
     ##                0.00221 
     ## 
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                   0.3670                   0.1500                   0.0342 
+    ##                   0.3660                   0.1510                   0.0341 
     ##                    Spain              South Korea                  Germany 
-    ##                   0.0263                   0.0231                   0.0227 
+    ##                   0.0262                   0.0231                   0.0226 
     ##                    Italy                   Canada                  Denmark 
-    ##                   0.0214                   0.0197                   0.0181 
+    ##                   0.0214                   0.0197                   0.0180 
     ##           United Kingdom 
     ##                   0.0156 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62900                   0.04440                   0.03350 
+    ##                   0.62900                   0.04430                   0.03340 
     ## Subgingival dental plaque                     Colon                    Caecum 
-    ##                   0.01540                   0.00934                   0.00915 
+    ##                   0.01540                   0.00933                   0.00914 
     ##               Oral cavity               Nasopharynx                    Rectum 
-    ##                   0.00795                   0.00786                   0.00777 
+    ##                   0.00794                   0.00785                   0.00776 
     ##                     Mouth 
-    ##                   0.00712 
+    ##                   0.00711 
     ## 
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                    0.0375                    0.0290                    0.0222 
+    ##                    0.0375                    0.0289                    0.0222 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                    0.0175                    0.0134                    0.0133 
-    ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
-    ##                    0.0124                    0.0119                    0.0118 
+    ##          Diet measurement Polycystic ovary syndrome    Response to transplant 
+    ##                    0.0127                    0.0124                    0.0119 
     ## Type II diabetes mellitus 
-    ##                    0.0102 
+    ##                    0.0101 
     ## 
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.3000                    0.2490                    0.0997 
+    ##                    0.2980                    0.2480                    0.0982 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0910                    0.0720                    0.0185 
-    ##                   6 weeks     Recent antibiotic use Recent use of antibiotics 
-    ##                    0.0118                    0.0114                    0.0112 
-    ##  Currently on antibiotics 
-    ##                    0.0108
+    ##                    0.0907                    0.0712                    0.0170 
+    ##  Currently on antibiotics                   6 weeks     Recent antibiotic use 
+    ##                    0.0138                    0.0118                    0.0114 
+    ## Recent use of antibiotics 
+    ##                    0.0112
 
 Sample size:
 
@@ -434,13 +434,13 @@ ssize
 ```
 
     ##         Group 0 sample size Group 1 sample size
-    ## Min.                 0.0000             1.00000
-    ## 1st Qu.             12.0000            10.00000
-    ## Median              25.0000            22.00000
-    ## Mean               341.8561            68.11306
-    ## 3rd Qu.             54.0000            43.00000
-    ## Max.            308633.0000         10413.00000
-    ## NA's              2130.0000          2112.00000
+    ## Min.                  0.000             1.00000
+    ## 1st Qu.              12.000            10.00000
+    ## Median               25.000            22.00000
+    ## Mean                341.562            67.99435
+    ## 3rd Qu.              53.250            43.00000
+    ## Max.             308633.000         10413.00000
+    ## NA's               2139.000          2112.00000
 
 ### Lab analysis
 
@@ -457,25 +457,25 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8502       1872         93         79         13          5 
+    ##       8518       1871         93         79         13          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      3976      2255       419       260       214       202       160        93 
+    ##      3983      2264       419       260       214       202       160        93 
     ##  23456789        56 
     ##        90        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  8932                                   408 
+    ##                                  8948                                   408 
     ##                              Roche454                               RT-qPCR 
     ##                                   374                                   142 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                                   100                                   100 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                                    61                                    41 
+    ##                                    61                                    40 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
     ##                                    31                                    31
 
@@ -491,25 +491,25 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##   0.805000   0.177000   0.008800   0.007480   0.001230   0.000473 
+    ##   0.805000   0.177000   0.008790   0.007470   0.001230   0.000473 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##   0.50000   0.28400   0.05270   0.03270   0.02690   0.02540   0.02010   0.01170 
+    ##   0.50000   0.28400   0.05260   0.03260   0.02690   0.02540   0.02010   0.01170 
     ##  23456789        56 
-    ##   0.01130   0.00793 
+    ##   0.01130   0.00791 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86200                               0.03940 
+    ##                               0.86200                               0.03930 
     ##                              Roche454                               RT-qPCR 
-    ##                               0.03610                               0.01370 
+    ##                               0.03600                               0.01370 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
-    ##                               0.00965                               0.00965 
+    ##                               0.00964                               0.00964 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                               0.00589                               0.00396 
+    ##                               0.00588                               0.00386 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
     ##                               0.00299                               0.00299
 
@@ -629,8 +629,8 @@ apply(exps[,div.cols], 2, table)
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1176   683     383             100      727
-    ## increased     92     892   517     257              81      553
-    ## unchanged    451    3403  1752    1376             363     1737
+    ## increased     92     892   517     258              81      554
+    ## unchanged    451    3404  1754    1376             363     1737
 
 Correspondence of Shannon diversity and Richness:
 
@@ -812,6 +812,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Diabetes mellitus                                                 0         1
     ## Diarrhea                                                          3         4
     ## Diet measurement                                                  1         0
+    ## Disease staging                                                   0         1
     ## Esophageal squamous cell carcinoma                                1         0
     ## Estradiol measurement                                             1         2
     ## Fasting                                                           0         1
@@ -1003,7 +1004,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Diffuse large B-cell lymphoma                                     9
     ## Down syndrome                                                    11
     ## Eczema                                                           10
-    ## Endometriosis                                                    37
+    ## Endometriosis                                                    33
     ## Environmental exposure measurement                                4
     ## Environmental factor                                             22
     ## Esophageal adenocarcinoma                                         4
@@ -1027,7 +1028,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Response to immunochemotherapy                                    3
     ## Response to opioid                                                2
     ## Response to stress                                               12
-    ## Sampling site                                                     7
+    ## Sampling site                                                     9
     ## Simian immunodeficiency virus infection                           9
     ## Sleep duration                                                    2
     ## Small for gestational age                                         6
@@ -1057,6 +1058,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Diabetes mellitus                                                 9
     ## Diarrhea                                                         15
     ## Diet measurement                                                 60
+    ## Disease staging                                                   4
     ## Esophageal squamous cell carcinoma                                5
     ## Estradiol measurement                                             2
     ## Fasting                                                           4
@@ -1067,7 +1069,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Infant                                                            4
     ## Liver enzyme measurement                                          5
     ## Major depressive disorder                                         9
-    ## Menopause                                                         5
+    ## Menopause                                                         4
     ## Multiple myeloma                                                  0
     ## Myocardial infarction                                             8
     ## Obese body mass index status                                      2
@@ -1254,7 +1256,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diffuse large B-cell lymphoma                                 0.000     0.180
     ## Down syndrome                                                 0.000     0.150
     ## Eczema                                                        0.000     0.170
-    ## Endometriosis                                                 0.067     0.110
+    ## Endometriosis                                                 0.073     0.120
     ## Environmental exposure measurement                            0.250     0.420
     ## Environmental factor                                          0.210     0.150
     ## Esophageal adenocarcinoma                                     0.000     0.330
@@ -1278,7 +1280,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Response to immunochemotherapy                                0.430     0.140
     ## Response to opioid                                            0.500     0.170
     ## Response to stress                                            0.140     0.000
-    ## Sampling site                                                 0.270     0.091
+    ## Sampling site                                                 0.230     0.077
     ## Simian immunodeficiency virus infection                       0.000     0.180
     ## Sleep duration                                                0.500     0.170
     ## Small for gestational age                                     0.000     0.250
@@ -1308,6 +1310,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diabetes mellitus                                             0.000     0.100
     ## Diarrhea                                                      0.140     0.180
     ## Diet measurement                                              0.016     0.000
+    ## Disease staging                                               0.000     0.200
     ## Esophageal squamous cell carcinoma                            0.170     0.000
     ## Estradiol measurement                                         0.200     0.400
     ## Fasting                                                       0.000     0.200
@@ -1318,7 +1321,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Infant                                                        0.200     0.000
     ## Liver enzyme measurement                                      0.000     0.170
     ## Major depressive disorder                                     0.000     0.100
-    ## Menopause                                                     0.200     0.300
+    ## Menopause                                                     0.220     0.330
     ## Multiple myeloma                                              0.400     0.600
     ## Myocardial infarction                                         0.091     0.180
     ## Obese body mass index status                                  0.200     0.400
@@ -1499,7 +1502,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diffuse large B-cell lymphoma                                 0.820
     ## Down syndrome                                                 0.850
     ## Eczema                                                        0.830
-    ## Endometriosis                                                 0.820
+    ## Endometriosis                                                 0.800
     ## Environmental exposure measurement                            0.330
     ## Environmental factor                                          0.650
     ## Esophageal adenocarcinoma                                     0.670
@@ -1523,7 +1526,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Response to immunochemotherapy                                0.430
     ## Response to opioid                                            0.330
     ## Response to stress                                            0.860
-    ## Sampling site                                                 0.640
+    ## Sampling site                                                 0.690
     ## Simian immunodeficiency virus infection                       0.820
     ## Sleep duration                                                0.330
     ## Small for gestational age                                     0.750
@@ -1553,6 +1556,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diabetes mellitus                                             0.900
     ## Diarrhea                                                      0.680
     ## Diet measurement                                              0.980
+    ## Disease staging                                               0.800
     ## Esophageal squamous cell carcinoma                            0.830
     ## Estradiol measurement                                         0.400
     ## Fasting                                                       0.800
@@ -1563,7 +1567,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Infant                                                        0.800
     ## Liver enzyme measurement                                      0.830
     ## Major depressive disorder                                     0.900
-    ## Menopause                                                     0.500
+    ## Menopause                                                     0.440
     ## Multiple myeloma                                              0.000
     ## Myocardial infarction                                         0.730
     ## Obese body mass index status                                  0.400
@@ -2283,7 +2287,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 433       748      2033
+    ## Feces                                                 433       748      2032
     ## Vagina                                                 61        14        89
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2609,7 +2613,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8683
+    ## [1] 8685
 
 Development of unique microbes captured over time:
 
@@ -2666,7 +2670,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.991   9.000 467.000
+    ##   1.000   2.000   4.000   7.983   9.000 467.000
 
 ``` r
 
@@ -2681,7 +2685,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 7993
+    ## [1] 8006
 
 ### Microbe co-occurrence
 
@@ -2715,15 +2719,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1850               1270               1141               1109 
+    ##               1851               1270               1141               1109 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1090               1085                937                931 
+    ##               1091               1085                939                932 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                897                895                799                780 
+    ##                897                895                799                779 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                651                645                617                605 
-    ##        Veillonella Mediterraneibacter        Collinsella       Anaerostipes 
-    ##                587                557                555                537
+    ##                651                647                616                605 
+    ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
+    ##                587                557                556                538
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2762,15 +2766,15 @@ top20.up
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                936                654                594                391 
+    ##                937                654                594                391 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                669                491                391                304 
+    ##                670                491                393                304 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                475                411                498                404 
+    ##                475                411                498                403 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                406                297                267                212 
-    ##        Veillonella Mediterraneibacter        Collinsella       Anaerostipes 
-    ##                367                285                275                234
+    ##                406                297                266                212 
+    ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
+    ##                367                277                284                235
 
 ``` r
 
@@ -2786,13 +2790,13 @@ top20.down
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                907                608                542                712 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                413                588                541                621 
+    ##                413                588                541                622 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
     ##                416                478                299                373 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                241                342                344                387 
-    ##        Veillonella Mediterraneibacter        Collinsella       Anaerostipes 
-    ##                217                265                274                297
+    ##                241                344                344                387 
+    ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
+    ##                217                274                265                297
 
 Plot the heatmap
 
