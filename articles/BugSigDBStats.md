@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17653    57
+    ## [1] 17659    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17653
+    ## [1] 17659
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17653
+    ## [1] 17659
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -133,12 +133,18 @@ dat[,"Curated date"] <- as.character(lubridate::dmy(dat[,"Curated date"]))
 plotProgressOverTime(dat)
 ```
 
+    ## Warning in rbind(cdbm, cpbm): number of columns of result is not a multiple of
+    ## vector length (arg 2)
+
 ![](BugSigDBStats_files/figure-html/unnamed-chunk-4-1.png)
 
 ``` r
 
 plotProgressOverTime(dat, diff = TRUE)
 ```
+
+    ## Warning in rbind(cdbm, cpbm): number of columns of result is not a multiple of
+    ## vector length (arg 2)
 
 ![](BugSigDBStats_files/figure-html/unnamed-chunk-4-2.png)
 
@@ -161,7 +167,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17248
+    ##    17254
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -309,7 +315,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8764                   1078                    258 
+    ##                   8768                   1078                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -324,14 +330,14 @@ sub.tab
     ##                    Spain              South Korea                  Germany 
     ##                      285                      251                      246 
     ##                    Italy                   Canada                  Denmark 
-    ##                      232                      214                      196 
+    ##                      232                      218                      196 
     ##           United Kingdom 
     ##                      169 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6817                       481                       363 
+    ##                      6817                       481                       367 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -356,8 +362,8 @@ sub.tab
     ##                      1469                      1221                       484 
     ##                  6 months                   2 weeks                    1 week 
     ##                       448                       354                        92 
-    ##  Currently on antibiotics                   6 weeks     Recent antibiotic use 
-    ##                        70                        58                        56 
+    ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
+    ##                        70                        60                        58 
     ## Recent use of antibiotics 
     ##                        55
 
@@ -373,13 +379,13 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80500                0.09910                0.02370 
+    ##                0.80500                0.09900                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01310                0.01270                0.00395 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                0.00377                0.00303                0.00257 
     ##    Macaca fascicularis 
-    ##                0.00221 
+    ##                0.00220 
     ## 
     ## $`Location of subjects`
     ## 
@@ -388,16 +394,16 @@ sub.tab
     ##                    Spain              South Korea                  Germany 
     ##                   0.0262                   0.0231                   0.0226 
     ##                    Italy                   Canada                  Denmark 
-    ##                   0.0213                   0.0197                   0.0180 
+    ##                   0.0213                   0.0200                   0.0180 
     ##           United Kingdom 
     ##                   0.0155 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62900                   0.04440                   0.03350 
+    ##                   0.62900                   0.04430                   0.03380 
     ## Subgingival dental plaque                     Colon                    Caecum 
-    ##                   0.01540                   0.00932                   0.00913 
+    ##                   0.01540                   0.00931                   0.00913 
     ##               Oral cavity                    Rectum               Nasopharynx 
     ##                   0.00793                   0.00793                   0.00784 
     ##                     Mouth 
@@ -417,11 +423,11 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.2980                    0.2470                    0.0981 
+    ##                    0.2970                    0.2470                    0.0980 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0908                    0.0717                    0.0186 
-    ##  Currently on antibiotics                   6 weeks     Recent antibiotic use 
-    ##                    0.0142                    0.0118                    0.0113 
+    ##                    0.0907                    0.0717                    0.0186 
+    ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
+    ##                    0.0142                    0.0121                    0.0117 
     ## Recent use of antibiotics 
     ##                    0.0111
 
@@ -437,10 +443,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               341.2358            68.10886
+    ## Mean               341.2005            68.10178
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2125.0000          2110.00000
+    ## NA's              2128.0000          2113.00000
 
 ### Lab analysis
 
@@ -457,19 +463,19 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8525       1878         93         79         13          5 
+    ##       8529       1878         93         79         13          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      3988      2269       419       260       214       202       160        93 
+    ##      3988      2273       419       260       214       202       160        93 
     ##  23456789        56 
     ##        90        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  8964                                   408 
+    ##                                  8968                                   408 
     ##                              Roche454                               RT-qPCR 
     ##                                   374                                   142 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -491,12 +497,12 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##   0.805000   0.177000   0.008780   0.007460   0.001230   0.000472 
+    ##   0.805000   0.177000   0.008780   0.007450   0.001230   0.000472 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##    0.5000    0.2850    0.0526    0.0326    0.0269    0.0253    0.0201    0.0117 
+    ##    0.5000    0.2850    0.0525    0.0326    0.0268    0.0253    0.0201    0.0117 
     ##  23456789        56 
     ##    0.0113    0.0079 
     ## 
@@ -629,7 +635,7 @@ apply(exps[,div.cols], 2, table)
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1177   681     384             100      728
-    ## increased     90     891   512     256              78      553
+    ## increased     90     894   512     256              78      555
     ## unchanged    449    3422  1773    1376             378     1737
 
 Correspondence of Shannon diversity and Richness:
@@ -642,7 +648,7 @@ table(exps$Shannon, exps$Richness)
     ##            
     ##             decreased increased unchanged
     ##   decreased       396        21        92
-    ##   increased        15       273        85
+    ##   increased        15       275        85
     ##   unchanged       173       137      1413
 
 Conditions with consistently increased or decreased alpha diversity:
@@ -1004,7 +1010,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Diffuse large B-cell lymphoma                                     9
     ## Down syndrome                                                    11
     ## Eczema                                                           10
-    ## Endometriosis                                                    33
+    ## Endometriosis                                                    29
     ## Environmental exposure measurement                                4
     ## Environmental factor                                             22
     ## Esophageal adenocarcinoma                                         4
@@ -1256,7 +1262,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diffuse large B-cell lymphoma                                 0.000     0.180
     ## Down syndrome                                                 0.000     0.150
     ## Eczema                                                        0.000     0.170
-    ## Endometriosis                                                 0.073     0.120
+    ## Endometriosis                                                 0.081     0.140
     ## Environmental exposure measurement                            0.250     0.420
     ## Environmental factor                                          0.210     0.150
     ## Esophageal adenocarcinoma                                     0.000     0.330
@@ -1502,7 +1508,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diffuse large B-cell lymphoma                                 0.820
     ## Down syndrome                                                 0.850
     ## Eczema                                                        0.830
-    ## Endometriosis                                                 0.800
+    ## Endometriosis                                                 0.780
     ## Environmental exposure measurement                            0.330
     ## Environmental factor                                          0.650
     ## Esophageal adenocarcinoma                                     0.670
@@ -2288,7 +2294,7 @@ tabDiv(exps, "Shannon", "Body site")
 
     ##                                                 increased decreased unchanged
     ## Feces                                                 432       749      2048
-    ## Vagina                                                 61        14        89
+    ## Vagina                                                 62        14        89
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
     ## Uterine cervix                                         15         1        29
@@ -2315,6 +2321,7 @@ tabDiv(exps, "Shannon", "Body site")
     ## Colorectal mucosa                                       0         4        26
     ## Colorectum                                              4         0         1
     ## Lung                                                    4         8        14
+    ## Nasopharynx                                            10         6        40
     ## Semen                                                   0         4         3
     ## Throat                                                  0         4        11
     ## Ascending colon,Colorectal mucosa,Sigmoid colon         3         0         2
@@ -2336,7 +2343,6 @@ tabDiv(exps, "Shannon", "Body site")
     ## Forelimb skin                                           2         0         4
     ## Milk                                                    2         4        22
     ## Mouth                                                   8        10        30
-    ## Nasopharynx                                             8         6        40
     ## Oropharynx                                              1         3         5
     ## Pancreas                                                0         2         4
     ## Rectum                                                  4         6        35
@@ -2382,7 +2388,7 @@ tabDiv(exps, "Shannon", "Body site", perc = TRUE)
 
     ##                                                 increased decreased unchanged
     ## Feces                                               0.130     0.230     0.630
-    ## Vagina                                              0.370     0.085     0.540
+    ## Vagina                                              0.380     0.085     0.540
     ## Posterior fornix of vagina                          0.560     0.062     0.380
     ## Sputum                                              0.130     0.430     0.430
     ## Uterine cervix                                      0.330     0.022     0.640
@@ -2409,6 +2415,7 @@ tabDiv(exps, "Shannon", "Body site", perc = TRUE)
     ## Colorectal mucosa                                   0.000     0.130     0.870
     ## Colorectum                                          0.800     0.000     0.200
     ## Lung                                                0.150     0.310     0.540
+    ## Nasopharynx                                         0.180     0.110     0.710
     ## Semen                                               0.000     0.570     0.430
     ## Throat                                              0.000     0.270     0.730
     ## Ascending colon,Colorectal mucosa,Sigmoid colon     0.600     0.000     0.400
@@ -2430,7 +2437,6 @@ tabDiv(exps, "Shannon", "Body site", perc = TRUE)
     ## Forelimb skin                                       0.330     0.000     0.670
     ## Milk                                                0.071     0.140     0.790
     ## Mouth                                               0.170     0.210     0.620
-    ## Nasopharynx                                         0.150     0.110     0.740
     ## Oropharynx                                          0.110     0.330     0.560
     ## Pancreas                                            0.000     0.330     0.670
     ## Rectum                                              0.089     0.130     0.780
@@ -2497,6 +2503,7 @@ tabDiv(exps, "Richness", "Body site")
     ## Ascending colon                      3         0         6
     ## Colon                               10         7        19
     ## Colostrum                            3         0         2
+    ## Nasopharynx                         12         9        26
     ## Small intestine                      1         4         0
     ## Vaginal fluid                        4         1         2
     ## Anal canal                           0         2         8
@@ -2517,7 +2524,6 @@ tabDiv(exps, "Richness", "Body site")
     ## feces                                1         2         4
     ## Intestine                            2         1        16
     ## Meconium                             3         4        11
-    ## Nasopharynx                         10         9        26
     ## Saliva                              29        30       113
     ## Vagina,Uterine cervix                1         0        11
     ## Blood plasma                         0         0         7
@@ -2561,6 +2567,7 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## Ascending colon                  0.330     0.000      0.67
     ## Colon                            0.280     0.190      0.53
     ## Colostrum                        0.600     0.000      0.40
+    ## Nasopharynx                      0.260     0.190      0.55
     ## Small intestine                  0.200     0.800      0.00
     ## Vaginal fluid                    0.570     0.140      0.29
     ## Anal canal                       0.000     0.200      0.80
@@ -2581,7 +2588,6 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## feces                            0.140     0.290      0.57
     ## Intestine                        0.110     0.053      0.84
     ## Meconium                         0.170     0.220      0.61
-    ## Nasopharynx                      0.220     0.200      0.58
     ## Saliva                           0.170     0.170      0.66
     ## Vagina,Uterine cervix            0.083     0.000      0.92
     ## Blood plasma                     0.000     0.000      1.00
@@ -2685,7 +2691,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8012
+    ## [1] 8014
 
 ### Microbe co-occurrence
 
