@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17659    57
+    ## [1] 17655    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2439
+    ## [1] 2437
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17659
+    ## [1] 17655
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17659
+    ## [1] 17655
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -167,7 +167,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17254
+    ##    17249
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -315,7 +315,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8768                   1078                    258 
+    ##                   8767                   1078                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -326,7 +326,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     3982                     1640                      375 
+    ##                     3982                     1641                      375 
     ##                    Spain              South Korea                  Germany 
     ##                      285                      251                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -337,7 +337,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6817                       481                       367 
+    ##                      6817                       481                       366 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -401,7 +401,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62900                   0.04430                   0.03380 
+    ##                   0.62900                   0.04440                   0.03370 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                   0.01540                   0.00931                   0.00913 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -443,7 +443,7 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               341.2005            68.10178
+    ## Mean               341.2372            68.10327
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
     ## NA's              2128.0000          2113.00000
@@ -468,16 +468,16 @@ lab.tab
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      3988      2273       419       260       214       202       160        93 
+    ##      3988      2274       418       260       214       202       160        93 
     ##  23456789        56 
     ##        90        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  8968                                   408 
+    ##                                  8969                                   408 
     ##                              Roche454                               RT-qPCR 
-    ##                                   374                                   142 
+    ##                                   373                                   142 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                                   100                                   100 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
@@ -502,7 +502,7 @@ lab.tab
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##    0.5000    0.2850    0.0525    0.0326    0.0268    0.0253    0.0201    0.0117 
+    ##    0.5000    0.2850    0.0524    0.0326    0.0268    0.0253    0.0201    0.0117 
     ##  23456789        56 
     ##    0.0113    0.0079 
     ## 
@@ -511,7 +511,7 @@ lab.tab
     ##                              Illumina                           Ion Torrent 
     ##                               0.86300                               0.03930 
     ##                              Roche454                               RT-qPCR 
-    ##                               0.03600                               0.01370 
+    ##                               0.03590                               0.01370 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                               0.00962                               0.00962 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
@@ -634,7 +634,7 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1177   681     384             100      728
+    ## decreased    105    1178   681     384             100      729
     ## increased     90     894   512     256              78      555
     ## unchanged    449    3422  1773    1376             378     1737
 
@@ -647,7 +647,7 @@ table(exps$Shannon, exps$Richness)
 
     ##            
     ##             decreased increased unchanged
-    ##   decreased       396        21        92
+    ##   decreased       397        21        92
     ##   increased        15       275        85
     ##   unchanged       173       137      1413
 
@@ -670,9 +670,9 @@ tabDiv(exps, "Shannon", "Condition")
     ## Human papilloma virus infection                                  13         1
     ## Non-alcoholic fatty liver disease                                 6        18
     ## Cervical cancer                                                  12         1
+    ## HIV infection                                                     4        15
     ## COVID-19                                                         16        26
     ## Crohn's disease                                                   0        10
-    ## HIV infection                                                     4        14
     ## Lung cancer                                                       2        12
     ## Multiple sclerosis                                                2        12
     ## Systemic inflammatory response syndrome                           5        15
@@ -916,9 +916,9 @@ tabDiv(exps, "Shannon", "Condition")
     ## Human papilloma virus infection                                  38
     ## Non-alcoholic fatty liver disease                                23
     ## Cervical cancer                                                  16
+    ## HIV infection                                                    36
     ## COVID-19                                                         50
     ## Crohn's disease                                                   8
-    ## HIV infection                                                    36
     ## Lung cancer                                                      10
     ## Multiple sclerosis                                               32
     ## Systemic inflammatory response syndrome                           4
@@ -1168,9 +1168,9 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Human papilloma virus infection                               0.250     0.019
     ## Non-alcoholic fatty liver disease                             0.130     0.380
     ## Cervical cancer                                               0.410     0.034
+    ## HIV infection                                                 0.073     0.270
     ## COVID-19                                                      0.170     0.280
     ## Crohn's disease                                               0.000     0.560
-    ## HIV infection                                                 0.074     0.260
     ## Lung cancer                                                   0.083     0.500
     ## Multiple sclerosis                                            0.043     0.260
     ## Systemic inflammatory response syndrome                       0.210     0.620
@@ -1414,9 +1414,9 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Human papilloma virus infection                               0.730
     ## Non-alcoholic fatty liver disease                             0.490
     ## Cervical cancer                                               0.550
+    ## HIV infection                                                 0.650
     ## COVID-19                                                      0.540
     ## Crohn's disease                                               0.440
-    ## HIV infection                                                 0.670
     ## Lung cancer                                                   0.420
     ## Multiple sclerosis                                            0.700
     ## Systemic inflammatory response syndrome                       0.170
@@ -1658,8 +1658,8 @@ tabDiv(exps, "Richness", "Condition")
     ## Pulmonary tuberculosis                                            5        22
     ## Diet                                                              6        20
     ## Helminthiasis                                                    13         0
+    ## HIV infection                                                     5        18
     ## Periodontitis                                                    16         3
-    ## HIV infection                                                     5        17
     ## Multiple sclerosis                                                2        14
     ## Polycystic ovary syndrome                                         9        18
     ## Age                                                              13         5
@@ -1814,8 +1814,8 @@ tabDiv(exps, "Richness", "Condition")
     ## Pulmonary tuberculosis                                           12
     ## Diet                                                             34
     ## Helminthiasis                                                     0
-    ## Periodontitis                                                    24
     ## HIV infection                                                    17
+    ## Periodontitis                                                    24
     ## Multiple sclerosis                                               29
     ## Polycystic ovary syndrome                                        19
     ## Age                                                               3
@@ -1976,8 +1976,8 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Pulmonary tuberculosis                                        0.130     0.560
     ## Diet                                                          0.100     0.330
     ## Helminthiasis                                                 1.000     0.000
+    ## HIV infection                                                 0.120     0.450
     ## Periodontitis                                                 0.370     0.070
-    ## HIV infection                                                 0.130     0.440
     ## Multiple sclerosis                                            0.044     0.310
     ## Polycystic ovary syndrome                                     0.200     0.390
     ## Age                                                           0.620     0.240
@@ -2132,8 +2132,8 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Pulmonary tuberculosis                                         0.31
     ## Diet                                                           0.57
     ## Helminthiasis                                                  0.00
+    ## HIV infection                                                  0.42
     ## Periodontitis                                                  0.56
-    ## HIV infection                                                  0.44
     ## Multiple sclerosis                                             0.64
     ## Polycystic ovary syndrome                                      0.41
     ## Age                                                            0.14
@@ -2293,7 +2293,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       749      2048
+    ## Feces                                                 432       750      2048
     ## Vagina                                                 62        14        89
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2481,7 +2481,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              282       459      1045
+    ## Feces                              282       460      1045
     ## Sputum                               0        12        11
     ## Vagina                              20         8        31
     ## Posterior fornix of vagina          12         1         3
@@ -2545,7 +2545,7 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                            0.160     0.260      0.59
+    ## Feces                            0.160     0.260      0.58
     ## Sputum                           0.000     0.520      0.48
     ## Vagina                           0.340     0.140      0.53
     ## Posterior fornix of vagina       0.750     0.062      0.19
@@ -2676,7 +2676,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.982   9.000 467.000
+    ##   1.000   2.000   4.000   7.984   9.000 467.000
 
 ``` r
 
@@ -2725,9 +2725,9 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1852               1269               1142               1109 
+    ##               1852               1268               1142               1108 
     ##      Streptococcus            Blautia          Roseburia       Ruminococcus 
-    ##               1091               1085                939                938 
+    ##               1091               1085                938                938 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
     ##                902                896                801                784 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
@@ -2794,9 +2794,9 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                908                606                542                712 
+    ##                908                605                542                711 
     ##      Streptococcus            Blautia          Roseburia       Ruminococcus 
-    ##                413                589                628                540 
+    ##                413                589                627                540 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
     ##                418                478                301                375 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
