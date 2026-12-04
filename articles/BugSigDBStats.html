@@ -53,7 +53,7 @@
 
       <h1></h1>
             
-            <h4 data-toc-skip class="date">December 3, 2026</h4>
+            <h4 data-toc-skip class="date">December 4, 2026</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/waldronlab/BugSigDBStats/blob/main/vignettes/BugSigDBStats.Rmd" class="external-link"><code>vignettes/BugSigDBStats.Rmd</code></a></small>
       <div class="d-none name"><code>BugSigDBStats.Rmd</code></div>
@@ -77,7 +77,7 @@
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">full.dat</span> <span class="op">&lt;-</span> <span class="fu">bugsigdbr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/importBugSigDB.html" class="external-link">importBugSigDB</a></span><span class="op">(</span>version <span class="op">=</span> <span class="st">"devel"</span>, cache <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17655    57</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17656    57</span></span></code></pre>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/colnames.html" class="external-link">colnames</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##  [1] "BSDB ID"                    "Study"                     </span></span>
@@ -125,7 +125,7 @@
 <pre><code><span><span class="co">## [1] 2437</span></span></code></pre>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17655</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17656</span></span></code></pre>
 <div class="section level3">
 <h3 id="publication-date-of-the-curated-papers">Publication date of the curated papers:<a class="anchor" aria-label="anchor" href="#publication-date-of-the-curated-papers"></a>
 </h3>
@@ -146,7 +146,7 @@
 <span><span class="va">ind2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">[[</span><span class="st">"NCBI Taxonomy IDs"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span> <span class="op">&gt;</span> <span class="fl">0</span></span>
 <span><span class="va">dat</span> <span class="op">&lt;-</span> <span class="va">full.dat</span><span class="op">[</span><span class="va">ind1</span> <span class="op">&amp;</span> <span class="va">ind2</span>,<span class="op">]</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17655</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17656</span></span></code></pre>
 <p>Papers containing only empty UP and DOWN signatures (under
 curation?):</p>
 <div class="sourceCode" id="cb15"><pre class="downlit sourceCode r">
@@ -192,7 +192,7 @@ excluded:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Revision contributions per editor"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-ac96cb3ee4656e2e9ec3" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-ac96cb3ee4656e2e9ec3">{"x":{"filter":"none","vertical":false,"caption":"<caption>Revision contributions per editor<\/caption>","data":[["Abimbola-beep","Adanwa","Addanma","Adeoyo","Adi13","Adwan","AishaZulkifl","Akotosheila","Akritishakya","Amara","Amara-Chikaodili","AminaShakoor","AmyUchay","Annabelcute","Apekshya","Ardeybisi","Assel","Balogun","Barakat","Blessing","Brian","Bridget","BSpac126","Cateline","Chisom","Chiwendeee","Chloe 256","Cyberian","Danyab56","Darma","Diva","Ebere","Eniola","Esther-anierobi","FaithAlexander","Faithekowa","Fortunehechi","Grace","Graycepaul","Greatman","GUtong","Hamza","Haoyanzh","Ifyohondu","IsaacImitini","Itsjessyrosy","JimFlashy","Johnpaul","Joju","Joseline","Kadeniyi","Karen254.","Kaycee","Kimbrene","Ksiddiqui","Levitest","LiliGC","Linda","Lindy","LIZ254-AI","Manuela","MaryAgekameh","Maryemzaki","Mojisayo","Mukesh","Munaa","Nekembe","Nice25","Nnadichioma","Obiomanwafor136-","Ojotuleonalo","Oluwabunmi","Olybeke","Ombati","Oriade-designs","Paavni","Patience","Peter03","PreciousMike","Prof-Ace","Raihanat","Riyalakshmi40","Rukaya-lab","Shahanas","Shaukat","Sinmisoluwa","Sneha6003","Snehhumann","Snezana","Som252","Sproff","Spykelionel","Susan","Tayk26","Temi","Temitayo","Testuser","TheodoraBugsigDB","Toyosiolann","Tumi","Uchechukwu","Uyokeeswaran","Uzy-tessy","Valentina","Vandana","Winnie","Xiangyro","Yu","Yuvashree","Z.uk.a","Adedo9885","Adeitan","An05hka","Appleeyes","Asoler2004","Asonye-Chiedu","Belinda","Blessedkemi1","BLESSING123","Busayo","Busiwa","Chioma","D-coder111","Daberechi","Daniel","Deborah","Dorcas-od","EGO","Ehi","Ellajessica","Emi","Emma","Fw4444","Glorious","Hannah","Idiat","Ikehdarlington","Iman-Ngwepe","Isreal-devs","KathyWaldron","Kelvin","Khadeeejah","KwennB","Kyaw","Leenaa","Manisha28","ModinatG","Munachi","Nathcynthia","Nehasharma","Nkiruka","Nones","Ozioma-Micah","PraiseAgbetuyi","Presh27","Razlak01","Rosebudola","Rozalindahh","Sahilnyk","Saima","Saima-Younis","Thatcher","Thelee98","Tino","Titas","ToluwalaseA","UjuSophy","Vanisha1606","Wendy640","Yopa","Zheeburg","Aananditaa","Abiola-Salako","Adenike Awotunde","Agatha","AishatBolarinwa","Allan","Arnold","Astromimi","Birtukan","Boadiwaa","Bolanle","Chikamso","Chrisawoke","Chumzine","Ejiro","EmmanuellaEkuri","Fiyin","Flo","Francisca","Gina","Inisimeon","Jamesonyebuchi","Jannyblinks","Jay","Jesulolufemi","JoyceQ","Junie","Kahvecirem","Karima","Latifatakin","Lorakasselman","Magiarratano","Martha","Marvel","Mcarlson","Monsurat","Montana-A","N3n3h","Nadia","Ndruscilla","Nityasinghal","Nwajei","Oladoye","Oma131","Poornima","Praiseiyanuoluwa","Princess","ShadeAkinremi","Tihabwangye","Ufuoma","Uhabiba14","Ureh","UtibeIta","Victoradesamuel","Wendeeeee","Whatismunadoing","Zayy","Alina.mansur19","Amaanarif","Ameenatoloko","Blegodwin","Eberechi","Emilyahebwa1","Eve10111","Fatima Aruna","Imaspecial","JamiuDRx","Juliet.Ihuoma","Muqtadirat","Nancywrites","Nawal","Prolific","Reddicx","Rukky","Samreen-19","Adenike Oladimeji-Kasumu","Aishat","Doluwapelumi","Hodan","Jg","KathleenM","Keamy","Nithya","Pamela","Phunmy.J","RidwanAdebosin","SheikhAlMamun","Barrakat","Jacob","Kristin.abraham","LGeistlinger","Mariposa","Nina","Olyaura","Salamat","Sophy","Suwaiba","Idarami","Jolamdorcas","Mautin","Mmarin","Rimsha","Shiber256","Tolulopeo","Adiba","Aleru002","Aqc576444","Deborah-Fabusuyi","Dupe","Ifeanyisam","InimfonD","OdigiriGreat","Taofeecoh","Agatha.C","Babibugsigdb","Cynthia","Hudazaan","Iram","Joyessa","Mercy","Miss","Omojokunoluwatomisin","Sharmilac","AaishahM","AlishaM","Ecsharp","Jacquelynshevin","Kavyaayala","Kwekuamoo","MILANR","PreciousChijioke","Yjung24","EniolaAde","Jayybb","Temmie","Andre","Montana-D","Samara.Khan","Idiaru","Juliet","Conwauzor","Deacme","Ebube","Madhubani","Shakirah","Welile","Ayibatari","Fcuevas3","Itslanapark","Davvve","Kehindeolukosi","Fadimatou","Joan","Joiejoie","Raphael","Chinelsy","Jeshudy","Mary","Tislam","YokoC","Kaluifeanyi101","ConfidenceC","Svetlana","Rahila","Chloe","Nuerteye","Shulamite","Ese","Firdaws","Merit","Olanma.o","Victoria","Aiyshaaaa","Anne-mariesharp","Lwaldron","Blessdamy","Sally","Fatima","LightAmadi","Scholastica","MyleeeA","Chyono2","ChiomaBlessing","KateRasheed","Aleru","Folakunmi","Atrayees","Peace","Fiddyhamma","Tosin","Claregrieve1"],[1,1,2,2,7,1,3,2,1,2,9,17,4,1,4,2,2,4,2,1,2,3,3,8,2,1,10,4,5,8,4,2,4,10,20,36,1,2,2,1,7,2,22,7,4,2,8,2,2,4,6,2,2,1,10,1,2,2,2,3,11,12,2,2,2,3,4,1,6,3,4,10,42,4,12,2,6,11,2,2,4,18,7,2,2,6,1,2,22,2,2,2,1,4,2,2,2,19,2,3,2,2,4,2,8,2,2,6,5,20,6,6,11,19,8,5,29,7,13,4,8,6,3,20,7,17,38,5,11,4,11,15,10,10,12,4,5,6,3,4,8,7,4,4,11,10,7,10,13,17,23,10,18,4,13,10,8,9,10,4,23,23,3,8,6,4,8,4,13,11,4,7,15,24,5,57,8,6,29,24,10,24,7,21,41,17,34,27,8,13,14,7,6,11,26,9,6,6,12,27,7,6,8,10,32,6,9,18,13,19,6,14,6,30,22,3,21,6,10,4,18,4,7,16,13,63,11,12,42,10,56,60,7,36,8,26,17,41,15,7,34,39,9,40,4,25,26,11,33,7,28,74,26,37,33,17,29,34,33,27,25,8,54,15,55,37,16,31,33,49,57,32,18,37,17,21,17,26,48,65,60,39,27,36,32,63,30,104,12,21,34,69,21,17,96,36,49,42,62,32,26,97,57,70,43,79,55,57,31,66,69,79,111,120,46,100,21,41,72,47,26,203,100,73,188,80,54,89,117,54,227,69,160,120,153,70,95,219,271,341,113,560,395,160,505,148,440,473,158,1101,445,723,793,492,854,940,467,404,362,1143,954,709],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,11,11,11,13,13,13,14,14,15,15,15,15,16,16,17,17,17,18,19,20,20,20,20,21,21,21,21,21,22,27,31,33,34,34,35,52,53,60,60,61,62,67,67,71,72,83,85,95,96,100,102,105,106,120,134,134,155,156,209]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Editor<\/th>\n      <th>Signatures<\/th>\n      <th>Papers<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"order":[[2,"desc"]],"columnDefs":[{"className":"dt-right","targets":[1,2]},{"name":"Editor","targets":0},{"name":"Signatures","targets":1},{"name":"Papers","targets":2}],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><p>Top 30 revision editors:</p>
+<script type="application/json" data-for="htmlwidget-ac96cb3ee4656e2e9ec3">{"x":{"filter":"none","vertical":false,"caption":"<caption>Revision contributions per editor<\/caption>","data":[["Abimbola-beep","Adanwa","Addanma","Adeoyo","Adi13","Adwan","AishaZulkifl","Akotosheila","Akritishakya","Amara","Amara-Chikaodili","AminaShakoor","AmyUchay","Annabelcute","Apekshya","Ardeybisi","Assel","Balogun","Barakat","Blessing","Brian","Bridget","BSpac126","Cateline","Chisom","Chiwendeee","Chloe 256","Cyberian","Danyab56","Darma","Diva","Ebere","Eniola","Esther-anierobi","FaithAlexander","Faithekowa","Fortunehechi","Grace","Graycepaul","Greatman","GUtong","Hamza","Haoyanzh","Ifyohondu","IsaacImitini","Itsjessyrosy","JimFlashy","Johnpaul","Joju","Joseline","Kadeniyi","Karen254.","Kaycee","Kimbrene","Ksiddiqui","Levitest","LiliGC","Linda","Lindy","LIZ254-AI","Manuela","MaryAgekameh","Maryemzaki","Mojisayo","Mukesh","Munaa","Nekembe","Nice25","Nnadichioma","Obiomanwafor136-","Ojotuleonalo","Oluwabunmi","Olybeke","Ombati","Oriade-designs","Paavni","Patience","Peter03","PreciousMike","Prof-Ace","Raihanat","Riyalakshmi40","Rukaya-lab","Shahanas","Shaukat","Sinmisoluwa","Sneha6003","Snehhumann","Snezana","Som252","Sproff","Spykelionel","Susan","Tayk26","Temi","Temitayo","Testuser","TheodoraBugsigDB","Toyosiolann","Tumi","Uchechukwu","Uyokeeswaran","Uzy-tessy","Valentina","Vandana","Winnie","Xiangyro","Yu","Yuvashree","Z.uk.a","Adedo9885","Adeitan","An05hka","Appleeyes","Asoler2004","Asonye-Chiedu","Belinda","Blessedkemi1","BLESSING123","Busayo","Busiwa","Chioma","D-coder111","Daberechi","Daniel","Deborah","Dorcas-od","EGO","Ehi","Ellajessica","Emi","Emma","Fw4444","Glorious","Hannah","Idiat","Ikehdarlington","Iman-Ngwepe","Isreal-devs","KathyWaldron","Kelvin","Khadeeejah","KwennB","Kyaw","Leenaa","Manisha28","ModinatG","Munachi","Nathcynthia","Nehasharma","Nkiruka","Nones","Ozioma-Micah","PraiseAgbetuyi","Presh27","Razlak01","Rosebudola","Rozalindahh","Sahilnyk","Saima","Saima-Younis","Thatcher","Thelee98","Tino","Titas","ToluwalaseA","UjuSophy","Vanisha1606","Wendy640","Yopa","Zheeburg","Aananditaa","Abiola-Salako","Adenike Awotunde","Agatha","AishatBolarinwa","Allan","Arnold","Astromimi","Birtukan","Boadiwaa","Bolanle","Chikamso","Chrisawoke","Chumzine","Ejiro","EmmanuellaEkuri","Fiyin","Flo","Francisca","Gina","Inisimeon","Jamesonyebuchi","Jannyblinks","Jay","Jesulolufemi","JoyceQ","Junie","Kahvecirem","Karima","Latifatakin","Lorakasselman","Magiarratano","Martha","Marvel","Mcarlson","Monsurat","Montana-A","N3n3h","Nadia","Ndruscilla","Nityasinghal","Nwajei","Oladoye","Oma131","Poornima","Praiseiyanuoluwa","Princess","ShadeAkinremi","Tihabwangye","Ufuoma","Uhabiba14","Ureh","UtibeIta","Victoradesamuel","Wendeeeee","Whatismunadoing","Zayy","Alina.mansur19","Amaanarif","Ameenatoloko","Blegodwin","Eberechi","Emilyahebwa1","Eve10111","Fatima Aruna","Imaspecial","JamiuDRx","Juliet.Ihuoma","Muqtadirat","Nancywrites","Nawal","Prolific","Reddicx","Rukky","Samreen-19","Adenike Oladimeji-Kasumu","Aishat","Doluwapelumi","Hodan","Jg","KathleenM","Keamy","Nithya","Pamela","Phunmy.J","RidwanAdebosin","SheikhAlMamun","Barrakat","Jacob","Kristin.abraham","LGeistlinger","Mariposa","Nina","Olyaura","Salamat","Sophy","Suwaiba","Idarami","Jolamdorcas","Mautin","Mmarin","Rimsha","Shiber256","Tolulopeo","Adiba","Aleru002","Aqc576444","Deborah-Fabusuyi","Dupe","Ifeanyisam","InimfonD","OdigiriGreat","Taofeecoh","Agatha.C","Babibugsigdb","Cynthia","Hudazaan","Iram","Joyessa","Mercy","Miss","Omojokunoluwatomisin","Sharmilac","AaishahM","AlishaM","Ecsharp","Jacquelynshevin","Kavyaayala","Kwekuamoo","MILANR","PreciousChijioke","Yjung24","EniolaAde","Jayybb","Temmie","Andre","Montana-D","Samara.Khan","Idiaru","Juliet","Conwauzor","Deacme","Ebube","Madhubani","Shakirah","Welile","Ayibatari","Fcuevas3","Itslanapark","Davvve","Kehindeolukosi","Fadimatou","Joan","Joiejoie","Raphael","Chinelsy","Jeshudy","Mary","Tislam","YokoC","Kaluifeanyi101","ConfidenceC","Svetlana","Rahila","Chloe","Nuerteye","Shulamite","Ese","Firdaws","Merit","Olanma.o","Victoria","Aiyshaaaa","Anne-mariesharp","Lwaldron","Blessdamy","Sally","Fatima","LightAmadi","Scholastica","MyleeeA","Chyono2","ChiomaBlessing","KateRasheed","Aleru","Folakunmi","Atrayees","Peace","Fiddyhamma","Tosin","Claregrieve1"],[1,1,2,2,7,1,3,2,1,2,9,17,4,1,4,2,2,4,2,1,2,3,3,8,2,1,10,4,5,8,4,2,4,10,20,36,1,2,2,1,7,2,22,7,4,2,8,2,2,4,6,2,2,1,10,1,2,2,2,3,11,12,2,2,2,3,4,1,6,3,4,10,42,4,12,2,6,11,2,2,4,18,7,2,2,6,1,2,22,2,2,2,1,4,2,2,2,19,2,3,2,2,4,2,8,2,2,6,5,20,6,6,11,19,8,5,29,7,13,4,8,6,3,20,7,17,38,5,11,4,11,15,10,10,12,4,5,6,3,4,8,7,4,4,11,10,7,10,13,17,23,10,18,4,13,10,8,9,10,4,23,23,3,8,6,4,8,4,13,11,4,7,15,24,5,57,8,6,29,24,10,24,7,21,41,17,34,27,8,13,14,7,6,11,26,9,6,6,12,27,7,6,8,10,32,6,9,18,13,19,6,14,6,30,22,3,21,6,10,4,18,4,7,16,13,63,11,12,42,10,56,60,7,36,8,26,17,41,15,7,34,39,9,40,4,25,26,11,33,7,28,74,26,37,33,17,29,34,33,27,25,8,54,15,55,37,16,31,33,49,57,32,18,37,17,21,17,26,48,65,60,39,27,36,32,63,30,104,12,21,34,69,21,17,96,36,49,42,62,32,26,97,57,70,43,79,55,57,31,66,69,79,111,120,46,100,21,41,72,47,26,203,100,73,188,80,54,89,117,54,227,69,160,120,153,70,95,219,271,341,113,562,395,160,505,148,440,473,158,1101,445,723,793,492,854,940,467,404,362,1143,954,709],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,11,11,11,13,13,13,14,14,15,15,15,15,16,16,17,17,17,18,19,20,20,20,20,21,21,21,21,21,22,27,31,33,34,34,35,52,53,60,60,61,62,67,67,71,72,83,85,95,96,100,102,105,106,120,134,134,155,156,209]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Editor<\/th>\n      <th>Signatures<\/th>\n      <th>Papers<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"order":[[2,"desc"]],"columnDefs":[{"className":"dt-right","targets":[1,2]},{"name":"Editor","targets":0},{"name":"Signatures","targets":1},{"name":"Papers","targets":2}],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><p>Top 30 revision editors:</p>
 <div class="sourceCode" id="cb25"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotCuratorStats.html">plotCuratorStats</a></span><span class="op">(</span><span class="va">dat</span>, <span class="va">rpc</span><span class="op">[</span>,<span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">tail</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq_len</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">ncol</a></span><span class="op">(</span><span class="va">rpc</span><span class="op">)</span><span class="op">)</span>, <span class="fl">30</span><span class="op">)</span><span class="op">]</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/revisionEditorsPlot-1.png" class="r-plt" alt="" width="960"></p>
@@ -308,7 +308,7 @@ column:</p>
 <pre><code><span><span class="co">## $`Host species`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##           Homo sapiens           Mus musculus      Rattus norvegicus </span></span>
-<span><span class="co">##                   8767                   1078                    258 </span></span>
+<span><span class="co">##                   8768                   1078                    258 </span></span>
 <span><span class="co">##  Sus scrofa domesticus Canis lupus familiaris          Not specified </span></span>
 <span><span class="co">##                    143                    138                     43 </span></span>
 <span><span class="co">##             Bos taurus         Macaca mulatta             Ovis aries </span></span>
@@ -319,7 +319,7 @@ column:</p>
 <span><span class="co">## $`Location of subjects`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                    China United States of America                    Japan </span></span>
-<span><span class="co">##                     3982                     1641                      375 </span></span>
+<span><span class="co">##                     3983                     1641                      375 </span></span>
 <span><span class="co">##                    Spain              South Korea                  Germany </span></span>
 <span><span class="co">##                      285                      251                      246 </span></span>
 <span><span class="co">##                    Italy                   Canada                  Denmark </span></span>
@@ -330,7 +330,7 @@ column:</p>
 <span><span class="co">## $`Body site`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                     Feces                    Saliva                    Vagina </span></span>
-<span><span class="co">##                      6817                       481                       366 </span></span>
+<span><span class="co">##                      6818                       481                       366 </span></span>
 <span><span class="co">## Subgingival dental plaque                     Colon                    Caecum </span></span>
 <span><span class="co">##                       167                       101                        99 </span></span>
 <span><span class="co">##               Oral cavity                    Rectum               Nasopharynx </span></span>
@@ -352,9 +352,9 @@ column:</p>
 <span><span class="co">## $`Antibiotics exclusion`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                  3 months                   1 month                  2 months </span></span>
-<span><span class="co">##                      1469                      1221                       484 </span></span>
+<span><span class="co">##                      1468                      1217                       482 </span></span>
 <span><span class="co">##                  6 months                   2 weeks                    1 week </span></span>
-<span><span class="co">##                       448                       354                        92 </span></span>
+<span><span class="co">##                       448                       344                        92 </span></span>
 <span><span class="co">##  Currently on antibiotics     Recent antibiotic use                   6 weeks </span></span>
 <span><span class="co">##                        70                        60                        58 </span></span>
 <span><span class="co">## Recent use of antibiotics </span></span>
@@ -389,7 +389,7 @@ column:</p>
 <span><span class="co">## $`Body site`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                     Feces                    Saliva                    Vagina </span></span>
-<span><span class="co">##                   0.62900                   0.04440                   0.03370 </span></span>
+<span><span class="co">##                   0.62900                   0.04430                   0.03370 </span></span>
 <span><span class="co">## Subgingival dental plaque                     Colon                    Caecum </span></span>
 <span><span class="co">##                   0.01540                   0.00931                   0.00913 </span></span>
 <span><span class="co">##               Oral cavity                    Rectum               Nasopharynx </span></span>
@@ -411,11 +411,11 @@ column:</p>
 <span><span class="co">## $`Antibiotics exclusion`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                  3 months                   1 month                  2 months </span></span>
-<span><span class="co">##                    0.2970                    0.2470                    0.0980 </span></span>
+<span><span class="co">##                    0.2970                    0.2470                    0.0976 </span></span>
 <span><span class="co">##                  6 months                   2 weeks                    1 week </span></span>
-<span><span class="co">##                    0.0907                    0.0717                    0.0186 </span></span>
+<span><span class="co">##                    0.0907                    0.0697                    0.0186 </span></span>
 <span><span class="co">##  Currently on antibiotics     Recent antibiotic use                   6 weeks </span></span>
-<span><span class="co">##                    0.0142                    0.0121                    0.0117 </span></span>
+<span><span class="co">##                    0.0142                    0.0122                    0.0117 </span></span>
 <span><span class="co">## Recent use of antibiotics </span></span>
 <span><span class="co">##                    0.0111</span></span></code></pre>
 <p>Sample size:</p>
@@ -426,10 +426,10 @@ column:</p>
 <span><span class="co">## Min.                 0.0000             1.00000</span></span>
 <span><span class="co">## 1st Qu.             12.0000            10.00000</span></span>
 <span><span class="co">## Median              25.0000            22.00000</span></span>
-<span><span class="co">## Mean               341.2372            68.10327</span></span>
+<span><span class="co">## Mean               341.2942            68.12905</span></span>
 <span><span class="co">## 3rd Qu.             54.0000            43.00000</span></span>
 <span><span class="co">## Max.            308633.0000         10413.00000</span></span>
-<span><span class="co">## NA's              2128.0000          2113.00000</span></span></code></pre>
+<span><span class="co">## NA's              2130.0000          2115.00000</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="lab-analysis">Lab analysis<a class="anchor" aria-label="anchor" href="#lab-analysis"></a>
@@ -443,7 +443,7 @@ column:</p>
 <pre><code><span><span class="co">## $`Sequencing type`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S </span></span>
-<span><span class="co">##       8529       1878         93         79         13          5 </span></span>
+<span><span class="co">##       8529       1879         93         79         13          5 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`16S variable region`</span></span>
 <span><span class="co">## </span></span>
@@ -461,7 +461,7 @@ column:</p>
 <span><span class="co">##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II </span></span>
 <span><span class="co">##                                   100                                   100 </span></span>
 <span><span class="co">##                           MGISEQ-2000                 BGISEQ-500 Sequencing </span></span>
-<span><span class="co">##                                    60                                    40 </span></span>
+<span><span class="co">##                                    60                                    41 </span></span>
 <span><span class="co">##                             DNBSEQ-T7           Human Intestinal Tract Chip </span></span>
 <span><span class="co">##                                    31                                    31</span></span></code></pre>
 <p>Proportions instead:</p>
@@ -484,13 +484,13 @@ column:</p>
 <span><span class="co">## $`Sequencing platform`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                              Illumina                           Ion Torrent </span></span>
-<span><span class="co">##                               0.86300                               0.03930 </span></span>
+<span><span class="co">##                               0.86300                               0.03920 </span></span>
 <span><span class="co">##                              Roche454                               RT-qPCR </span></span>
 <span><span class="co">##                               0.03590                               0.01370 </span></span>
 <span><span class="co">##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II </span></span>
 <span><span class="co">##                               0.00962                               0.00962 </span></span>
 <span><span class="co">##                           MGISEQ-2000                 BGISEQ-500 Sequencing </span></span>
-<span><span class="co">##                               0.00577                               0.00385 </span></span>
+<span><span class="co">##                               0.00577                               0.00394 </span></span>
 <span><span class="co">##                             DNBSEQ-T7           Human Intestinal Tract Chip </span></span>
 <span><span class="co">##                               0.00298                               0.00298</span></span></code></pre>
 </div>
@@ -535,7 +535,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top categories for: MHT correction"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-36aa3d2a04d42bbc2145" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-36aa3d2a04d42bbc2145">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[5046,5038]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb43"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-36aa3d2a04d42bbc2145">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[5048,5037]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb43"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">count_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Value <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Count <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -547,7 +547,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top categories for: Significance threshold"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-febe03efa1a2d8d52a86" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-febe03efa1a2d8d52a86">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[9350,555,268,136,74,59,21,17,16,14]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-febe03efa1a2d8d52a86">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[9351,555,268,136,74,59,21,17,16,14]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
 </div>
 <div class="section level4">
 <h4 id="top-10-proportions">Top 10 Proportions<a class="anchor" aria-label="anchor" href="#top-10-proportions"></a>
@@ -576,7 +576,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top proportions for: MHT correction"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-10b3b7155e8045a1b2ad" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-10b3b7155e8045a1b2ad">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[0.5,0.5]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb46"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-10b3b7155e8045a1b2ad">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[0.501,0.499]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb46"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">prop_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Value <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Proportion <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -600,15 +600,15 @@ analysis column:</p>
 <pre><code><span><span class="co">##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness</span></span>
 <span><span class="co">## decreased    105    1178   681     384             100      729</span></span>
 <span><span class="co">## increased     90     894   512     256              78      555</span></span>
-<span><span class="co">## unchanged    449    3422  1773    1376             378     1737</span></span></code></pre>
+<span><span class="co">## unchanged    447    3422  1771    1375             376     1735</span></span></code></pre>
 <p>Correspondence of Shannon diversity and Richness:</p>
 <div class="sourceCode" id="cb49"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/table.html" class="external-link">table</a></span><span class="op">(</span><span class="va">exps</span><span class="op">$</span><span class="va">Shannon</span>, <span class="va">exps</span><span class="op">$</span><span class="va">Richness</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##            </span></span>
 <span><span class="co">##             decreased increased unchanged</span></span>
-<span><span class="co">##   decreased       397        21        92</span></span>
+<span><span class="co">##   decreased       397        21        91</span></span>
 <span><span class="co">##   increased        15       275        85</span></span>
-<span><span class="co">##   unchanged       173       137      1413</span></span></code></pre>
+<span><span class="co">##   unchanged       173       137      1412</span></span></code></pre>
 <p>Conditions with consistently increased or decreased alpha
 diversity:</p>
 <div class="sourceCode" id="cb51"><pre class="downlit sourceCode r">
@@ -1029,7 +1029,7 @@ diversity:</p>
 <span><span class="co">## Infant                                                            4</span></span>
 <span><span class="co">## Liver enzyme measurement                                          5</span></span>
 <span><span class="co">## Major depressive disorder                                         9</span></span>
-<span><span class="co">## Menopause                                                         4</span></span>
+<span><span class="co">## Menopause                                                         5</span></span>
 <span><span class="co">## Multiple myeloma                                                  0</span></span>
 <span><span class="co">## Myocardial infarction                                             8</span></span>
 <span><span class="co">## Obese body mass index status                                      2</span></span>
@@ -1039,7 +1039,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                      7</span></span>
 <span><span class="co">## Peri-Implantitis                                                  3</span></span>
 <span><span class="co">## Pneumonia                                                         3</span></span>
-<span><span class="co">## Postpartum depression                                            14</span></span>
+<span><span class="co">## Postpartum depression                                            13</span></span>
 <span><span class="co">## Prediabetes syndrome                                              6</span></span>
 <span><span class="co">## Preeclampsia                                                      9</span></span>
 <span><span class="co">## Psoriasis                                                        14</span></span>
@@ -1277,7 +1277,7 @@ diversity:</p>
 <span><span class="co">## Infant                                                        0.200     0.000</span></span>
 <span><span class="co">## Liver enzyme measurement                                      0.000     0.170</span></span>
 <span><span class="co">## Major depressive disorder                                     0.000     0.100</span></span>
-<span><span class="co">## Menopause                                                     0.220     0.330</span></span>
+<span><span class="co">## Menopause                                                     0.200     0.300</span></span>
 <span><span class="co">## Multiple myeloma                                              0.400     0.600</span></span>
 <span><span class="co">## Myocardial infarction                                         0.091     0.180</span></span>
 <span><span class="co">## Obese body mass index status                                  0.200     0.400</span></span>
@@ -1287,7 +1287,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                  0.120     0.000</span></span>
 <span><span class="co">## Peri-Implantitis                                              0.330     0.170</span></span>
 <span><span class="co">## Pneumonia                                                     0.170     0.330</span></span>
-<span><span class="co">## Postpartum depression                                         0.059     0.120</span></span>
+<span><span class="co">## Postpartum depression                                         0.062     0.120</span></span>
 <span><span class="co">## Prediabetes syndrome                                          0.000     0.140</span></span>
 <span><span class="co">## Preeclampsia                                                  0.100     0.000</span></span>
 <span><span class="co">## Psoriasis                                                     0.067     0.000</span></span>
@@ -1523,7 +1523,7 @@ diversity:</p>
 <span><span class="co">## Infant                                                        0.800</span></span>
 <span><span class="co">## Liver enzyme measurement                                      0.830</span></span>
 <span><span class="co">## Major depressive disorder                                     0.900</span></span>
-<span><span class="co">## Menopause                                                     0.440</span></span>
+<span><span class="co">## Menopause                                                     0.500</span></span>
 <span><span class="co">## Multiple myeloma                                              0.000</span></span>
 <span><span class="co">## Myocardial infarction                                         0.730</span></span>
 <span><span class="co">## Obese body mass index status                                  0.400</span></span>
@@ -1533,7 +1533,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                  0.880</span></span>
 <span><span class="co">## Peri-Implantitis                                              0.500</span></span>
 <span><span class="co">## Pneumonia                                                     0.500</span></span>
-<span><span class="co">## Postpartum depression                                         0.820</span></span>
+<span><span class="co">## Postpartum depression                                         0.810</span></span>
 <span><span class="co">## Prediabetes syndrome                                          0.860</span></span>
 <span><span class="co">## Preeclampsia                                                  0.900</span></span>
 <span><span class="co">## Psoriasis                                                     0.930</span></span>
@@ -1903,7 +1903,7 @@ diversity:</p>
 <span><span class="co">## Myocardial infarction                                             6</span></span>
 <span><span class="co">## Papillary thyroid carcinoma                                      12</span></span>
 <span><span class="co">## Physical activity                                                 2</span></span>
-<span><span class="co">## Postpartum depression                                            17</span></span>
+<span><span class="co">## Postpartum depression                                            15</span></span>
 <span><span class="co">## Preeclampsia                                                      6</span></span>
 <span><span class="co">## Prostate cancer                                                  12</span></span>
 <span><span class="co">## Psoriasis vulgaris                                               14</span></span>
@@ -2412,7 +2412,7 @@ diversity:</p>
 <div class="sourceCode" id="cb63"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Richness"</span>, <span class="st">"Body site"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                              increased decreased unchanged</span></span>
-<span><span class="co">## Feces                              282       460      1045</span></span>
+<span><span class="co">## Feces                              282       460      1043</span></span>
 <span><span class="co">## Sputum                               0        12        11</span></span>
 <span><span class="co">## Vagina                              20         8        31</span></span>
 <span><span class="co">## Posterior fornix of vagina          12         1         3</span></span>

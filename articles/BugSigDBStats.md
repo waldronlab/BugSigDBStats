@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17655    57
+    ## [1] 17656    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17655
+    ## [1] 17656
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17655
+    ## [1] 17656
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -315,7 +315,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8767                   1078                    258 
+    ##                   8768                   1078                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -326,7 +326,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     3982                     1641                      375 
+    ##                     3983                     1641                      375 
     ##                    Spain              South Korea                  Germany 
     ##                      285                      251                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -337,7 +337,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6817                       481                       366 
+    ##                      6818                       481                       366 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -359,9 +359,9 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                      1469                      1221                       484 
+    ##                      1468                      1217                       482 
     ##                  6 months                   2 weeks                    1 week 
-    ##                       448                       354                        92 
+    ##                       448                       344                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                        70                        60                        58 
     ## Recent use of antibiotics 
@@ -401,7 +401,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62900                   0.04440                   0.03370 
+    ##                   0.62900                   0.04430                   0.03370 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                   0.01540                   0.00931                   0.00913 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -423,11 +423,11 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.2970                    0.2470                    0.0980 
+    ##                    0.2970                    0.2470                    0.0976 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0907                    0.0717                    0.0186 
+    ##                    0.0907                    0.0697                    0.0186 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
-    ##                    0.0142                    0.0121                    0.0117 
+    ##                    0.0142                    0.0122                    0.0117 
     ## Recent use of antibiotics 
     ##                    0.0111
 
@@ -443,10 +443,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               341.2372            68.10327
+    ## Mean               341.2942            68.12905
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2128.0000          2113.00000
+    ## NA's              2130.0000          2115.00000
 
 ### Lab analysis
 
@@ -463,7 +463,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8529       1878         93         79         13          5 
+    ##       8529       1879         93         79         13          5 
     ## 
     ## $`16S variable region`
     ## 
@@ -481,7 +481,7 @@ lab.tab
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                                   100                                   100 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                                    60                                    40 
+    ##                                    60                                    41 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
     ##                                    31                                    31
 
@@ -509,13 +509,13 @@ lab.tab
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86300                               0.03930 
+    ##                               0.86300                               0.03920 
     ##                              Roche454                               RT-qPCR 
     ##                               0.03590                               0.01370 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                               0.00962                               0.00962 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                               0.00577                               0.00385 
+    ##                               0.00577                               0.00394 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
     ##                               0.00298                               0.00298
 
@@ -636,7 +636,7 @@ apply(exps[,div.cols], 2, table)
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1178   681     384             100      729
     ## increased     90     894   512     256              78      555
-    ## unchanged    449    3422  1773    1376             378     1737
+    ## unchanged    447    3422  1771    1375             376     1735
 
 Correspondence of Shannon diversity and Richness:
 
@@ -647,9 +647,9 @@ table(exps$Shannon, exps$Richness)
 
     ##            
     ##             decreased increased unchanged
-    ##   decreased       397        21        92
+    ##   decreased       397        21        91
     ##   increased        15       275        85
-    ##   unchanged       173       137      1413
+    ##   unchanged       173       137      1412
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -1074,7 +1074,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Infant                                                            4
     ## Liver enzyme measurement                                          5
     ## Major depressive disorder                                         9
-    ## Menopause                                                         4
+    ## Menopause                                                         5
     ## Multiple myeloma                                                  0
     ## Myocardial infarction                                             8
     ## Obese body mass index status                                      2
@@ -1084,7 +1084,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Osteoporosis                                                      7
     ## Peri-Implantitis                                                  3
     ## Pneumonia                                                         3
-    ## Postpartum depression                                            14
+    ## Postpartum depression                                            13
     ## Prediabetes syndrome                                              6
     ## Preeclampsia                                                      9
     ## Psoriasis                                                        14
@@ -1326,7 +1326,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Infant                                                        0.200     0.000
     ## Liver enzyme measurement                                      0.000     0.170
     ## Major depressive disorder                                     0.000     0.100
-    ## Menopause                                                     0.220     0.330
+    ## Menopause                                                     0.200     0.300
     ## Multiple myeloma                                              0.400     0.600
     ## Myocardial infarction                                         0.091     0.180
     ## Obese body mass index status                                  0.200     0.400
@@ -1336,7 +1336,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Osteoporosis                                                  0.120     0.000
     ## Peri-Implantitis                                              0.330     0.170
     ## Pneumonia                                                     0.170     0.330
-    ## Postpartum depression                                         0.059     0.120
+    ## Postpartum depression                                         0.062     0.120
     ## Prediabetes syndrome                                          0.000     0.140
     ## Preeclampsia                                                  0.100     0.000
     ## Psoriasis                                                     0.067     0.000
@@ -1572,7 +1572,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Infant                                                        0.800
     ## Liver enzyme measurement                                      0.830
     ## Major depressive disorder                                     0.900
-    ## Menopause                                                     0.440
+    ## Menopause                                                     0.500
     ## Multiple myeloma                                              0.000
     ## Myocardial infarction                                         0.730
     ## Obese body mass index status                                  0.400
@@ -1582,7 +1582,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Osteoporosis                                                  0.880
     ## Peri-Implantitis                                              0.500
     ## Pneumonia                                                     0.500
-    ## Postpartum depression                                         0.820
+    ## Postpartum depression                                         0.810
     ## Prediabetes syndrome                                          0.860
     ## Preeclampsia                                                  0.900
     ## Psoriasis                                                     0.930
@@ -1956,7 +1956,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Myocardial infarction                                             6
     ## Papillary thyroid carcinoma                                      12
     ## Physical activity                                                 2
-    ## Postpartum depression                                            17
+    ## Postpartum depression                                            15
     ## Preeclampsia                                                      6
     ## Prostate cancer                                                  12
     ## Psoriasis vulgaris                                               14
@@ -2481,7 +2481,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              282       460      1045
+    ## Feces                              282       460      1043
     ## Sputum                               0        12        11
     ## Vagina                              20         8        31
     ## Posterior fornix of vagina          12         1         3
