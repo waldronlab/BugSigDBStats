@@ -53,7 +53,7 @@
 
       <h1></h1>
             
-            <h4 data-toc-skip class="date">December 5, 2026</h4>
+            <h4 data-toc-skip class="date">December 6, 2026</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/waldronlab/BugSigDBStats/blob/main/vignettes/BugSigDBStats.Rmd" class="external-link"><code>vignettes/BugSigDBStats.Rmd</code></a></small>
       <div class="d-none name"><code>BugSigDBStats.Rmd</code></div>
@@ -77,7 +77,7 @@
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">full.dat</span> <span class="op">&lt;-</span> <span class="fu">bugsigdbr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/importBugSigDB.html" class="external-link">importBugSigDB</a></span><span class="op">(</span>version <span class="op">=</span> <span class="st">"devel"</span>, cache <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/dim.html" class="external-link">dim</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17664    57</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17692    57</span></span></code></pre>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/colnames.html" class="external-link">colnames</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##  [1] "BSDB ID"                    "Study"                     </span></span>
@@ -122,10 +122,10 @@
 <div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">pmids</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">[</span>,<span class="st">"PMID"</span><span class="op">]</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/length.html" class="external-link">length</a></span><span class="op">(</span><span class="va">pmids</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 2445</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 2459</span></span></code></pre>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17664</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17692</span></span></code></pre>
 <div class="section level3">
 <h3 id="publication-date-of-the-curated-papers">Publication date of the curated papers:<a class="anchor" aria-label="anchor" href="#publication-date-of-the-curated-papers"></a>
 </h3>
@@ -146,7 +146,7 @@
 <span><span class="va">ind2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">full.dat</span><span class="op">[[</span><span class="st">"NCBI Taxonomy IDs"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span> <span class="op">&gt;</span> <span class="fl">0</span></span>
 <span><span class="va">dat</span> <span class="op">&lt;-</span> <span class="va">full.dat</span><span class="op">[</span><span class="va">ind1</span> <span class="op">&amp;</span> <span class="va">ind2</span>,<span class="op">]</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">nrow</a></span><span class="op">(</span><span class="va">dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 17664</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 17692</span></span></code></pre>
 <p>Papers containing only empty UP and DOWN signatures (under
 curation?):</p>
 <div class="sourceCode" id="cb15"><pre class="downlit sourceCode r">
@@ -159,29 +159,25 @@ curation?):</p>
 <div class="sourceCode" id="cb17"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">dat</span><span class="op">[</span>,<span class="st">"Curated date"</span><span class="op">]</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/character.html" class="external-link">as.character</a></span><span class="op">(</span><span class="fu">lubridate</span><span class="fu">::</span><span class="fu"><a href="https://lubridate.tidyverse.org/reference/ymd.html" class="external-link">dmy</a></span><span class="op">(</span><span class="va">dat</span><span class="op">[</span>,<span class="st">"Curated date"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="../reference/plotProgressOverTime.html">plotProgressOverTime</a></span><span class="op">(</span><span class="va">dat</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## Warning in rbind(cdbm, cpbm): number of columns of result is not a multiple of</span></span>
-<span><span class="co">## vector length (arg 2)</span></span></code></pre>
 <p><img src="BugSigDBStats_files/figure-html/unnamed-chunk-4-1.png" class="r-plt" alt="" width="960"></p>
-<div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb18"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotProgressOverTime.html">plotProgressOverTime</a></span><span class="op">(</span><span class="va">dat</span>, diff <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## Warning in rbind(cdbm, cpbm): number of columns of result is not a multiple of</span></span>
-<span><span class="co">## vector length (arg 2)</span></span></code></pre>
 <p><img src="BugSigDBStats_files/figure-html/unnamed-chunk-4-2.png" class="r-plt" alt="" width="960"></p>
 <p>Stratified by curator:</p>
-<div class="sourceCode" id="cb21"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb19"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">npc</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/stratifyByCurator.html">stratifyByCurator</a></span><span class="op">(</span><span class="va">dat</span><span class="op">)</span></span>
 <span><span class="fu"><a href="../reference/plotCuratorStats.html">plotCuratorStats</a></span><span class="op">(</span><span class="va">dat</span>, <span class="va">npc</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/curatorOutput-1.png" class="r-plt" alt="" width="960"></p>
 <p>Number of complete and revised signatures:</p>
-<div class="sourceCode" id="cb22"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb20"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/table.html" class="external-link">table</a></span><span class="op">(</span><span class="va">dat</span><span class="op">[[</span><span class="st">"State"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">## Complete </span></span>
-<span><span class="co">##    17247</span></span></code></pre>
+<span><span class="co">##    17268</span></span></code></pre>
 <p>Revisions stratified by editor. Signatures revised by several people
 are credited to each of them, and the WikiWorks maintenance accounts are
 excluded:</p>
-<div class="sourceCode" id="cb24"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb22"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">rpc</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/stratifyByCurator.html">stratifyByCurator</a></span><span class="op">(</span><span class="va">dat</span>, col <span class="op">=</span> <span class="st">"Revision editor"</span><span class="op">)</span></span>
 <span><span class="fu">DT</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/DT/man/datatable.html" class="external-link">datatable</a></span><span class="op">(</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span>Editor <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/colnames.html" class="external-link">colnames</a></span><span class="op">(</span><span class="va">rpc</span><span class="op">)</span>,</span>
@@ -192,8 +188,8 @@ excluded:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Revision contributions per editor"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-ac96cb3ee4656e2e9ec3" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-ac96cb3ee4656e2e9ec3">{"x":{"filter":"none","vertical":false,"caption":"<caption>Revision contributions per editor<\/caption>","data":[["Abimbola-beep","Adanwa","Addanma","Adeoyo","Adi13","Adwan","AishaZulkifl","Akotosheila","Akritishakya","Amara","Amara-Chikaodili","AminaShakoor","AmyUchay","Annabelcute","Apekshya","Ardeybisi","Assel","Balogun","Barakat","Blessing","Brian","Bridget","BSpac126","Cateline","Chisom","Chiwendeee","Chloe 256","Cyberian","Danyab56","Darma","Diva","Ebere","Eniola","Esther-anierobi","FaithAlexander","Faithekowa","Fortunehechi","Grace","Graycepaul","Greatman","GUtong","Hamza","Haoyanzh","Ifyohondu","IsaacImitini","Itsjessyrosy","JimFlashy","Johnpaul","Joju","Joseline","Kadeniyi","Karen254.","Kaycee","Kimbrene","Ksiddiqui","Levitest","LiliGC","Linda","Lindy","LIZ254-AI","Manuela","MaryAgekameh","Maryemzaki","Mojisayo","Mukesh","Munaa","Nekembe","Nice25","Nnadichioma","Obiomanwafor136-","Ojotuleonalo","Oluwabunmi","Olybeke","Ombati","Oriade-designs","Paavni","Patience","Peter03","PreciousMike","Prof-Ace","Raihanat","Riyalakshmi40","Rukaya-lab","Shahanas","Shaukat","Sinmisoluwa","Sneha6003","Snehhumann","Snezana","Som252","Sproff","Spykelionel","Susan","Tayk26","Temi","Temitayo","Testuser","TheodoraBugsigDB","Toyosiolann","Tumi","Uchechukwu","Uyokeeswaran","Uzy-tessy","Valentina","Vandana","Winnie","Xiangyro","Yu","Yuvashree","Z.uk.a","Adedo9885","Adeitan","An05hka","Appleeyes","Asoler2004","Asonye-Chiedu","Belinda","Blessedkemi1","BLESSING123","Busayo","Busiwa","Chioma","D-coder111","Daberechi","Daniel","Deborah","Dorcas-od","EGO","Ehi","Ellajessica","Emi","Emma","Fw4444","Glorious","Hannah","Idiat","Ikehdarlington","Iman-Ngwepe","Isreal-devs","KathyWaldron","Kelvin","Khadeeejah","KwennB","Kyaw","Leenaa","Manisha28","ModinatG","Munachi","Nathcynthia","Nehasharma","Nkiruka","Nones","Ozioma-Micah","PraiseAgbetuyi","Presh27","Razlak01","Rosebudola","Rozalindahh","Sahilnyk","Saima","Saima-Younis","Thatcher","Thelee98","Tino","Titas","ToluwalaseA","UjuSophy","Vanisha1606","Wendy640","Yopa","Zheeburg","Aananditaa","Abiola-Salako","Adenike Awotunde","Agatha","AishatBolarinwa","Allan","Arnold","Astromimi","Birtukan","Boadiwaa","Bolanle","Chikamso","Chrisawoke","Chumzine","Ejiro","EmmanuellaEkuri","Fiyin","Flo","Francisca","Gina","Inisimeon","Jamesonyebuchi","Jannyblinks","Jay","Jesulolufemi","JoyceQ","Junie","Kahvecirem","Karima","Latifatakin","Lorakasselman","Magiarratano","Martha","Marvel","Mcarlson","Monsurat","Montana-A","N3n3h","Nadia","Ndruscilla","Nityasinghal","Nwajei","Oladoye","Oma131","Poornima","Praiseiyanuoluwa","Princess","ShadeAkinremi","Tihabwangye","Ufuoma","Uhabiba14","Ureh","UtibeIta","Victoradesamuel","Wendeeeee","Whatismunadoing","Zayy","Alina.mansur19","Amaanarif","Ameenatoloko","Blegodwin","Eberechi","Emilyahebwa1","Eve10111","Fatima Aruna","Imaspecial","JamiuDRx","Juliet.Ihuoma","Muqtadirat","Nancywrites","Nawal","Prolific","Reddicx","Rukky","Samreen-19","Adenike Oladimeji-Kasumu","Aishat","Doluwapelumi","Hodan","Jg","KathleenM","Keamy","Nithya","Pamela","Phunmy.J","RidwanAdebosin","SheikhAlMamun","Barrakat","Jacob","Kristin.abraham","LGeistlinger","Mariposa","Nina","Olyaura","Salamat","Sophy","Suwaiba","Idarami","Jolamdorcas","Mautin","Mmarin","Rimsha","Shiber256","Tolulopeo","Adiba","Aleru002","Aqc576444","Deborah-Fabusuyi","Dupe","Ifeanyisam","InimfonD","OdigiriGreat","Taofeecoh","Agatha.C","Babibugsigdb","Cynthia","Hudazaan","Iram","Joyessa","Mercy","Miss","Omojokunoluwatomisin","Sharmilac","AaishahM","AlishaM","Ecsharp","Jacquelynshevin","Kavyaayala","Kwekuamoo","MILANR","PreciousChijioke","Yjung24","EniolaAde","Jayybb","Temmie","Andre","Montana-D","Samara.Khan","Idiaru","Juliet","Conwauzor","Deacme","Ebube","Madhubani","Shakirah","Welile","Ayibatari","Fcuevas3","Itslanapark","Davvve","Kehindeolukosi","Fadimatou","Joan","Joiejoie","Raphael","Chinelsy","Jeshudy","Mary","Tislam","YokoC","Kaluifeanyi101","ConfidenceC","Svetlana","Rahila","Chloe","Nuerteye","Shulamite","Ese","Firdaws","Merit","Olanma.o","Victoria","Aiyshaaaa","Anne-mariesharp","Lwaldron","Blessdamy","Sally","Fatima","LightAmadi","Scholastica","MyleeeA","Chyono2","ChiomaBlessing","KateRasheed","Aleru","Folakunmi","Atrayees","Peace","Fiddyhamma","Tosin","Claregrieve1"],[1,1,2,2,7,1,3,2,1,2,9,17,4,1,4,2,2,4,2,1,2,3,3,8,2,1,10,4,5,8,4,2,4,10,20,36,1,2,2,1,7,2,22,7,4,2,8,2,2,4,6,2,2,1,10,1,2,2,2,3,11,12,2,2,2,3,4,1,6,3,4,10,42,4,12,2,6,11,2,2,4,18,7,2,2,6,1,2,20,2,2,2,1,4,2,2,2,19,2,3,2,2,4,2,8,2,2,6,5,20,6,6,11,19,8,5,29,7,13,4,8,6,3,20,7,17,38,5,11,4,11,15,10,10,12,4,5,6,3,4,8,7,4,4,11,10,7,10,13,17,23,10,18,4,13,10,8,9,10,4,23,23,3,8,6,4,8,4,13,11,4,7,15,24,5,57,8,6,29,24,10,24,7,21,41,17,34,27,8,13,14,7,6,11,26,9,6,6,12,27,7,6,8,10,32,6,9,18,13,19,6,14,6,30,22,3,21,6,10,4,18,4,7,16,13,63,11,12,42,10,56,60,7,36,8,26,17,41,15,7,34,39,9,40,4,25,26,11,33,7,28,74,26,37,33,17,29,34,33,27,25,8,54,15,55,37,16,31,33,49,57,32,18,37,17,21,17,26,48,65,60,39,27,36,32,63,30,104,12,21,34,69,21,17,96,36,49,42,62,32,26,97,57,70,43,79,55,57,31,66,69,79,111,120,46,100,21,41,72,47,26,203,100,73,188,80,54,89,117,54,227,69,160,120,153,70,95,219,273,341,113,562,395,160,505,148,440,473,158,1101,445,723,793,492,854,940,467,404,362,1143,954,709],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,11,11,11,13,13,13,14,14,15,15,15,15,16,16,17,17,17,18,19,20,20,20,20,21,21,21,21,21,22,27,31,33,34,34,35,53,53,60,60,61,62,67,67,71,72,83,85,95,96,100,102,105,106,120,134,134,155,156,209]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Editor<\/th>\n      <th>Signatures<\/th>\n      <th>Papers<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"order":[[2,"desc"]],"columnDefs":[{"className":"dt-right","targets":[1,2]},{"name":"Editor","targets":0},{"name":"Signatures","targets":1},{"name":"Papers","targets":2}],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><p>Top 30 revision editors:</p>
-<div class="sourceCode" id="cb25"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-ac96cb3ee4656e2e9ec3">{"x":{"filter":"none","vertical":false,"caption":"<caption>Revision contributions per editor<\/caption>","data":[["Abimbola-beep","Adanwa","Addanma","Adeoyo","Adi13","Adwan","AishaZulkifl","Akotosheila","Akritishakya","Amara","Amara-Chikaodili","AminaShakoor","AmyUchay","Annabelcute","Apekshya","Ardeybisi","Assel","Balogun","Barakat","Blessing","Brian","Bridget","BSpac126","Cateline","Chisom","Chiwendeee","Chloe 256","Cyberian","Danyab56","Darma","Diva","Ebere","Eniola","Esther-anierobi","FaithAlexander","Faithekowa","Fortunehechi","Grace","Graycepaul","Greatman","GUtong","Hamza","Haoyanzh","Ifyohondu","IsaacImitini","Itsjessyrosy","JimFlashy","Johnpaul","Joju","Joseline","Kadeniyi","Karen254.","Kaycee","Kimbrene","Ksiddiqui","Levitest","LiliGC","Linda","Lindy","LIZ254-AI","Manuela","MaryAgekameh","Maryemzaki","Mojisayo","Mukesh","Munaa","Nekembe","Nice25","Nnadichioma","Obiomanwafor136-","Ojotuleonalo","Oluwabunmi","Olybeke","Ombati","Oriade-designs","Paavni","Patience","Peter03","PreciousMike","Prof-Ace","Raihanat","Riyalakshmi40","Rukaya-lab","Shahanas","Shaukat","Sinmisoluwa","Sneha6003","Snehhumann","Snezana","Som252","Sproff","Spykelionel","Susan","Tayk26","Temi","Temitayo","Testuser","TheodoraBugsigDB","Toyosiolann","Tumi","Uchechukwu","Uyokeeswaran","Uzy-tessy","Valentina","Vandana","Winnie","Xiangyro","Yu","Yuvashree","Z.uk.a","Adedo9885","Adeitan","An05hka","Appleeyes","Asoler2004","Asonye-Chiedu","Belinda","Blessedkemi1","BLESSING123","Busayo","Busiwa","Chioma","D-coder111","Daberechi","Daniel","Deborah","Dorcas-od","EGO","Ehi","Ellajessica","Emi","Emma","Fw4444","Glorious","Hannah","Idiat","Ikehdarlington","Iman-Ngwepe","Isreal-devs","KathyWaldron","Kelvin","Khadeeejah","KwennB","Kyaw","Leenaa","Manisha28","ModinatG","Munachi","Nathcynthia","Nehasharma","Nkiruka","Nones","Ozioma-Micah","PraiseAgbetuyi","Presh27","Razlak01","Rosebudola","Rozalindahh","Sahilnyk","Saima","Saima-Younis","Thatcher","Thelee98","Tino","Titas","ToluwalaseA","UjuSophy","Vanisha1606","Wendy640","Yopa","Zheeburg","Aananditaa","Abiola-Salako","Adenike Awotunde","Agatha","AishatBolarinwa","Allan","Arnold","Astromimi","Birtukan","Boadiwaa","Bolanle","Chikamso","Chrisawoke","Chumzine","Ejiro","EmmanuellaEkuri","Fiyin","Flo","Francisca","Gina","Inisimeon","Jamesonyebuchi","Jannyblinks","Jay","Jesulolufemi","JoyceQ","Junie","Kahvecirem","Karima","Latifatakin","Lorakasselman","Magiarratano","Martha","Marvel","Mcarlson","Monsurat","Montana-A","N3n3h","Nadia","Ndruscilla","Nityasinghal","Nwajei","Oladoye","Oma131","Poornima","Praiseiyanuoluwa","Princess","ShadeAkinremi","Tihabwangye","Ufuoma","Uhabiba14","Ureh","UtibeIta","Victoradesamuel","Wendeeeee","Whatismunadoing","Zayy","Alina.mansur19","Amaanarif","Ameenatoloko","Blegodwin","Darina","Eberechi","Emilyahebwa1","Eve10111","Fatima Aruna","Imaspecial","JamiuDRx","Juliet.Ihuoma","Muqtadirat","Nancywrites","Nawal","Prolific","Reddicx","Rukky","Samreen-19","Adenike Oladimeji-Kasumu","Aishat","Doluwapelumi","Hodan","Jg","KathleenM","Keamy","Nithya","Pamela","Phunmy.J","RidwanAdebosin","SheikhAlMamun","Barrakat","Jacob","Kristin.abraham","LGeistlinger","Mariposa","Nina","Olyaura","Salamat","Sophy","Suwaiba","Idarami","Jolamdorcas","Mautin","Mmarin","Rimsha","Shiber256","Tolulopeo","Adiba","Aleru002","Aqc576444","Deborah-Fabusuyi","Dupe","Ifeanyisam","InimfonD","OdigiriGreat","Taofeecoh","Agatha.C","Babibugsigdb","Cynthia","Hudazaan","Iram","Joyessa","Mercy","Miss","Omojokunoluwatomisin","Sharmilac","AaishahM","AlishaM","Ecsharp","Jacquelynshevin","Kavyaayala","Kwekuamoo","MILANR","PreciousChijioke","Yjung24","EniolaAde","Jayybb","Temmie","Andre","Montana-D","Samara.Khan","Idiaru","Juliet","Conwauzor","Deacme","Ebube","Madhubani","Shakirah","Welile","Ayibatari","Fcuevas3","Itslanapark","Davvve","Kehindeolukosi","Fadimatou","Joan","Joiejoie","Raphael","Chinelsy","Jeshudy","Mary","Tislam","YokoC","Kaluifeanyi101","ConfidenceC","Svetlana","Rahila","Chloe","Nuerteye","Shulamite","Ese","Firdaws","Merit","Olanma.o","Victoria","Aiyshaaaa","Anne-mariesharp","Lwaldron","Blessdamy","Sally","Fatima","LightAmadi","MyleeeA","Scholastica","Chyono2","ChiomaBlessing","KateRasheed","Aleru","Folakunmi","Atrayees","Peace","Fiddyhamma","Tosin","Claregrieve1"],[1,1,2,2,7,1,3,2,1,2,9,17,4,1,4,2,2,4,2,1,2,3,3,8,2,1,10,4,5,8,4,2,4,10,20,36,1,2,2,1,7,2,22,7,4,2,8,2,2,4,6,2,2,1,10,1,2,2,2,3,11,12,2,2,2,3,4,1,6,3,4,10,42,4,12,2,6,11,2,2,4,18,7,2,2,6,1,2,22,2,2,2,1,4,2,2,2,19,2,3,1,2,4,2,8,2,2,6,5,20,6,6,11,19,8,5,29,7,13,4,8,6,3,20,7,17,38,5,11,4,11,15,10,10,12,4,5,6,3,4,8,7,4,4,11,10,7,10,13,17,23,10,18,4,13,10,8,9,10,4,23,23,3,8,6,4,8,4,13,11,4,7,15,24,5,57,8,6,29,24,10,24,7,21,41,17,34,27,8,13,14,7,6,11,26,9,6,6,12,27,7,6,8,10,32,6,9,18,13,19,6,14,6,30,22,3,21,6,10,4,18,4,7,16,13,63,11,12,42,10,56,60,8,7,36,8,26,17,41,15,7,34,39,9,40,4,25,26,11,33,7,28,74,26,37,33,17,29,34,33,27,25,8,54,15,55,37,16,31,33,49,57,32,18,37,17,21,17,26,48,65,60,39,27,36,32,63,30,104,12,21,34,69,21,17,96,36,49,42,62,32,26,97,57,70,43,79,55,57,31,66,69,79,111,120,46,100,21,41,72,47,25,203,100,73,188,80,54,89,117,54,227,69,160,120,153,70,95,219,272,341,113,569,395,160,505,148,440,473,158,1101,722,445,793,492,854,940,467,404,362,1143,954,709],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10,10,10,11,11,11,13,13,13,14,14,15,15,15,15,16,16,17,17,17,18,19,20,20,20,20,21,21,21,21,21,22,27,31,33,34,34,35,53,53,60,61,61,62,67,67,71,72,83,85,95,95,100,102,105,106,120,134,134,155,156,209]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Editor<\/th>\n      <th>Signatures<\/th>\n      <th>Papers<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"order":[[2,"desc"]],"columnDefs":[{"className":"dt-right","targets":[1,2]},{"name":"Editor","targets":0},{"name":"Signatures","targets":1},{"name":"Papers","targets":2}],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><p>Top 30 revision editors:</p>
+<div class="sourceCode" id="cb23"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotCuratorStats.html">plotCuratorStats</a></span><span class="op">(</span><span class="va">dat</span>, <span class="va">rpc</span><span class="op">[</span>,<span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">tail</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/seq.html" class="external-link">seq_len</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/nrow.html" class="external-link">ncol</a></span><span class="op">(</span><span class="va">rpc</span><span class="op">)</span><span class="op">)</span>, <span class="fl">30</span><span class="op">)</span><span class="op">]</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/revisionEditorsPlot-1.png" class="r-plt" alt="" width="960"></p>
 </div>
@@ -204,7 +200,7 @@ excluded:</p>
 <div class="section level3">
 <h3 id="study-design">Study design<a class="anchor" aria-label="anchor" href="#study-design"></a>
 </h3>
-<div class="sourceCode" id="cb26"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb24"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">spl</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/split.html" class="external-link">split</a></span><span class="op">(</span><span class="va">dat</span><span class="op">[[</span><span class="st">"Study"</span><span class="op">]</span><span class="op">]</span>, <span class="va">dat</span><span class="op">[[</span><span class="st">"Study design"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
 <span><span class="va">sds</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="va">spl</span>, <span class="va">unique</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sds</span><span class="op">)</span>, decreasing <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre></div>
@@ -249,11 +245,11 @@ excluded:</p>
 <span><span class="co">##                                                 time series / longitudinal observational </span></span>
 <span><span class="co">##                                                                                      180 </span></span>
 <span><span class="co">##                                                                       prospective cohort </span></span>
-<span><span class="co">##                                                                                      212 </span></span>
+<span><span class="co">##                                                                                      225 </span></span>
 <span><span class="co">##                                                                    laboratory experiment </span></span>
 <span><span class="co">##                                                                                      253 </span></span>
 <span><span class="co">##                                          cross-sectional observational, not case-control </span></span>
-<span><span class="co">##                                                                                      598 </span></span>
+<span><span class="co">##                                                                                      599 </span></span>
 <span><span class="co">##                                                                             case-control </span></span>
 <span><span class="co">##                                                                                      985</span></span></code></pre>
 </div>
@@ -262,7 +258,7 @@ excluded:</p>
 <h2 id="experiment-stats">Experiment stats<a class="anchor" aria-label="anchor" href="#experiment-stats"></a>
 </h2>
 <p>Columns of the full dataset that describe experiments:</p>
-<div class="sourceCode" id="cb28"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb26"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Experiment ID</span></span>
 <span><span class="va">exp.cols</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Study"</span>, <span class="st">"Experiment"</span><span class="op">)</span></span>
 <span></span>
@@ -293,7 +289,7 @@ excluded:</p>
 <span>              <span class="st">"Inverse Simpson"</span>,</span>
 <span>              <span class="st">"Richness"</span><span class="op">)</span></span></code></pre></div>
 <p>Restrict dataset to experiment information:</p>
-<div class="sourceCode" id="cb29"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb27"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">exps</span> <span class="op">&lt;-</span> <span class="va">dat</span><span class="op">[</span>,<span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="va">exp.cols</span>, <span class="va">sub.cols</span>, <span class="va">lab.cols</span>, <span class="va">stat.cols</span>, <span class="va">div.cols</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="va">exps</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="va">exps</span><span class="op">)</span></span></code></pre></div>
 <div class="section level3">
@@ -301,14 +297,14 @@ excluded:</p>
 </h3>
 <p>Number of experiments for the top 10 categories for each subjects
 column:</p>
-<div class="sourceCode" id="cb30"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb28"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sub.tab</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="va">sub.cols</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span><span class="op">]</span>, <span class="va">tabCol</span>, df <span class="op">=</span> <span class="va">exps</span>, n <span class="op">=</span> <span class="fl">10</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">sub.tab</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="va">sub.cols</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span><span class="op">]</span></span>
 <span><span class="va">sub.tab</span></span></code></pre></div>
 <pre><code><span><span class="co">## $`Host species`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##           Homo sapiens           Mus musculus      Rattus norvegicus </span></span>
-<span><span class="co">##                   8778                   1077                    258 </span></span>
+<span><span class="co">##                   8796                   1078                    258 </span></span>
 <span><span class="co">##  Sus scrofa domesticus Canis lupus familiaris          Not specified </span></span>
 <span><span class="co">##                    143                    138                     43 </span></span>
 <span><span class="co">##             Bos taurus         Macaca mulatta             Ovis aries </span></span>
@@ -319,18 +315,18 @@ column:</p>
 <span><span class="co">## $`Location of subjects`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                    China United States of America                    Japan </span></span>
-<span><span class="co">##                     3987                     1642                      375 </span></span>
+<span><span class="co">##                     3993                     1643                      375 </span></span>
 <span><span class="co">##                    Spain              South Korea                  Germany </span></span>
-<span><span class="co">##                      286                      251                      246 </span></span>
+<span><span class="co">##                      286                      252                      246 </span></span>
 <span><span class="co">##                    Italy                   Canada                  Denmark </span></span>
-<span><span class="co">##                      233                      218                      196 </span></span>
+<span><span class="co">##                      233                      219                      196 </span></span>
 <span><span class="co">##           United Kingdom </span></span>
 <span><span class="co">##                      169 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`Body site`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                     Feces                    Saliva                    Vagina </span></span>
-<span><span class="co">##                      6817                       481                       366 </span></span>
+<span><span class="co">##                      6818                       481                       366 </span></span>
 <span><span class="co">## Subgingival dental plaque                     Colon                    Caecum </span></span>
 <span><span class="co">##                       167                       101                        99 </span></span>
 <span><span class="co">##               Oral cavity                    Rectum               Nasopharynx </span></span>
@@ -360,18 +356,18 @@ column:</p>
 <span><span class="co">## Recent use of antibiotics </span></span>
 <span><span class="co">##                        55</span></span></code></pre>
 <p>Proportions instead:</p>
-<div class="sourceCode" id="cb32"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb30"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sub.tab</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="va">sub.cols</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span><span class="op">]</span>, <span class="va">tabCol</span>, df <span class="op">=</span> <span class="va">exps</span>, n <span class="op">=</span> <span class="fl">10</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">sub.tab</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="va">sub.cols</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span><span class="op">]</span></span>
 <span><span class="va">sub.tab</span></span></code></pre></div>
 <pre><code><span><span class="co">## $`Host species`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##           Homo sapiens           Mus musculus      Rattus norvegicus </span></span>
-<span><span class="co">##                0.80600                0.09880                0.02370 </span></span>
+<span><span class="co">##                0.80600                0.09880                0.02360 </span></span>
 <span><span class="co">##  Sus scrofa domesticus Canis lupus familiaris          Not specified </span></span>
-<span><span class="co">##                0.01310                0.01270                0.00395 </span></span>
+<span><span class="co">##                0.01310                0.01260                0.00394 </span></span>
 <span><span class="co">##             Bos taurus         Macaca mulatta             Ovis aries </span></span>
-<span><span class="co">##                0.00376                0.00303                0.00257 </span></span>
+<span><span class="co">##                0.00376                0.00302                0.00257 </span></span>
 <span><span class="co">##    Macaca fascicularis </span></span>
 <span><span class="co">##                0.00220 </span></span>
 <span><span class="co">## </span></span>
@@ -380,126 +376,126 @@ column:</p>
 <span><span class="co">##                    China United States of America                    Japan </span></span>
 <span><span class="co">##                   0.3660                   0.1510                   0.0344 </span></span>
 <span><span class="co">##                    Spain              South Korea                  Germany </span></span>
-<span><span class="co">##                   0.0263                   0.0230                   0.0226 </span></span>
+<span><span class="co">##                   0.0262                   0.0231                   0.0225 </span></span>
 <span><span class="co">##                    Italy                   Canada                  Denmark </span></span>
-<span><span class="co">##                   0.0214                   0.0200                   0.0180 </span></span>
+<span><span class="co">##                   0.0214                   0.0201                   0.0180 </span></span>
 <span><span class="co">##           United Kingdom </span></span>
 <span><span class="co">##                   0.0155 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`Body site`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                     Feces                    Saliva                    Vagina </span></span>
-<span><span class="co">##                   0.62800                   0.04430                   0.03370 </span></span>
+<span><span class="co">##                   0.62700                   0.04420                   0.03370 </span></span>
 <span><span class="co">## Subgingival dental plaque                     Colon                    Caecum </span></span>
-<span><span class="co">##                   0.01540                   0.00930                   0.00912 </span></span>
+<span><span class="co">##                   0.01540                   0.00929                   0.00910 </span></span>
 <span><span class="co">##               Oral cavity                    Rectum               Nasopharynx </span></span>
-<span><span class="co">##                   0.00792                   0.00792                   0.00783 </span></span>
+<span><span class="co">##                   0.00791                   0.00791                   0.00782 </span></span>
 <span><span class="co">##                     Mouth </span></span>
-<span><span class="co">##                   0.00709 </span></span>
+<span><span class="co">##                   0.00708 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $Condition</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##         Colorectal cancer                      Diet       Parkinson's disease </span></span>
-<span><span class="co">##                    0.0382                    0.0288                    0.0221 </span></span>
+<span><span class="co">##                    0.0381                    0.0288                    0.0221 </span></span>
 <span><span class="co">##                   Obesity                  COVID-19          Response to diet </span></span>
 <span><span class="co">##                    0.0177                    0.0133                    0.0130 </span></span>
 <span><span class="co">## Polycystic ovary syndrome    Response to transplant          Diet measurement </span></span>
-<span><span class="co">##                    0.0124                    0.0119                    0.0117 </span></span>
+<span><span class="co">##                    0.0123                    0.0119                    0.0117 </span></span>
 <span><span class="co">## Type II diabetes mellitus </span></span>
 <span><span class="co">##                    0.0101 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`Antibiotics exclusion`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                  3 months                   1 month                  2 months </span></span>
-<span><span class="co">##                    0.2970                    0.2470                    0.0976 </span></span>
+<span><span class="co">##                    0.2970                    0.2470                    0.0977 </span></span>
 <span><span class="co">##                  6 months                   2 weeks                    1 week </span></span>
-<span><span class="co">##                    0.0907                    0.0697                    0.0186 </span></span>
+<span><span class="co">##                    0.0908                    0.0697                    0.0186 </span></span>
 <span><span class="co">##  Currently on antibiotics     Recent antibiotic use                   6 weeks </span></span>
-<span><span class="co">##                    0.0142                    0.0122                    0.0117 </span></span>
+<span><span class="co">##                    0.0142                    0.0122                    0.0118 </span></span>
 <span><span class="co">## Recent use of antibiotics </span></span>
 <span><span class="co">##                    0.0111</span></span></code></pre>
 <p>Sample size:</p>
-<div class="sourceCode" id="cb34"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb32"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">ssize</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/apply.html" class="external-link">apply</a></span><span class="op">(</span><span class="va">exps</span><span class="op">[</span>,<span class="va">sub.cols</span><span class="op">[</span><span class="fl">6</span><span class="op">:</span><span class="fl">7</span><span class="op">]</span><span class="op">]</span>, <span class="fl">2</span>, <span class="va">summary</span><span class="op">)</span></span>
 <span><span class="va">ssize</span></span></code></pre></div>
 <pre><code><span><span class="co">##         Group 0 sample size Group 1 sample size</span></span>
 <span><span class="co">## Min.                 0.0000             1.00000</span></span>
 <span><span class="co">## 1st Qu.             12.0000            10.00000</span></span>
 <span><span class="co">## Median              25.0000            22.00000</span></span>
-<span><span class="co">## Mean               340.9942            68.08758</span></span>
-<span><span class="co">## 3rd Qu.             54.0000            43.00000</span></span>
+<span><span class="co">## Mean               340.6493            68.06586</span></span>
+<span><span class="co">## 3rd Qu.             54.0000            43.25000</span></span>
 <span><span class="co">## Max.            308633.0000         10413.00000</span></span>
-<span><span class="co">## NA's              2130.0000          2115.00000</span></span></code></pre>
+<span><span class="co">## NA's              2138.0000          2123.00000</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="lab-analysis">Lab analysis<a class="anchor" aria-label="anchor" href="#lab-analysis"></a>
 </h3>
 <p>Number of experiments for the top 10 categories for each lab analysis
 column:</p>
-<div class="sourceCode" id="cb36"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb34"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">lab.tab</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="va">lab.cols</span>, <span class="va">tabCol</span>, df <span class="op">=</span> <span class="va">exps</span>, n <span class="op">=</span> <span class="fl">10</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">lab.tab</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="va">lab.cols</span></span>
 <span><span class="va">lab.tab</span></span></code></pre></div>
 <pre><code><span><span class="co">## $`Sequencing type`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S </span></span>
-<span><span class="co">##       8537       1879         93         80         13          5 </span></span>
+<span><span class="co">##       8553       1881         93         80         13          5 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`16S variable region`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        34         4        12       123        45 123456789       345         3 </span></span>
-<span><span class="co">##      3992      2274       419       260       215       203       160        94 </span></span>
+<span><span class="co">##      4003      2276       419       260       215       205       161        94 </span></span>
 <span><span class="co">##  23456789        56 </span></span>
 <span><span class="co">##        90        63 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`Sequencing platform`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                              Illumina                           Ion Torrent </span></span>
-<span><span class="co">##                                  8974                                   408 </span></span>
+<span><span class="co">##                                  8990                                   408 </span></span>
 <span><span class="co">##                              Roche454                               RT-qPCR </span></span>
-<span><span class="co">##                                   374                                   141 </span></span>
-<span><span class="co">## PacBio Vega (VS)/Revio (RS)/Sequel II                              Nanopore </span></span>
-<span><span class="co">##                                   102                                   100 </span></span>
+<span><span class="co">##                                   375                                   141 </span></span>
+<span><span class="co">##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II </span></span>
+<span><span class="co">##                                   102                                   102 </span></span>
 <span><span class="co">##                           MGISEQ-2000                 BGISEQ-500 Sequencing </span></span>
 <span><span class="co">##                                    60                                    41 </span></span>
 <span><span class="co">##                             DNBSEQ-T7           Human Intestinal Tract Chip </span></span>
 <span><span class="co">##                                    31                                    31</span></span></code></pre>
 <p>Proportions instead:</p>
-<div class="sourceCode" id="cb38"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb36"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">lab.tab</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">lapply</a></span><span class="op">(</span><span class="va">lab.cols</span>, <span class="va">tabCol</span>, df <span class="op">=</span> <span class="va">exps</span>, n <span class="op">=</span> <span class="fl">10</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">lab.tab</span><span class="op">)</span> <span class="op">&lt;-</span> <span class="va">lab.cols</span></span>
 <span><span class="va">lab.tab</span></span></code></pre></div>
 <pre><code><span><span class="co">## $`Sequencing type`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S </span></span>
-<span><span class="co">##   0.805000   0.177000   0.008770   0.007540   0.001230   0.000471 </span></span>
+<span><span class="co">##   0.805000   0.177000   0.008750   0.007530   0.001220   0.000471 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`16S variable region`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##        34         4        12       123        45 123456789       345         3 </span></span>
-<span><span class="co">##   0.50000   0.28500   0.05250   0.03260   0.02690   0.02540   0.02000   0.01180 </span></span>
+<span><span class="co">##   0.50100   0.28500   0.05240   0.03250   0.02690   0.02560   0.02010   0.01180 </span></span>
 <span><span class="co">##  23456789        56 </span></span>
-<span><span class="co">##   0.01130   0.00789 </span></span>
+<span><span class="co">##   0.01130   0.00788 </span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">## $`Sequencing platform`</span></span>
 <span><span class="co">## </span></span>
 <span><span class="co">##                              Illumina                           Ion Torrent </span></span>
 <span><span class="co">##                               0.86300                               0.03920 </span></span>
 <span><span class="co">##                              Roche454                               RT-qPCR </span></span>
-<span><span class="co">##                               0.03600                               0.01360 </span></span>
-<span><span class="co">## PacBio Vega (VS)/Revio (RS)/Sequel II                              Nanopore </span></span>
-<span><span class="co">##                               0.00981                               0.00961 </span></span>
+<span><span class="co">##                               0.03600                               0.01350 </span></span>
+<span><span class="co">##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II </span></span>
+<span><span class="co">##                               0.00979                               0.00979 </span></span>
 <span><span class="co">##                           MGISEQ-2000                 BGISEQ-500 Sequencing </span></span>
-<span><span class="co">##                               0.00577                               0.00394 </span></span>
+<span><span class="co">##                               0.00576                               0.00393 </span></span>
 <span><span class="co">##                             DNBSEQ-T7           Human Intestinal Tract Chip </span></span>
-<span><span class="co">##                               0.00298                               0.00298</span></span></code></pre>
+<span><span class="co">##                               0.00297                               0.00297</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="statistical-analysis">Statistical analysis<a class="anchor" aria-label="anchor" href="#statistical-analysis"></a>
 </h3>
 <p>Number of experiments for the top 10 categories for each statistical
 analysis column:</p>
-<div class="sourceCode" id="cb40"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb38"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Define the columns to analyze</span></span>
 <span><span class="va">stat.cols</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Statistical test"</span>, <span class="st">"MHT correction"</span>, <span class="st">"Significance threshold"</span><span class="op">)</span></span>
 <span><span class="co"># Get top 10 counts</span></span>
@@ -511,7 +507,7 @@ analysis column:</p>
 <div class="section level4">
 <h4 id="top-10-counts">Top 10 Counts<a class="anchor" aria-label="anchor" href="#top-10-counts"></a>
 </h4>
-<div class="sourceCode" id="cb41"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb39"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">count_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Name <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Statistical test"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Count <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Statistical test"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -523,7 +519,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top categories for: Statistical test"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-e5c8c404fe174e4c81bd" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-e5c8c404fe174e4c81bd">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Statistical test<\/caption>","data":[["LEfSe","Mann-Whitney (Wilcoxon)","Spearman Correlation","DESeq2","MaAsLin2","Kruskall-Wallis","T-Test","ANOVA","ANCOM","ANCOM-BC"],[3106,1538,847,810,564,428,345,319,201,187]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb42"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-e5c8c404fe174e4c81bd">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Statistical test<\/caption>","data":[["LEfSe","Mann-Whitney (Wilcoxon)","Spearman Correlation","DESeq2","MaAsLin2","Kruskall-Wallis","T-Test","ANOVA","ANCOM","ANCOM-BC"],[3108,1541,847,811,564,430,346,319,203,187]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb40"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">count_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Name <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"MHT correction"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Count <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"MHT correction"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -535,7 +531,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top categories for: MHT correction"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-36aa3d2a04d42bbc2145" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-36aa3d2a04d42bbc2145">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[5048,5037]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb43"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-36aa3d2a04d42bbc2145">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[5060,5034]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb41"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">count_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Value <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Count <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.count</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -547,12 +543,12 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top categories for: Significance threshold"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-febe03efa1a2d8d52a86" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-febe03efa1a2d8d52a86">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[9360,555,268,136,74,59,21,17,16,14]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-febe03efa1a2d8d52a86">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top categories for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[9377,555,268,136,74,59,21,17,16,14]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Count<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Count","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
 </div>
 <div class="section level4">
 <h4 id="top-10-proportions">Top 10 Proportions<a class="anchor" aria-label="anchor" href="#top-10-proportions"></a>
 </h4>
-<div class="sourceCode" id="cb44"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb42"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">prop_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Name <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Statistical test"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Proportion <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Statistical test"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -564,7 +560,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top proportions for: Statistical test"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-1fb4450895fe099f74a1" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-1fb4450895fe099f74a1">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: Statistical test<\/caption>","data":[["LEfSe","Mann-Whitney (Wilcoxon)","Spearman Correlation","DESeq2","MaAsLin2","Kruskall-Wallis","T-Test","ANOVA","ANCOM","ANCOM-BC"],[0.305,0.151,0.083,0.0794,0.0553,0.042,0.0338,0.0313,0.0197,0.0183]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb45"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-1fb4450895fe099f74a1">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: Statistical test<\/caption>","data":[["LEfSe","Mann-Whitney (Wilcoxon)","Spearman Correlation","DESeq2","MaAsLin2","Kruskall-Wallis","T-Test","ANOVA","ANCOM","ANCOM-BC"],[0.304,0.151,0.0829,0.0794,0.0552,0.0421,0.0339,0.0312,0.0199,0.0183]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb43"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">prop_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Name <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"MHT correction"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Proportion <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"MHT correction"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -576,7 +572,7 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top proportions for: MHT correction"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-10b3b7155e8045a1b2ad" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-10b3b7155e8045a1b2ad">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[0.501,0.499]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb46"><pre class="downlit sourceCode r">
+<script type="application/json" data-for="htmlwidget-10b3b7155e8045a1b2ad">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: MHT correction<\/caption>","data":[["FALSE","TRUE"],[0.501,0.499]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Name<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Name","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script><div class="sourceCode" id="cb44"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">prop_df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span>
 <span>  Value <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span>, </span>
 <span>  Proportion <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/vector.html" class="external-link">as.vector</a></span><span class="op">(</span><span class="va">stat.tab.prop</span><span class="op">[[</span><span class="st">"Significance threshold"</span><span class="op">]</span><span class="op">]</span><span class="op">)</span></span>
@@ -588,30 +584,30 @@ analysis column:</p>
 <span>  caption <span class="op">=</span> <span class="st">"Top proportions for: Significance threshold"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
 <div class="datatables html-widget html-fill-item" id="htmlwidget-4018eef1a407a0df6b52" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-4018eef1a407a0df6b52">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[0.887,0.0526,0.0254,0.0129,0.00701,0.00559,0.00199,0.00161,0.00152,0.00133]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
+<script type="application/json" data-for="htmlwidget-4018eef1a407a0df6b52">{"x":{"filter":"none","vertical":false,"caption":"<caption>Top proportions for: Significance threshold<\/caption>","data":[["0.05","0.1","0.01","0.25","0.2","0.001","0.15","0.5","0.005","1e-04"],[0.887,0.0525,0.0254,0.0129,0.007,0.00558,0.00199,0.00161,0.00151,0.00132]],"container":"<table class=\"display\">\n  <thead>\n    <tr>\n      <th>Value<\/th>\n      <th>Proportion<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":10,"columnDefs":[{"className":"dt-right","targets":1},{"name":"Value","targets":0},{"name":"Proportion","targets":1}],"order":[],"autoWidth":false,"orderClasses":false}},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <div class="section level3">
 <h3 id="alpha-diversity">Alpha diversity<a class="anchor" aria-label="anchor" href="#alpha-diversity"></a>
 </h3>
 <p>Overall distribution:</p>
-<div class="sourceCode" id="cb47"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb45"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/apply.html" class="external-link">apply</a></span><span class="op">(</span><span class="va">exps</span><span class="op">[</span>,<span class="va">div.cols</span><span class="op">]</span>, <span class="fl">2</span>, <span class="va">table</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness</span></span>
 <span><span class="co">## decreased    105    1177   681     384             100      728</span></span>
-<span><span class="co">## increased     90     894   512     256              78      555</span></span>
-<span><span class="co">## unchanged    446    3424  1770    1374             376     1736</span></span></code></pre>
+<span><span class="co">## increased     90     896   512     256              78      555</span></span>
+<span><span class="co">## unchanged    436    3424  1765    1367             365     1730</span></span></code></pre>
 <p>Correspondence of Shannon diversity and Richness:</p>
-<div class="sourceCode" id="cb49"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb47"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/table.html" class="external-link">table</a></span><span class="op">(</span><span class="va">exps</span><span class="op">$</span><span class="va">Shannon</span>, <span class="va">exps</span><span class="op">$</span><span class="va">Richness</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##            </span></span>
 <span><span class="co">##             decreased increased unchanged</span></span>
-<span><span class="co">##   decreased       396        21        91</span></span>
+<span><span class="co">##   decreased       396        21        90</span></span>
 <span><span class="co">##   increased        15       275        85</span></span>
-<span><span class="co">##   unchanged       173       137      1413</span></span></code></pre>
+<span><span class="co">##   unchanged       173       137      1408</span></span></code></pre>
 <p>Conditions with consistently increased or decreased alpha
 diversity:</p>
-<div class="sourceCode" id="cb51"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb49"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Shannon"</span>, <span class="st">"Condition"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                           increased decreased</span></span>
 <span><span class="co">## Pulmonary tuberculosis                                            3        31</span></span>
@@ -632,6 +628,7 @@ diversity:</p>
 <span><span class="co">## Multiple sclerosis                                                2        12</span></span>
 <span><span class="co">## Systemic inflammatory response syndrome                           5        15</span></span>
 <span><span class="co">## Alzheimer's disease                                               2        11</span></span>
+<span><span class="co">## Cesarean section                                                 10         1</span></span>
 <span><span class="co">## Chronic constipation                                              9         0</span></span>
 <span><span class="co">## Clostridium difficile infection                                  10         1</span></span>
 <span><span class="co">## Gingivitis                                                        1         9</span></span>
@@ -639,7 +636,6 @@ diversity:</p>
 <span><span class="co">## Pregnancy                                                        10         2</span></span>
 <span><span class="co">## Smoking behaviour measurement                                     8         0</span></span>
 <span><span class="co">## Atopic eczema                                                     5        12</span></span>
-<span><span class="co">## Cesarean section                                                  8         1</span></span>
 <span><span class="co">## Dry eye syndrome                                                  1         8</span></span>
 <span><span class="co">## Endometrial cancer                                                9         2</span></span>
 <span><span class="co">## Heart failure                                                     0         7</span></span>
@@ -878,6 +874,7 @@ diversity:</p>
 <span><span class="co">## Multiple sclerosis                                               32</span></span>
 <span><span class="co">## Systemic inflammatory response syndrome                           4</span></span>
 <span><span class="co">## Alzheimer's disease                                              30</span></span>
+<span><span class="co">## Cesarean section                                                 32</span></span>
 <span><span class="co">## Chronic constipation                                             12</span></span>
 <span><span class="co">## Clostridium difficile infection                                   1</span></span>
 <span><span class="co">## Gingivitis                                                       13</span></span>
@@ -885,7 +882,6 @@ diversity:</p>
 <span><span class="co">## Pregnancy                                                        27</span></span>
 <span><span class="co">## Smoking behaviour measurement                                     9</span></span>
 <span><span class="co">## Atopic eczema                                                    72</span></span>
-<span><span class="co">## Cesarean section                                                 23</span></span>
 <span><span class="co">## Dry eye syndrome                                                 14</span></span>
 <span><span class="co">## Endometrial cancer                                                7</span></span>
 <span><span class="co">## Heart failure                                                     2</span></span>
@@ -1039,7 +1035,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                      7</span></span>
 <span><span class="co">## Peri-Implantitis                                                  3</span></span>
 <span><span class="co">## Pneumonia                                                         3</span></span>
-<span><span class="co">## Postpartum depression                                            12</span></span>
+<span><span class="co">## Postpartum depression                                             3</span></span>
 <span><span class="co">## Prediabetes syndrome                                              6</span></span>
 <span><span class="co">## Preeclampsia                                                      9</span></span>
 <span><span class="co">## Psoriasis                                                        14</span></span>
@@ -1105,7 +1101,7 @@ diversity:</p>
 <span><span class="co">## Transplant outcome measurement                                   11</span></span>
 <span><span class="co">## Viral load                                                        6</span></span>
 <span><span class="co">## Waist circumference                                               5</span></span></code></pre>
-<div class="sourceCode" id="cb53"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb51"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Shannon"</span>, <span class="st">"Condition"</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                           increased decreased</span></span>
 <span><span class="co">## Pulmonary tuberculosis                                        0.053     0.540</span></span>
@@ -1126,6 +1122,7 @@ diversity:</p>
 <span><span class="co">## Multiple sclerosis                                            0.043     0.260</span></span>
 <span><span class="co">## Systemic inflammatory response syndrome                       0.210     0.620</span></span>
 <span><span class="co">## Alzheimer's disease                                           0.047     0.260</span></span>
+<span><span class="co">## Cesarean section                                              0.230     0.023</span></span>
 <span><span class="co">## Chronic constipation                                          0.430     0.000</span></span>
 <span><span class="co">## Clostridium difficile infection                               0.830     0.083</span></span>
 <span><span class="co">## Gingivitis                                                    0.043     0.390</span></span>
@@ -1133,7 +1130,6 @@ diversity:</p>
 <span><span class="co">## Pregnancy                                                     0.260     0.051</span></span>
 <span><span class="co">## Smoking behaviour measurement                                 0.470     0.000</span></span>
 <span><span class="co">## Atopic eczema                                                 0.056     0.130</span></span>
-<span><span class="co">## Cesarean section                                              0.250     0.031</span></span>
 <span><span class="co">## Dry eye syndrome                                              0.043     0.350</span></span>
 <span><span class="co">## Endometrial cancer                                            0.500     0.110</span></span>
 <span><span class="co">## Heart failure                                                 0.000     0.780</span></span>
@@ -1287,7 +1283,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                  0.120     0.000</span></span>
 <span><span class="co">## Peri-Implantitis                                              0.330     0.170</span></span>
 <span><span class="co">## Pneumonia                                                     0.170     0.330</span></span>
-<span><span class="co">## Postpartum depression                                         0.067     0.130</span></span>
+<span><span class="co">## Postpartum depression                                         0.170     0.330</span></span>
 <span><span class="co">## Prediabetes syndrome                                          0.000     0.140</span></span>
 <span><span class="co">## Preeclampsia                                                  0.100     0.000</span></span>
 <span><span class="co">## Psoriasis                                                     0.067     0.000</span></span>
@@ -1372,6 +1368,7 @@ diversity:</p>
 <span><span class="co">## Multiple sclerosis                                            0.700</span></span>
 <span><span class="co">## Systemic inflammatory response syndrome                       0.170</span></span>
 <span><span class="co">## Alzheimer's disease                                           0.700</span></span>
+<span><span class="co">## Cesarean section                                              0.740</span></span>
 <span><span class="co">## Chronic constipation                                          0.570</span></span>
 <span><span class="co">## Clostridium difficile infection                               0.083</span></span>
 <span><span class="co">## Gingivitis                                                    0.570</span></span>
@@ -1379,7 +1376,6 @@ diversity:</p>
 <span><span class="co">## Pregnancy                                                     0.690</span></span>
 <span><span class="co">## Smoking behaviour measurement                                 0.530</span></span>
 <span><span class="co">## Atopic eczema                                                 0.810</span></span>
-<span><span class="co">## Cesarean section                                              0.720</span></span>
 <span><span class="co">## Dry eye syndrome                                              0.610</span></span>
 <span><span class="co">## Endometrial cancer                                            0.390</span></span>
 <span><span class="co">## Heart failure                                                 0.220</span></span>
@@ -1533,7 +1529,7 @@ diversity:</p>
 <span><span class="co">## Osteoporosis                                                  0.880</span></span>
 <span><span class="co">## Peri-Implantitis                                              0.500</span></span>
 <span><span class="co">## Pneumonia                                                     0.500</span></span>
-<span><span class="co">## Postpartum depression                                         0.800</span></span>
+<span><span class="co">## Postpartum depression                                         0.500</span></span>
 <span><span class="co">## Prediabetes syndrome                                          0.860</span></span>
 <span><span class="co">## Preeclampsia                                                  0.900</span></span>
 <span><span class="co">## Psoriasis                                                     0.930</span></span>
@@ -1599,7 +1595,7 @@ diversity:</p>
 <span><span class="co">## Transplant outcome measurement                                1.000</span></span>
 <span><span class="co">## Viral load                                                    1.000</span></span>
 <span><span class="co">## Waist circumference                                           1.000</span></span></code></pre>
-<div class="sourceCode" id="cb55"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb53"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Richness"</span>, <span class="st">"Condition"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                           increased decreased</span></span>
 <span><span class="co">## Pulmonary tuberculosis                                            5        22</span></span>
@@ -1747,7 +1743,6 @@ diversity:</p>
 <span><span class="co">## Myocardial infarction                                             0         0</span></span>
 <span><span class="co">## Papillary thyroid carcinoma                                       0         0</span></span>
 <span><span class="co">## Physical activity                                                 2         2</span></span>
-<span><span class="co">## Postpartum depression                                             0         0</span></span>
 <span><span class="co">## Preeclampsia                                                      0         0</span></span>
 <span><span class="co">## Prostate cancer                                                   1         1</span></span>
 <span><span class="co">## Psoriasis vulgaris                                                0         0</span></span>
@@ -1857,7 +1852,7 @@ diversity:</p>
 <span><span class="co">## Biological sex                                                   11</span></span>
 <span><span class="co">## Bone density                                                      5</span></span>
 <span><span class="co">## Breastfeeding duration                                            8</span></span>
-<span><span class="co">## Cesarean section                                                 13</span></span>
+<span><span class="co">## Cesarean section                                                 18</span></span>
 <span><span class="co">## Chronic periodontitis                                             6</span></span>
 <span><span class="co">## Clinical treatment                                                9</span></span>
 <span><span class="co">## Coccidiosis                                                       4</span></span>
@@ -1903,7 +1898,6 @@ diversity:</p>
 <span><span class="co">## Myocardial infarction                                             6</span></span>
 <span><span class="co">## Papillary thyroid carcinoma                                      12</span></span>
 <span><span class="co">## Physical activity                                                 2</span></span>
-<span><span class="co">## Postpartum depression                                            14</span></span>
 <span><span class="co">## Preeclampsia                                                      6</span></span>
 <span><span class="co">## Prostate cancer                                                  12</span></span>
 <span><span class="co">## Psoriasis vulgaris                                               14</span></span>
@@ -1913,7 +1907,7 @@ diversity:</p>
 <span><span class="co">## Systemic lupus erythematosus                                      7</span></span>
 <span><span class="co">## Urinary tract infection                                           9</span></span>
 <span><span class="co">## Viral load                                                        5</span></span></code></pre>
-<div class="sourceCode" id="cb57"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb55"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Richness"</span>, <span class="st">"Condition"</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                           increased decreased</span></span>
 <span><span class="co">## Pulmonary tuberculosis                                        0.130     0.560</span></span>
@@ -2015,7 +2009,7 @@ diversity:</p>
 <span><span class="co">## Biological sex                                                0.000     0.083</span></span>
 <span><span class="co">## Bone density                                                  0.000     0.170</span></span>
 <span><span class="co">## Breastfeeding duration                                        0.150     0.230</span></span>
-<span><span class="co">## Cesarean section                                              0.170     0.110</span></span>
+<span><span class="co">## Cesarean section                                              0.130     0.087</span></span>
 <span><span class="co">## Chronic periodontitis                                         0.140     0.000</span></span>
 <span><span class="co">## Clinical treatment                                            0.000     0.100</span></span>
 <span><span class="co">## Coccidiosis                                                   0.000     0.200</span></span>
@@ -2061,7 +2055,6 @@ diversity:</p>
 <span><span class="co">## Myocardial infarction                                         0.000     0.000</span></span>
 <span><span class="co">## Papillary thyroid carcinoma                                   0.000     0.000</span></span>
 <span><span class="co">## Physical activity                                             0.330     0.330</span></span>
-<span><span class="co">## Postpartum depression                                         0.000     0.000</span></span>
 <span><span class="co">## Preeclampsia                                                  0.000     0.000</span></span>
 <span><span class="co">## Prostate cancer                                               0.071     0.071</span></span>
 <span><span class="co">## Psoriasis vulgaris                                            0.000     0.000</span></span>
@@ -2171,7 +2164,7 @@ diversity:</p>
 <span><span class="co">## Biological sex                                                 0.92</span></span>
 <span><span class="co">## Bone density                                                   0.83</span></span>
 <span><span class="co">## Breastfeeding duration                                         0.62</span></span>
-<span><span class="co">## Cesarean section                                               0.72</span></span>
+<span><span class="co">## Cesarean section                                               0.78</span></span>
 <span><span class="co">## Chronic periodontitis                                          0.86</span></span>
 <span><span class="co">## Clinical treatment                                             0.90</span></span>
 <span><span class="co">## Coccidiosis                                                    0.80</span></span>
@@ -2217,7 +2210,6 @@ diversity:</p>
 <span><span class="co">## Myocardial infarction                                          1.00</span></span>
 <span><span class="co">## Papillary thyroid carcinoma                                    1.00</span></span>
 <span><span class="co">## Physical activity                                              0.33</span></span>
-<span><span class="co">## Postpartum depression                                          1.00</span></span>
 <span><span class="co">## Preeclampsia                                                   1.00</span></span>
 <span><span class="co">## Prostate cancer                                                0.86</span></span>
 <span><span class="co">## Psoriasis vulgaris                                             1.00</span></span>
@@ -2229,10 +2221,10 @@ diversity:</p>
 <span><span class="co">## Viral load                                                     1.00</span></span></code></pre>
 <p>Body sites with consistently increased or decreased alpha
 diversity:</p>
-<div class="sourceCode" id="cb59"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb57"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Shannon"</span>, <span class="st">"Body site"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                 increased decreased unchanged</span></span>
-<span><span class="co">## Feces                                                 432       749      2048</span></span>
+<span><span class="co">## Feces                                                 432       749      2039</span></span>
 <span><span class="co">## Vagina                                                 62        14        89</span></span>
 <span><span class="co">## Posterior fornix of vagina                             18         2        12</span></span>
 <span><span class="co">## Sputum                                                  7        23        23</span></span>
@@ -2241,6 +2233,7 @@ diversity:</p>
 <span><span class="co">## Blood serum                                             9         0         0</span></span>
 <span><span class="co">## Buccal mucosa                                          12         3         8</span></span>
 <span><span class="co">## Subgingival dental plaque                              17         8        54</span></span>
+<span><span class="co">## Meconium                                               10         2        29</span></span>
 <span><span class="co">## Saliva                                                 44        52       197</span></span>
 <span><span class="co">## Stomach                                                 6        14         5</span></span>
 <span><span class="co">## Uterine cervix,Vaginal fluid                            9         1         0</span></span>
@@ -2248,7 +2241,6 @@ diversity:</p>
 <span><span class="co">## Oral cavity                                            13         6        30</span></span>
 <span><span class="co">## Skin of body                                            8        15         8</span></span>
 <span><span class="co">## Supragingival dental plaque                             3        10        14</span></span>
-<span><span class="co">## Meconium                                                8         2        20</span></span>
 <span><span class="co">## Vaginal fluid                                           6         0        12</span></span>
 <span><span class="co">## Pharynx                                                 6         1         2</span></span>
 <span><span class="co">## Space surrounding organism                              2         7        13</span></span>
@@ -2319,7 +2311,7 @@ diversity:</p>
 <span><span class="co">## Surface of tongue                                       2         2         3</span></span>
 <span><span class="co">## Vagina,Uterine cervix                                   3         3         7</span></span>
 <span><span class="co">## Ventral side of post-anal tail                          0         0         6</span></span></code></pre>
-<div class="sourceCode" id="cb61"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb59"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Shannon"</span>, <span class="st">"Body site"</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                                                 increased decreased unchanged</span></span>
 <span><span class="co">## Feces                                               0.130     0.230     0.630</span></span>
@@ -2331,6 +2323,7 @@ diversity:</p>
 <span><span class="co">## Blood serum                                         1.000     0.000     0.000</span></span>
 <span><span class="co">## Buccal mucosa                                       0.520     0.130     0.350</span></span>
 <span><span class="co">## Subgingival dental plaque                           0.220     0.100     0.680</span></span>
+<span><span class="co">## Meconium                                            0.240     0.049     0.710</span></span>
 <span><span class="co">## Saliva                                              0.150     0.180     0.670</span></span>
 <span><span class="co">## Stomach                                             0.240     0.560     0.200</span></span>
 <span><span class="co">## Uterine cervix,Vaginal fluid                        0.900     0.100     0.000</span></span>
@@ -2338,7 +2331,6 @@ diversity:</p>
 <span><span class="co">## Oral cavity                                         0.270     0.120     0.610</span></span>
 <span><span class="co">## Skin of body                                        0.260     0.480     0.260</span></span>
 <span><span class="co">## Supragingival dental plaque                         0.110     0.370     0.520</span></span>
-<span><span class="co">## Meconium                                            0.270     0.067     0.670</span></span>
 <span><span class="co">## Vaginal fluid                                       0.330     0.000     0.670</span></span>
 <span><span class="co">## Pharynx                                             0.670     0.110     0.220</span></span>
 <span><span class="co">## Space surrounding organism                          0.091     0.320     0.590</span></span>
@@ -2409,10 +2401,10 @@ diversity:</p>
 <span><span class="co">## Surface of tongue                                   0.290     0.290     0.430</span></span>
 <span><span class="co">## Vagina,Uterine cervix                               0.230     0.230     0.540</span></span>
 <span><span class="co">## Ventral side of post-anal tail                      0.000     0.000     1.000</span></span></code></pre>
-<div class="sourceCode" id="cb63"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb61"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Richness"</span>, <span class="st">"Body site"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                              increased decreased unchanged</span></span>
-<span><span class="co">## Feces                              282       459      1043</span></span>
+<span><span class="co">## Feces                              282       459      1032</span></span>
 <span><span class="co">## Sputum                               0        12        11</span></span>
 <span><span class="co">## Vagina                              20         8        31</span></span>
 <span><span class="co">## Posterior fornix of vagina          12         1         3</span></span>
@@ -2454,7 +2446,7 @@ diversity:</p>
 <span><span class="co">## Endometrium                          1         0        12</span></span>
 <span><span class="co">## feces                                1         2         4</span></span>
 <span><span class="co">## Intestine                            2         1        16</span></span>
-<span><span class="co">## Meconium                             3         4        12</span></span>
+<span><span class="co">## Meconium                             3         4        17</span></span>
 <span><span class="co">## Saliva                              29        30       113</span></span>
 <span><span class="co">## Vagina,Uterine cervix                1         0        11</span></span>
 <span><span class="co">## Blood plasma                         0         0         7</span></span>
@@ -2469,7 +2461,7 @@ diversity:</p>
 <span><span class="co">## Peritoneal fluid                     0         0         9</span></span>
 <span><span class="co">## Rumen                                0         0         6</span></span>
 <span><span class="co">## Thyroid gland                        0         0        12</span></span></code></pre>
-<div class="sourceCode" id="cb65"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb63"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/tabDiv.html">tabDiv</a></span><span class="op">(</span><span class="va">exps</span>, <span class="st">"Richness"</span>, <span class="st">"Body site"</span>, perc <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##                              increased decreased unchanged</span></span>
 <span><span class="co">## Feces                            0.160     0.260      0.58</span></span>
@@ -2514,7 +2506,7 @@ diversity:</p>
 <span><span class="co">## Endometrium                      0.077     0.000      0.92</span></span>
 <span><span class="co">## feces                            0.140     0.290      0.57</span></span>
 <span><span class="co">## Intestine                        0.110     0.053      0.84</span></span>
-<span><span class="co">## Meconium                         0.160     0.210      0.63</span></span>
+<span><span class="co">## Meconium                         0.120     0.170      0.71</span></span>
 <span><span class="co">## Saliva                           0.170     0.170      0.66</span></span>
 <span><span class="co">## Vagina,Uterine cervix            0.083     0.000      0.92</span></span>
 <span><span class="co">## Blood plasma                     0.000     0.000      1.00</span></span>
@@ -2534,17 +2526,17 @@ diversity:</p>
 <div class="section level2">
 <h2 id="signature-stats">Signature stats<a class="anchor" aria-label="anchor" href="#signature-stats"></a>
 </h2>
-<div class="sourceCode" id="cb67"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb65"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sigs</span> <span class="op">&lt;-</span> <span class="fu">bugsigdbr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/getSignatures.html" class="external-link">getSignatures</a></span><span class="op">(</span><span class="va">dat</span>, tax.id.type <span class="op">=</span> <span class="st">"metaphlan"</span><span class="op">)</span></span></code></pre></div>
 <div class="section level3">
 <h3 id="unique-microbes">Unique microbes<a class="anchor" aria-label="anchor" href="#unique-microbes"></a>
 </h3>
 <p>Number unique microbes contained in the signatures:</p>
-<div class="sourceCode" id="cb68"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb66"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="op">(</span><span class="va">nuniq</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/length.html" class="external-link">length</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/unique.html" class="external-link">unique</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 8690</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 8689</span></span></code></pre>
 <p>Development of unique microbes captured over time:</p>
-<div class="sourceCode" id="cb70"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb68"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotUniqueMicrobesOverTime.html">plotUniqueMicrobesOverTime</a></span><span class="op">(</span><span class="va">dat</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/unnamed-chunk-26-1.png" class="r-plt" alt="" width="700"></p>
 <p>Collector’s curves: number of unique microbes as a function of the
@@ -2553,79 +2545,79 @@ order in which signatures were curated; the dashed line and grey band
 show the mean and 95% interval over 100 random orderings. A curve that
 levels off indicates that newly curated signatures mostly report
 microbes already in the database.</p>
-<div class="sourceCode" id="cb71"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb69"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/Random.html" class="external-link">set.seed</a></span><span class="op">(</span><span class="fl">1</span><span class="op">)</span></span>
 <span><span class="fu"><a href="../reference/plotCollectorsCurve.html">plotCollectorsCurve</a></span><span class="op">(</span><span class="va">dat</span>, by <span class="op">=</span> <span class="st">"signatures"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/collectorsCurve-1.png" class="r-plt" alt="" width="768"></p>
-<div class="sourceCode" id="cb72"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb70"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotCollectorsCurve.html">plotCollectorsCurve</a></span><span class="op">(</span><span class="va">dat</span>, by <span class="op">=</span> <span class="st">"papers"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/collectorsCurve-2.png" class="r-plt" alt="" width="768"></p>
 <p>At the genus and species level:</p>
-<div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb71"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotCollectorsCurve.html">plotCollectorsCurve</a></span><span class="op">(</span><span class="va">dat</span>, by <span class="op">=</span> <span class="st">"signatures"</span>, tax.level <span class="op">=</span> <span class="st">"genus"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/collectorsCurveTaxLevel-1.png" class="r-plt" alt="" width="768"></p>
-<div class="sourceCode" id="cb74"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb72"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/plotCollectorsCurve.html">plotCollectorsCurve</a></span><span class="op">(</span><span class="va">dat</span>, by <span class="op">=</span> <span class="st">"signatures"</span>, tax.level <span class="op">=</span> <span class="st">"species"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/collectorsCurveTaxLevel-2.png" class="r-plt" alt="" width="768"></p>
 </div>
 <div class="section level3">
 <h3 id="microbe-set-size-distribution">Microbe set size distribution<a class="anchor" aria-label="anchor" href="#microbe-set-size-distribution"></a>
 </h3>
-<div class="sourceCode" id="cb75"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. </span></span>
 <span><span class="co">##   1.000   2.000   4.000   7.987   9.000 467.000</span></span></code></pre>
-<div class="sourceCode" id="cb77"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb75"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rpkgs.datanovia.com/ggpubr/reference/gghistogram.html" class="external-link">gghistogram</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span>, bins <span class="op">=</span> <span class="fl">30</span>, ylab <span class="op">=</span> <span class="st">"number of signatures"</span>,</span>
 <span>    xlab <span class="op">=</span> <span class="st">"signature size"</span>, fill <span class="op">=</span> <span class="st">"#00AFBB"</span>, ggtheme <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/ggtheme.html" class="external-link">theme_bw</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/setSize-1.png" class="r-plt" alt="" width="700"></p>
-<div class="sourceCode" id="cb78"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb76"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/sum.html" class="external-link">sum</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span> <span class="op">&gt;</span> <span class="fl">4</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 8014</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 8022</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="microbe-co-occurrence">Microbe co-occurrence<a class="anchor" aria-label="anchor" href="#microbe-co-occurrence"></a>
 </h3>
-<div class="sourceCode" id="cb80"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb78"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">dat.feces</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="va">dat</span>, <span class="va">`Body site`</span> <span class="op">==</span> <span class="st">"Feces"</span><span class="op">)</span></span>
 <span><span class="va">cooc.mat</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/microbeHeatmap.html">microbeHeatmap</a></span><span class="op">(</span><span class="va">dat.feces</span>, tax.level <span class="op">=</span> <span class="st">"genus"</span>, anno <span class="op">=</span> <span class="st">"genus"</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## Loading required namespace: safe</span></span></code></pre>
 <p><img src="BugSigDBStats_files/figure-html/coocc-1.png" class="r-plt" alt="" width="960"></p>
-<div class="sourceCode" id="cb82"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb80"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">antag.mat</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/microbeHeatmap.html">microbeHeatmap</a></span><span class="op">(</span><span class="va">dat.feces</span>, tax.level <span class="op">=</span> <span class="st">"genus"</span>, anno <span class="op">=</span> <span class="st">"genus"</span>, antagonistic <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/coocc-2.png" class="r-plt" alt="" width="960"></p>
 <p>Get the top 20 genera most frequently reported as differentially
 abundant:</p>
-<div class="sourceCode" id="cb83"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb81"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">sigs.feces</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/getSignatures.html" class="external-link">getSignatures</a></span><span class="op">(</span><span class="va">dat.feces</span>, tax.id.type <span class="op">=</span> <span class="st">"taxname"</span>, </span>
 <span>                            tax.level <span class="op">=</span> <span class="st">"genus"</span>, exact.tax.level <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span> </span>
 <span><span class="va">top20</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/sort.html" class="external-link">sort</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/table.html" class="external-link">table</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/unlist.html" class="external-link">unlist</a></span><span class="op">(</span><span class="va">sigs.feces</span><span class="op">)</span><span class="op">)</span>, decreasing <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">20</span><span class="op">]</span></span>
 <span><span class="va">top20</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium </span></span>
-<span><span class="co">##               1853               1269               1143               1108 </span></span>
+<span><span class="co">##               1853               1268               1143               1107 </span></span>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
 <span><span class="co">##               1091               1086                940                939 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
-<span><span class="co">##                903                896                801                783 </span></span>
+<span><span class="co">##                903                895                801                782 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
-<span><span class="co">##                649                648                617                609 </span></span>
+<span><span class="co">##                648                648                617                609 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
 <span><span class="co">##                588                558                555                539</span></span></code></pre>
 <p>Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:</p>
-<div class="sourceCode" id="cb85"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb83"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/all.html" class="external-link">all</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span> <span class="op"><a href="https://rdrr.io/r/base/match.html" class="external-link">%in%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/colnames.html" class="external-link">rownames</a></span><span class="op">(</span><span class="va">cooc.mat</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] TRUE</span></span></code></pre>
-<div class="sourceCode" id="cb87"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb85"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">cooc.mat</span> <span class="op">&lt;-</span> <span class="va">cooc.mat</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/all.html" class="external-link">all</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span> <span class="op"><a href="https://rdrr.io/r/base/match.html" class="external-link">%in%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/colnames.html" class="external-link">rownames</a></span><span class="op">(</span><span class="va">antag.mat</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## [1] TRUE</span></span></code></pre>
-<div class="sourceCode" id="cb89"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb87"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">antag.mat</span> <span class="op">&lt;-</span> <span class="va">antag.mat</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/names.html" class="external-link">names</a></span><span class="op">(</span><span class="va">top20</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
 <p>Distinguish by direction of abundance change (increased /
 decreased):</p>
-<div class="sourceCode" id="cb90"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb88"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># increased</span></span>
 <span><span class="va">sub.dat.feces</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="va">dat.feces</span>, <span class="va">`Abundance in Group 1`</span> <span class="op">==</span> <span class="st">"increased"</span><span class="op">)</span></span>
 <span><span class="va">sigs.feces.up</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/getSignatures.html" class="external-link">getSignatures</a></span><span class="op">(</span><span class="va">sub.dat.feces</span>, tax.id.type <span class="op">=</span> <span class="st">"taxname"</span>, </span>
@@ -2638,12 +2630,12 @@ decreased):</p>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
 <span><span class="co">##                670                490                393                305 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
-<span><span class="co">##                478                411                498                406 </span></span>
+<span><span class="co">##                478                410                498                406 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
 <span><span class="co">##                406                297                266                212 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
 <span><span class="co">##                368                277                283                235</span></span></code></pre>
-<div class="sourceCode" id="cb92"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb90"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># decreased</span></span>
 <span><span class="va">sub.dat.feces</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="va">dat.feces</span>, <span class="va">`Abundance in Group 1`</span> <span class="op">==</span> <span class="st">"decreased"</span><span class="op">)</span></span>
 <span><span class="va">sigs.feces.down</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/getSignatures.html" class="external-link">getSignatures</a></span><span class="op">(</span><span class="va">sub.dat.feces</span>, tax.id.type <span class="op">=</span> <span class="st">"taxname"</span>, </span>
@@ -2652,17 +2644,17 @@ decreased):</p>
 <span><span class="va">top20.down</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium </span></span>
-<span><span class="co">##                908                606                543                711 </span></span>
+<span><span class="co">##                908                605                543                710 </span></span>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
 <span><span class="co">##                413                590                542                628 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
-<span><span class="co">##                419                479                301                374 </span></span>
+<span><span class="co">##                419                479                301                373 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
-<span><span class="co">##                239                345                345                391 </span></span>
+<span><span class="co">##                238                345                345                391 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
 <span><span class="co">##                217                275                265                298</span></span></code></pre>
 <p>Plot the heatmap</p>
-<div class="sourceCode" id="cb94"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb92"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># annotation</span></span>
 <span><span class="va">mat</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html" class="external-link">matrix</a></span><span class="op">(</span>nc <span class="op">=</span> <span class="fl">2</span>, <span class="fu"><a href="https://rdrr.io/r/base/cbind.html" class="external-link">cbind</a></span><span class="op">(</span><span class="va">top20.up</span>, <span class="va">top20.down</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="va">bp</span> <span class="op">&lt;-</span> <span class="fu">ComplexHeatmap</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/ComplexHeatmap/man/anno_barplot.html" class="external-link">anno_barplot</a></span><span class="op">(</span><span class="va">mat</span>, gp <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/grid/gpar.html" class="external-link">gpar</a></span><span class="op">(</span>fill <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"#D55E00"</span>, <span class="st">"#0072B2"</span><span class="op">)</span>,</span>
@@ -2731,7 +2723,7 @@ decreased):</p>
 <span><span class="co">## `matrix`. `Heatmap()` will treat it as an exact discrete one-to-one</span></span>
 <span><span class="co">## mapping. If this is not what you want, slightly change the number of</span></span>
 <span><span class="co">## colors, e.g. by adding one more color or removing a color.</span></span></code></pre>
-<div class="sourceCode" id="cb96"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb94"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># put everything together</span></span>
 <span><span class="va">ht_list</span> <span class="op">&lt;-</span> <span class="va">ht1</span> <span class="op"><a href="https://rdrr.io/pkg/ComplexHeatmap/man/pct_v_pct.html" class="external-link">%v%</a></span> <span class="va">banno</span> <span class="op"><a href="https://rdrr.io/pkg/ComplexHeatmap/man/pct_v_pct.html" class="external-link">%v%</a></span> <span class="va">ht2</span> <span class="op"><a href="https://rdrr.io/pkg/ComplexHeatmap/man/pct_v_pct.html" class="external-link">%v%</a></span> <span class="va">uanno</span></span>
 <span><span class="fu">ComplexHeatmap</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/ComplexHeatmap/man/draw-dispatch.html" class="external-link">draw</a></span><span class="op">(</span><span class="va">ht_list</span>, annotation_legend_list <span class="op">=</span> <span class="va">lgd_list</span>, merge_legend <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
@@ -2755,13 +2747,13 @@ decreased):</p>
 </h4>
 <p>Inspect signature similarity for signatures from stomach samples
 based on Jaccard index:</p>
-<div class="sourceCode" id="cb97"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb95"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">stomachsub</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="va">dat</span>, <span class="va">`Body site`</span> <span class="op">==</span> <span class="st">"Stomach"</span><span class="op">)</span></span>
 <span><span class="va">sigsub</span> <span class="op">&lt;-</span> <span class="fu">bugsigdbr</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/bugsigdbr/man/getSignatures.html" class="external-link">getSignatures</a></span><span class="op">(</span><span class="va">stomachsub</span><span class="op">)</span></span>
 <span><span class="va">pair.jsim</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/calcJaccardSimilarity.html">calcJaccardSimilarity</a></span><span class="op">(</span><span class="va">sigsub</span><span class="op">)</span></span></code></pre></div>
 <p>Create a dendrogram of Jaccard dissimilarities (1.0 has no overlap,
 0.0 are identical signatures).</p>
-<div class="sourceCode" id="cb98"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb96"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">jdist</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/dist.html" class="external-link">as.dist</a></span><span class="op">(</span><span class="fl">1</span> <span class="op">-</span> <span class="va">pair.jsim</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/stats/hclust.html" class="external-link">hclust</a></span><span class="op">(</span><span class="va">jdist</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/unnamed-chunk-31-1.png" class="r-plt" alt="" width="768"></p>
