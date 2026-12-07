@@ -53,7 +53,7 @@
 
       <h1></h1>
             
-            <h4 data-toc-skip class="date">December 6, 2026</h4>
+            <h4 data-toc-skip class="date">December 7, 2026</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/waldronlab/BugSigDBStats/blob/main/vignettes/BugSigDBStats.Rmd" class="external-link"><code>vignettes/BugSigDBStats.Rmd</code></a></small>
       <div class="d-none name"><code>BugSigDBStats.Rmd</code></div>
@@ -2566,14 +2566,14 @@ microbes already in the database.</p>
 <div class="sourceCode" id="cb73"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. </span></span>
-<span><span class="co">##   1.000   2.000   4.000   7.987   9.000 467.000</span></span></code></pre>
+<span><span class="co">##    1.00    2.00    4.00    7.99    9.00  467.00</span></span></code></pre>
 <div class="sourceCode" id="cb75"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rpkgs.datanovia.com/ggpubr/reference/gghistogram.html" class="external-link">gghistogram</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span>, bins <span class="op">=</span> <span class="fl">30</span>, ylab <span class="op">=</span> <span class="st">"number of signatures"</span>,</span>
 <span>    xlab <span class="op">=</span> <span class="st">"signature size"</span>, fill <span class="op">=</span> <span class="st">"#00AFBB"</span>, ggtheme <span class="op">=</span> <span class="fu"><a href="https://ggplot2.tidyverse.org/reference/ggtheme.html" class="external-link">theme_bw</a></span><span class="op">(</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <p><img src="BugSigDBStats_files/figure-html/setSize-1.png" class="r-plt" alt="" width="700"></p>
 <div class="sourceCode" id="cb76"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/sum.html" class="external-link">sum</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/lengths.html" class="external-link">lengths</a></span><span class="op">(</span><span class="va">sigs</span><span class="op">)</span> <span class="op">&gt;</span> <span class="fl">4</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## [1] 8022</span></span></code></pre>
+<pre><code><span><span class="co">## [1] 8023</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="microbe-co-occurrence">Microbe co-occurrence<a class="anchor" aria-label="anchor" href="#microbe-co-occurrence"></a>
@@ -2595,15 +2595,15 @@ abundant:</p>
 <span><span class="va">top20</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium </span></span>
-<span><span class="co">##               1853               1268               1143               1107 </span></span>
+<span><span class="co">##               1854               1268               1144               1108 </span></span>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
-<span><span class="co">##               1091               1086                940                939 </span></span>
+<span><span class="co">##               1092               1086                941                939 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
-<span><span class="co">##                903                895                801                782 </span></span>
+<span><span class="co">##                904                896                801                782 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
-<span><span class="co">##                648                648                617                609 </span></span>
+<span><span class="co">##                649                648                617                610 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
-<span><span class="co">##                588                558                555                539</span></span></code></pre>
+<span><span class="co">##                589                559                556                540</span></span></code></pre>
 <p>Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:</p>
 <div class="sourceCode" id="cb83"><pre class="downlit sourceCode r">
@@ -2628,13 +2628,13 @@ decreased):</p>
 <span><span class="co">##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium </span></span>
 <span><span class="co">##                938                655                595                391 </span></span>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
-<span><span class="co">##                670                490                393                305 </span></span>
+<span><span class="co">##                671                490                393                305 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
 <span><span class="co">##                478                410                498                406 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
 <span><span class="co">##                406                297                266                212 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
-<span><span class="co">##                368                277                283                235</span></span></code></pre>
+<span><span class="co">##                369                277                283                235</span></span></code></pre>
 <div class="sourceCode" id="cb90"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># decreased</span></span>
 <span><span class="va">sub.dat.feces</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="va">dat.feces</span>, <span class="va">`Abundance in Group 1`</span> <span class="op">==</span> <span class="st">"decreased"</span><span class="op">)</span></span>
@@ -2644,15 +2644,15 @@ decreased):</p>
 <span><span class="va">top20.down</span></span></code></pre></div>
 <pre><code><span><span class="co">## </span></span>
 <span><span class="co">##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium </span></span>
-<span><span class="co">##                908                605                543                710 </span></span>
+<span><span class="co">##                909                605                544                711 </span></span>
 <span><span class="co">##      Streptococcus            Blautia       Ruminococcus          Roseburia </span></span>
-<span><span class="co">##                413                590                542                628 </span></span>
+<span><span class="co">##                413                590                543                628 </span></span>
 <span><span class="co">##    Parabacteroides          Alistipes      Lactobacillus         Prevotella </span></span>
-<span><span class="co">##                419                479                301                373 </span></span>
+<span><span class="co">##                420                480                301                373 </span></span>
 <span><span class="co">##        Akkermansia              Dorea        Eubacterium        Lachnospira </span></span>
-<span><span class="co">##                238                345                345                391 </span></span>
+<span><span class="co">##                239                345                345                392 </span></span>
 <span><span class="co">##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes </span></span>
-<span><span class="co">##                217                275                265                298</span></span></code></pre>
+<span><span class="co">##                217                276                266                299</span></span></code></pre>
 <p>Plot the heatmap</p>
 <div class="sourceCode" id="cb92"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># annotation</span></span>

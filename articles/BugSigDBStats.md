@@ -2666,7 +2666,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.987   9.000 467.000
+    ##    1.00    2.00    4.00    7.99    9.00  467.00
 
 ``` r
 
@@ -2681,7 +2681,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8022
+    ## [1] 8023
 
 ### Microbe co-occurrence
 
@@ -2715,15 +2715,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1853               1268               1143               1107 
+    ##               1854               1268               1144               1108 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1091               1086                940                939 
+    ##               1092               1086                941                939 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                903                895                801                782 
+    ##                904                896                801                782 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                648                648                617                609 
+    ##                649                648                617                610 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                588                558                555                539
+    ##                589                559                556                540
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2764,13 +2764,13 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                938                655                595                391 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                670                490                393                305 
+    ##                671                490                393                305 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
     ##                478                410                498                406 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
     ##                406                297                266                212 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                368                277                283                235
+    ##                369                277                283                235
 
 ``` r
 
@@ -2784,15 +2784,15 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                908                605                543                710 
+    ##                909                605                544                711 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                413                590                542                628 
+    ##                413                590                543                628 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                419                479                301                373 
+    ##                420                480                301                373 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                238                345                345                391 
+    ##                239                345                345                392 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                217                275                265                298
+    ##                217                276                266                299
 
 Plot the heatmap
 
