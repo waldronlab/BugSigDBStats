@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17692    57
+    ## [1] 17695    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17692
+    ## [1] 17695
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17692
+    ## [1] 17695
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17268
+    ##    17272
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8796                   1078                    258 
+    ##                   8797                   1078                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     3993                     1643                      375 
+    ##                     3993                     1644                      375 
     ##                    Spain              South Korea                  Germany 
     ##                      286                      252                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6818                       481                       366 
+    ##                      6819                       481                       366 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -353,7 +353,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                      1468                      1219                       482 
+    ##                      1468                      1219                       480 
     ##                  6 months                   2 weeks                    1 week 
     ##                       448                       344                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
@@ -417,7 +417,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.2970                    0.2470                    0.0977 
+    ##                    0.2970                    0.2470                    0.0972 
     ##                  6 months                   2 weeks                    1 week 
     ##                    0.0908                    0.0697                    0.0186 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
@@ -437,8 +437,8 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               340.6493            68.06586
-    ## 3rd Qu.             54.0000            43.25000
+    ## Mean               340.6122            68.06505
+    ## 3rd Qu.             54.0000            44.00000
     ## Max.            308633.0000         10413.00000
     ## NA's              2138.0000          2123.00000
 
@@ -457,19 +457,19 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8553       1881         93         80         13          5 
+    ##       8554       1881         93         80         13          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      4003      2276       419       260       215       205       161        94 
+    ##      4003      2277       419       260       215       205       161        94 
     ##  23456789        56 
     ##        90        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  8990                                   408 
+    ##                                  8991                                   408 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   141 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -503,7 +503,7 @@ lab.tab
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86300                               0.03920 
+    ##                               0.86300                               0.03910 
     ##                              Roche454                               RT-qPCR 
     ##                               0.03600                               0.01350 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -630,7 +630,7 @@ apply(exps[,div.cols], 2, table)
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1177   681     384             100      728
     ## increased     90     896   512     256              78      555
-    ## unchanged    436    3424  1765    1367             365     1730
+    ## unchanged    436    3425  1765    1367             365     1731
 
 Correspondence of Shannon diversity and Richness:
 
@@ -643,7 +643,7 @@ table(exps$Shannon, exps$Richness)
     ##             decreased increased unchanged
     ##   decreased       396        21        90
     ##   increased        15       275        85
-    ##   unchanged       173       137      1408
+    ##   unchanged       173       137      1409
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -912,7 +912,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Cervical cancer                                                  16
     ## COVID-19                                                         50
     ## Crohn's disease                                                   8
-    ## HIV infection                                                    37
+    ## HIV infection                                                    38
     ## Lung cancer                                                      10
     ## Multiple sclerosis                                               32
     ## Systemic inflammatory response syndrome                           4
@@ -1164,7 +1164,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Cervical cancer                                               0.410     0.034
     ## COVID-19                                                      0.170     0.280
     ## Crohn's disease                                               0.000     0.560
-    ## HIV infection                                                 0.073     0.250
+    ## HIV infection                                                 0.071     0.250
     ## Lung cancer                                                   0.083     0.500
     ## Multiple sclerosis                                            0.043     0.260
     ## Systemic inflammatory response syndrome                       0.210     0.620
@@ -1410,7 +1410,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Cervical cancer                                               0.550
     ## COVID-19                                                      0.540
     ## Crohn's disease                                               0.440
-    ## HIV infection                                                 0.670
+    ## HIV infection                                                 0.680
     ## Lung cancer                                                   0.420
     ## Multiple sclerosis                                            0.700
     ## Systemic inflammatory response syndrome                       0.170
@@ -1808,7 +1808,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Diet                                                             34
     ## Helminthiasis                                                     0
     ## Periodontitis                                                    24
-    ## HIV infection                                                    18
+    ## HIV infection                                                    19
     ## Multiple sclerosis                                               29
     ## Polycystic ovary syndrome                                        19
     ## Age                                                               3
@@ -1969,7 +1969,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Diet                                                          0.100     0.330
     ## Helminthiasis                                                 1.000     0.000
     ## Periodontitis                                                 0.370     0.070
-    ## HIV infection                                                 0.120     0.420
+    ## HIV infection                                                 0.120     0.410
     ## Multiple sclerosis                                            0.044     0.310
     ## Polycystic ovary syndrome                                     0.200     0.390
     ## Age                                                           0.620     0.240
@@ -2124,7 +2124,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Diet                                                           0.57
     ## Helminthiasis                                                  0.00
     ## Periodontitis                                                  0.56
-    ## HIV infection                                                  0.45
+    ## HIV infection                                                  0.46
     ## Multiple sclerosis                                             0.64
     ## Polycystic ovary syndrome                                      0.41
     ## Age                                                            0.14
@@ -2283,7 +2283,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       749      2039
+    ## Feces                                                 432       749      2040
     ## Vagina                                                 62        14        89
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2471,7 +2471,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              282       459      1032
+    ## Feces                              282       459      1033
     ## Sputum                               0        12        11
     ## Vagina                              20         8        31
     ## Posterior fornix of vagina          12         1         3
@@ -2666,7 +2666,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##    1.00    2.00    4.00    7.99    9.00  467.00
+    ##   1.000   2.000   4.000   7.992   9.000 467.000
 
 ``` r
 
@@ -2681,7 +2681,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8023
+    ## [1] 8026
 
 ### Microbe co-occurrence
 
@@ -2715,15 +2715,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1854               1268               1144               1108 
+    ##               1857               1268               1145               1110 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1092               1086                941                939 
+    ##               1093               1089                943                940 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                904                896                801                782 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                649                648                617                610 
+    ##                905                897                801                784 
+    ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
+    ##                650                649                617                611 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                589                559                556                540
+    ##                589                562                555                540
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2762,15 +2762,15 @@ top20.up
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                938                655                595                391 
+    ##                939                655                596                392 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                671                490                393                305 
+    ##                672                492                394                306 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                478                410                498                406 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                406                297                266                212 
+    ##                479                410                498                407 
+    ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
+    ##                299                406                266                213 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                369                277                283                235
+    ##                369                279                282                235
 
 ``` r
 
@@ -2784,15 +2784,15 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                909                605                544                711 
+    ##                911                605                544                712 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                413                590                543                628 
+    ##                413                591                544                628 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                420                480                301                373 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                239                345                345                392 
+    ##                420                481                301                374 
+    ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
+    ##                345                239                345                392 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                217                276                266                299
+    ##                217                277                266                299
 
 Plot the heatmap
 
