@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4003                     1650                      375 
+    ##                     4004                     1650                      375 
     ##                    Spain              South Korea                  Germany 
     ##                      286                      252                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -355,7 +355,7 @@ sub.tab
     ##                  3 months                   1 month                  2 months 
     ##                      1474                      1219                       480 
     ##                  6 months                   2 weeks                    1 week 
-    ##                       448                       345                        92 
+    ##                       449                       345                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                        70                        60                        58 
     ## Recent use of antibiotics 
@@ -419,7 +419,7 @@ sub.tab
     ##                  3 months                   1 month                  2 months 
     ##                    0.2980                    0.2470                    0.0971 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0906                    0.0698                    0.0186 
+    ##                    0.0908                    0.0698                    0.0186 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                    0.0142                    0.0121                    0.0117 
     ## Recent use of antibiotics 
@@ -437,7 +437,7 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               339.9782            67.97798
+    ## Mean               339.9785            67.99013
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
     ## NA's              2138.0000          2123.00000
@@ -457,7 +457,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8569       1883         93         80         14          5 
+    ##       8569       1882         94         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
@@ -469,7 +469,7 @@ lab.tab
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9007                                   408 
+    ##                                  9006                                   408 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   141 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -491,7 +491,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##    0.80500    0.17700    0.00874    0.00752    0.00132    0.00047 
+    ##    0.80500    0.17700    0.00883    0.00752    0.00132    0.00047 
     ## 
     ## $`16S variable region`
     ## 
