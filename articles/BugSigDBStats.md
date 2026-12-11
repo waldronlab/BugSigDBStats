@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17726    57
+    ## [1] 17728    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2463
+    ## [1] 2464
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17726
+    ## [1] 17728
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17726
+    ## [1] 17728
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -241,7 +241,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                 time series / longitudinal observational 
     ##                                                                                      180 
     ##                                                                       prospective cohort 
-    ##                                                                                      225 
+    ##                                                                                      226 
     ##                                                                    laboratory experiment 
     ##                                                                                      253 
     ##                                          cross-sectional observational, not case-control 
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8811                   1081                    258 
+    ##                   8813                   1081                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6829                       481                       368 
+    ##                      6831                       481                       368 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -342,7 +342,7 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                       408                       308                       236 
+    ##                       403                       308                       236 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                       189                       143                       142 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
@@ -355,7 +355,7 @@ sub.tab
     ##                  3 months                   1 month                  2 months 
     ##                      1474                      1219                       480 
     ##                  6 months                   2 weeks                    1 week 
-    ##                       449                       345                        92 
+    ##                       450                       345                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                        70                        60                        58 
     ## Recent use of antibiotics 
@@ -373,7 +373,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09890                0.02360 
+    ##                0.80600                0.09880                0.02360 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01310                0.01260                0.00393 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -395,7 +395,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62700                   0.04420                   0.03380 
+    ##                   0.62700                   0.04410                   0.03380 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                   0.01530                   0.00927                   0.00909 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -406,7 +406,7 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                    0.0381                    0.0287                    0.0220 
+    ##                    0.0376                    0.0287                    0.0220 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                    0.0176                    0.0133                    0.0132 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
@@ -419,7 +419,7 @@ sub.tab
     ##                  3 months                   1 month                  2 months 
     ##                    0.2980                    0.2470                    0.0971 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0908                    0.0698                    0.0186 
+    ##                    0.0910                    0.0698                    0.0186 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                    0.0142                    0.0121                    0.0117 
     ## Recent use of antibiotics 
@@ -437,10 +437,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               339.9785            67.99013
-    ## 3rd Qu.             54.0000            43.00000
+    ## Mean               339.9809            67.99921
+    ## 3rd Qu.             54.0000            43.50000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2138.0000          2123.00000
+    ## NA's              2140.0000          2125.00000
 
 ### Lab analysis
 
@@ -457,7 +457,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8569       1882         94         80         14          5 
+    ##       8569       1884         94         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
@@ -469,7 +469,7 @@ lab.tab
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9006                                   408 
+    ##                                  9006                                   410 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   141 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -491,7 +491,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##    0.80500    0.17700    0.00883    0.00752    0.00132    0.00047 
+    ##    0.80500    0.17700    0.00883    0.00751    0.00132    0.00047 
     ## 
     ## $`16S variable region`
     ## 
@@ -503,7 +503,7 @@ lab.tab
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86300                               0.03910 
+    ##                               0.86300                               0.03930 
     ##                              Roche454                               RT-qPCR 
     ##                               0.03590                               0.01350 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -629,8 +629,8 @@ apply(exps[,div.cols], 2, table)
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1179   683     385             100      730
-    ## increased     92     897   517     258              82      556
-    ## unchanged    438    3433  1770    1376             366     1738
+    ## increased     92     898   517     258              83      557
+    ## unchanged    438    3434  1770    1381             367     1739
 
 Correspondence of Shannon diversity and Richness:
 
@@ -642,8 +642,8 @@ table(exps$Shannon, exps$Richness)
     ##            
     ##             decreased increased unchanged
     ##   decreased       397        21        90
-    ##   increased        15       276        85
-    ##   unchanged       174       137      1414
+    ##   increased        15       277        85
+    ##   unchanged       174       137      1415
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -719,6 +719,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Human immunodeficiency virus                                      0         4
     ## Insecticide                                                       0         4
     ## Prostate cancer                                                   1         5
+    ## Response to immune checkpoint inhibitor                           4         0
     ## Rheumatoid arthritis                                              9         5
     ## Sjogren syndrome                                                  0         4
     ## Urinary tract infection                                           2         6
@@ -739,7 +740,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Mood disorder                                                     0         3
     ## Postmenopausal osteoporosis                                       0         3
     ## Response to antiviral drug                                        2         5
-    ## Response to immune checkpoint inhibitor                           3         0
     ## SARS-CoV-2-related disease                                        0         3
     ## Schizophrenia                                                     1         4
     ## Spontaneous preterm birth                                        13        10
@@ -966,6 +966,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Human immunodeficiency virus                                      6
     ## Insecticide                                                       4
     ## Prostate cancer                                                  12
+    ## Response to immune checkpoint inhibitor                           3
     ## Rheumatoid arthritis                                             21
     ## Sjogren syndrome                                                  1
     ## Urinary tract infection                                          11
@@ -986,7 +987,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Mood disorder                                                     2
     ## Postmenopausal osteoporosis                                       2
     ## Response to antiviral drug                                       17
-    ## Response to immune checkpoint inhibitor                           2
     ## SARS-CoV-2-related disease                                        5
     ## Schizophrenia                                                    24
     ## Spontaneous preterm birth                                        11
@@ -1024,11 +1024,11 @@ tabDiv(exps, "Shannon", "Condition")
     ## Reproductive behaviour measurement                                3
     ## Response to anti-tuberculosis drug                               13
     ## Response to antibiotic                                           24
-    ## Response to antidepressant                                        5
+    ## Response to antidepressant                                        4
     ## Response to diet                                                 55
     ## Response to immunochemotherapy                                    3
     ## Response to opioid                                                2
-    ## Response to stress                                               12
+    ## Response to stress                                               13
     ## Sampling site                                                     7
     ## Simian immunodeficiency virus infection                           9
     ## Sleep duration                                                    2
@@ -1219,6 +1219,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Human immunodeficiency virus                                  0.000     0.400
     ## Insecticide                                                   0.000     0.500
     ## Prostate cancer                                               0.056     0.280
+    ## Response to immune checkpoint inhibitor                       0.570     0.000
     ## Rheumatoid arthritis                                          0.260     0.140
     ## Sjogren syndrome                                              0.000     0.800
     ## Urinary tract infection                                       0.110     0.320
@@ -1239,7 +1240,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Mood disorder                                                 0.000     0.600
     ## Postmenopausal osteoporosis                                   0.000     0.600
     ## Response to antiviral drug                                    0.083     0.210
-    ## Response to immune checkpoint inhibitor                       0.600     0.000
     ## SARS-CoV-2-related disease                                    0.000     0.380
     ## Schizophrenia                                                 0.034     0.140
     ## Spontaneous preterm birth                                     0.380     0.290
@@ -1277,11 +1277,11 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Reproductive behaviour measurement                            0.400     0.000
     ## Response to anti-tuberculosis drug                            0.260     0.320
     ## Response to antibiotic                                        0.140     0.190
-    ## Response to antidepressant                                    0.290     0.000
+    ## Response to antidepressant                                    0.330     0.000
     ## Response to diet                                              0.140     0.110
     ## Response to immunochemotherapy                                0.430     0.140
     ## Response to opioid                                            0.500     0.170
-    ## Response to stress                                            0.140     0.000
+    ## Response to stress                                            0.130     0.000
     ## Sampling site                                                 0.270     0.091
     ## Simian immunodeficiency virus infection                       0.000     0.180
     ## Sleep duration                                                0.500     0.170
@@ -1466,6 +1466,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Human immunodeficiency virus                                  0.600
     ## Insecticide                                                   0.500
     ## Prostate cancer                                               0.670
+    ## Response to immune checkpoint inhibitor                       0.430
     ## Rheumatoid arthritis                                          0.600
     ## Sjogren syndrome                                              0.200
     ## Urinary tract infection                                       0.580
@@ -1486,7 +1487,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Mood disorder                                                 0.400
     ## Postmenopausal osteoporosis                                   0.400
     ## Response to antiviral drug                                    0.710
-    ## Response to immune checkpoint inhibitor                       0.400
     ## SARS-CoV-2-related disease                                    0.620
     ## Schizophrenia                                                 0.830
     ## Spontaneous preterm birth                                     0.320
@@ -1524,11 +1524,11 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Reproductive behaviour measurement                            0.600
     ## Response to anti-tuberculosis drug                            0.420
     ## Response to antibiotic                                        0.670
-    ## Response to antidepressant                                    0.710
+    ## Response to antidepressant                                    0.670
     ## Response to diet                                              0.750
     ## Response to immunochemotherapy                                0.430
     ## Response to opioid                                            0.330
-    ## Response to stress                                            0.860
+    ## Response to stress                                            0.870
     ## Sampling site                                                 0.640
     ## Simian immunodeficiency virus infection                       0.820
     ## Sleep duration                                                0.330
@@ -2295,7 +2295,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 433       751      2041
+    ## Feces                                                 434       751      2042
     ## Vagina                                                 62        14        90
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2483,7 +2483,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              283       460      1035
+    ## Feces                              284       460      1036
     ## Sputum                               0        12        11
     ## Vagina                              20         8        32
     ## Posterior fornix of vagina          12         1         3
@@ -2621,7 +2621,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8694
+    ## [1] 8693
 
 Development of unique microbes captured over time:
 
@@ -2729,9 +2729,9 @@ top20
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##               1860               1270               1146               1113 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1094               1090                944                940 
+    ##               1093               1090                944                940 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                905                900                801                785 
+    ##                904                900                801                785 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
     ##                651                650                617                611 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
@@ -2776,7 +2776,7 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                941                655                597                394 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                673                493                394                306 
+    ##                672                493                394                306 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
     ##                479                412                498                407 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
@@ -2800,7 +2800,7 @@ top20.down
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
     ##                413                591                545                628 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                420                482                301                375 
+    ##                419                482                301                375 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
     ##                345                240                345                392 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
