@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17728    57
+    ## [1] 17732    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17728
+    ## [1] 17732
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17728
+    ## [1] 17732
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17301
+    ##    17306
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -245,7 +245,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                                    laboratory experiment 
     ##                                                                                      253 
     ##                                          cross-sectional observational, not case-control 
-    ##                                                                                      601 
+    ##                                                                                      600 
     ##                                                                             case-control 
     ##                                                                                      989
 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6831                       481                       368 
+    ##                      6830                       481                       368 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##               Oral cavity                    Rectum               Nasopharynx 
@@ -348,7 +348,7 @@ sub.tab
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
     ##                       132                       127                       125 
     ## Type II diabetes mellitus 
-    ##                       108 
+    ##                       109 
     ## 
     ## $`Antibiotics exclusion`
     ## 
@@ -412,7 +412,7 @@ sub.tab
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
     ##                    0.0123                    0.0118                    0.0117 
     ## Type II diabetes mellitus 
-    ##                    0.0101 
+    ##                    0.0102 
     ## 
     ## $`Antibiotics exclusion`
     ## 
@@ -437,8 +437,8 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               339.9809            67.99921
-    ## 3rd Qu.             54.0000            43.50000
+    ## Mean               339.9883            68.01078
+    ## 3rd Qu.             54.0000            44.00000
     ## Max.            308633.0000         10413.00000
     ## NA's              2140.0000          2125.00000
 
@@ -628,9 +628,9 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1179   683     385             100      730
+    ## decreased    105    1179   682     385             100      729
     ## increased     92     898   517     258              83      557
-    ## unchanged    438    3434  1770    1381             367     1739
+    ## unchanged    438    3433  1769    1379             367     1740
 
 Correspondence of Shannon diversity and Richness:
 
@@ -643,7 +643,7 @@ table(exps$Shannon, exps$Richness)
     ##             decreased increased unchanged
     ##   decreased       397        21        90
     ##   increased        15       277        85
-    ##   unchanged       174       137      1415
+    ##   unchanged       173       137      1416
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -941,7 +941,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Mastitis                                                          2
     ## Parkinson's disease                                              95
     ## Response to allogeneic hematopoietic stem cell transplant         0
-    ## Type II diabetes mellitus                                        44
+    ## Type II diabetes mellitus                                        43
     ## Bacterial vaginosis                                               0
     ## Bronchiectasis                                                    0
     ## Cutaneous melanoma                                                0
@@ -1005,7 +1005,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Diffuse large B-cell lymphoma                                     9
     ## Down syndrome                                                    11
     ## Eczema                                                           10
-    ## Endometriosis                                                    30
+    ## Endometriosis                                                    31
     ## Environmental exposure measurement                                4
     ## Environmental factor                                             22
     ## Esophageal adenocarcinoma                                         4
@@ -1042,7 +1042,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Treatment                                                        10
     ## Tuberculosis                                                      0
     ## Acute respiratory failure                                         0
-    ## Adenomyosis                                                       9
+    ## Adenomyosis                                                       8
     ## Age-related macular degeneration                                  4
     ## Air pollution                                                     3
     ## Anxiety disorder                                                  7
@@ -1194,7 +1194,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Mastitis                                                      0.000     0.750
     ## Parkinson's disease                                           0.160     0.110
     ## Response to allogeneic hematopoietic stem cell transplant     0.000     1.000
-    ## Type II diabetes mellitus                                     0.190     0.097
+    ## Type II diabetes mellitus                                     0.200     0.098
     ## Bacterial vaginosis                                           0.860     0.140
     ## Bronchiectasis                                                0.000     1.000
     ## Cutaneous melanoma                                            0.000     1.000
@@ -1258,7 +1258,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Diffuse large B-cell lymphoma                                 0.000     0.180
     ## Down syndrome                                                 0.000     0.150
     ## Eczema                                                        0.000     0.170
-    ## Endometriosis                                                 0.079     0.130
+    ## Endometriosis                                                 0.077     0.130
     ## Environmental exposure measurement                            0.250     0.420
     ## Environmental factor                                          0.210     0.150
     ## Esophageal adenocarcinoma                                     0.000     0.330
@@ -1295,7 +1295,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Treatment                                                     0.280     0.170
     ## Tuberculosis                                                  0.380     0.620
     ## Acute respiratory failure                                     0.550     0.450
-    ## Adenomyosis                                                   0.100     0.000
+    ## Adenomyosis                                                   0.110     0.000
     ## Age-related macular degeneration                              0.000     0.200
     ## Air pollution                                                 0.440     0.380
     ## Anxiety disorder                                              0.000     0.120
@@ -1441,7 +1441,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Mastitis                                                      0.250
     ## Parkinson's disease                                           0.740
     ## Response to allogeneic hematopoietic stem cell transplant     0.000
-    ## Type II diabetes mellitus                                     0.710
+    ## Type II diabetes mellitus                                     0.700
     ## Bacterial vaginosis                                           0.000
     ## Bronchiectasis                                                0.000
     ## Cutaneous melanoma                                            0.000
@@ -1542,7 +1542,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Treatment                                                     0.560
     ## Tuberculosis                                                  0.000
     ## Acute respiratory failure                                     0.000
-    ## Adenomyosis                                                   0.900
+    ## Adenomyosis                                                   0.890
     ## Age-related macular degeneration                              0.800
     ## Air pollution                                                 0.190
     ## Anxiety disorder                                              0.880
@@ -1746,7 +1746,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Transplant outcome measurement                                    0         2
     ## Treatment                                                         5         7
     ## Tuberculosis                                                      3         5
-    ## Adenomyosis                                                       1         2
     ## Atopic eczema                                                     2         1
     ## Autism spectrum disorder                                          5         6
     ## Biological sex                                                    0         1
@@ -1783,6 +1782,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Type I diabetes mellitus                                          0         1
     ## Abnormal stool composition                                        0         0
     ## Acute pancreatitis                                                0         0
+    ## Adenomyosis                                                       1         1
     ## Attention deficit-hyperactivity disorder                          0         0
     ## Bacterial vaginosis                                               1         1
     ## Cervical cancer                                                   2         2
@@ -1865,7 +1865,7 @@ tabDiv(exps, "Richness", "Condition")
     ## COVID-19                                                         26
     ## Delivery measurement                                              8
     ## Depressive disorder                                               4
-    ## Endometriosis                                                    20
+    ## Endometriosis                                                    21
     ## Food allergy                                                      9
     ## Graves disease                                                    6
     ## Hematopoietic stem cell                                           3
@@ -1903,7 +1903,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Transplant outcome measurement                                    5
     ## Treatment                                                        11
     ## Tuberculosis                                                      0
-    ## Adenomyosis                                                       6
     ## Atopic eczema                                                     6
     ## Autism spectrum disorder                                          0
     ## Biological sex                                                   11
@@ -1940,6 +1939,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Type I diabetes mellitus                                          4
     ## Abnormal stool composition                                        6
     ## Acute pancreatitis                                               15
+    ## Adenomyosis                                                       6
     ## Attention deficit-hyperactivity disorder                          5
     ## Bacterial vaginosis                                               3
     ## Cervical cancer                                                   4
@@ -2028,7 +2028,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## COVID-19                                                      0.270     0.320
     ## Delivery measurement                                          0.310     0.077
     ## Depressive disorder                                           0.000     0.430
-    ## Endometriosis                                                 0.160     0.040
+    ## Endometriosis                                                 0.150     0.038
     ## Food allergy                                                  0.000     0.250
     ## Graves disease                                                0.150     0.380
     ## Hematopoietic stem cell                                       0.000     0.500
@@ -2066,7 +2066,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Transplant outcome measurement                                0.000     0.290
     ## Treatment                                                     0.220     0.300
     ## Tuberculosis                                                  0.380     0.620
-    ## Adenomyosis                                                   0.110     0.220
     ## Atopic eczema                                                 0.220     0.110
     ## Autism spectrum disorder                                      0.450     0.550
     ## Biological sex                                                0.000     0.083
@@ -2103,6 +2102,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Type I diabetes mellitus                                      0.000     0.200
     ## Abnormal stool composition                                    0.000     0.000
     ## Acute pancreatitis                                            0.000     0.000
+    ## Adenomyosis                                                   0.120     0.120
     ## Attention deficit-hyperactivity disorder                      0.000     0.000
     ## Bacterial vaginosis                                           0.200     0.200
     ## Cervical cancer                                               0.250     0.250
@@ -2185,7 +2185,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## COVID-19                                                       0.41
     ## Delivery measurement                                           0.62
     ## Depressive disorder                                            0.57
-    ## Endometriosis                                                  0.80
+    ## Endometriosis                                                  0.81
     ## Food allergy                                                   0.75
     ## Graves disease                                                 0.46
     ## Hematopoietic stem cell                                        0.50
@@ -2223,7 +2223,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Transplant outcome measurement                                 0.71
     ## Treatment                                                      0.48
     ## Tuberculosis                                                   0.00
-    ## Adenomyosis                                                    0.67
     ## Atopic eczema                                                  0.67
     ## Autism spectrum disorder                                       0.00
     ## Biological sex                                                 0.92
@@ -2260,6 +2259,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Type I diabetes mellitus                                       0.80
     ## Abnormal stool composition                                     1.00
     ## Acute pancreatitis                                             1.00
+    ## Adenomyosis                                                    0.75
     ## Attention deficit-hyperactivity disorder                       1.00
     ## Bacterial vaginosis                                            0.60
     ## Cervical cancer                                                0.50
@@ -2295,7 +2295,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 434       751      2042
+    ## Feces                                                 434       751      2040
     ## Vagina                                                 62        14        90
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2340,7 +2340,7 @@ tabDiv(exps, "Shannon", "Body site")
     ## Colostrum                                               3         1         4
     ## Conjunctiva                                             1         3        12
     ## Conjunctival sac                                        1         3         3
-    ## Endometrium                                             2         0        17
+    ## Endometrium                                             2         0        18
     ## Esophagus                                               0         2         4
     ## Forelimb skin                                           2         0         4
     ## Milk                                                    2         4        22
@@ -2434,7 +2434,7 @@ tabDiv(exps, "Shannon", "Body site", perc = TRUE)
     ## Colostrum                                           0.380     0.120     0.500
     ## Conjunctiva                                         0.062     0.190     0.750
     ## Conjunctival sac                                    0.140     0.430     0.430
-    ## Endometrium                                         0.110     0.000     0.890
+    ## Endometrium                                         0.100     0.000     0.900
     ## Esophagus                                           0.000     0.330     0.670
     ## Forelimb skin                                       0.330     0.000     0.670
     ## Milk                                                0.071     0.140     0.790
@@ -2483,7 +2483,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              284       460      1036
+    ## Feces                              284       460      1035
     ## Sputum                               0        12        11
     ## Vagina                              20         8        32
     ## Posterior fornix of vagina          12         1         3
@@ -2502,12 +2502,12 @@ tabDiv(exps, "Richness", "Body site")
     ## Uterine cervix,Vaginal fluid         7         2         1
     ## Conjunctival sac                     0         4         1
     ## Throat                               1         5         5
+    ## Vaginal fluid                        4         0         3
     ## Ascending colon                      3         0         6
     ## Colon                               10         7        19
     ## Colostrum                            3         0         2
     ## Nasopharynx                         12         9        26
     ## Small intestine                      1         4         0
-    ## Vaginal fluid                        4         1         2
     ## Anal canal                           0         2         8
     ## Cecum mucosa                         2         4         1
     ## Colorectal mucosa                    2         0        18
@@ -2522,7 +2522,7 @@ tabDiv(exps, "Richness", "Body site")
     ## Buccal mucosa                        3         2         6
     ## Caecum                               5         6        12
     ## Dental plaque                        2         3         6
-    ## Endometrium                          1         0        15
+    ## Endometrium                          1         0        16
     ## feces                                1         2         4
     ## Intestine                            2         1        16
     ## Meconium                             3         4        17
@@ -2566,12 +2566,12 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## Uterine cervix,Vaginal fluid     0.700     0.200      0.10
     ## Conjunctival sac                 0.000     0.800      0.20
     ## Throat                           0.091     0.450      0.45
+    ## Vaginal fluid                    0.570     0.000      0.43
     ## Ascending colon                  0.330     0.000      0.67
     ## Colon                            0.280     0.190      0.53
     ## Colostrum                        0.600     0.000      0.40
     ## Nasopharynx                      0.260     0.190      0.55
     ## Small intestine                  0.200     0.800      0.00
-    ## Vaginal fluid                    0.570     0.140      0.29
     ## Anal canal                       0.000     0.200      0.80
     ## Cecum mucosa                     0.290     0.570      0.14
     ## Colorectal mucosa                0.100     0.000      0.90
@@ -2586,7 +2586,7 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## Buccal mucosa                    0.270     0.180      0.55
     ## Caecum                           0.220     0.260      0.52
     ## Dental plaque                    0.180     0.270      0.55
-    ## Endometrium                      0.062     0.000      0.94
+    ## Endometrium                      0.059     0.000      0.94
     ## feces                            0.140     0.290      0.57
     ## Intestine                        0.110     0.053      0.84
     ## Meconium                         0.120     0.170      0.71
@@ -2678,7 +2678,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.994   9.000 467.000
+    ##   1.000   2.000   4.000   7.993   9.000 467.000
 
 ``` r
 
@@ -2693,7 +2693,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8038
+    ## [1] 8043
 
 ### Microbe co-occurrence
 
@@ -2727,15 +2727,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1860               1270               1146               1113 
+    ##               1862               1271               1148               1114 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1093               1090                944                940 
+    ##               1093               1090                945                941 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                904                900                801                785 
+    ##                904                903                800                786 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                651                650                617                611 
+    ##                653                650                617                611 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                589                562                556                540
+    ##                589                565                556                540
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2774,15 +2774,15 @@ top20.up
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                941                655                597                394 
+    ##                941                656                598                394 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                672                493                394                306 
+    ##                672                493                395                306 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                479                412                498                407 
+    ##                479                413                498                409 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
     ##                300                406                266                213 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                369                279                283                235
+    ##                369                282                283                235
 
 ``` r
 
@@ -2796,13 +2796,13 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                912                607                544                713 
+    ##                914                607                545                714 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                413                591                545                628 
+    ##                413                591                545                629 
     ##    Parabacteroides          Alistipes      Lactobacillus         Prevotella 
-    ##                419                482                301                375 
+    ##                419                484                300                374 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                345                240                345                392 
+    ##                347                240                345                392 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
     ##                217                277                266                299
 
