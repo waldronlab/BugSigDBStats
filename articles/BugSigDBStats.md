@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17727    57
+    ## [1] 17732    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2466
+    ## [1] 2467
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17727
+    ## [1] 17732
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17727
+    ## [1] 17732
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17301
+    ##    17307
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -200,54 +200,72 @@ sds <- lapply(spl, unique)
 sort(lengths(sds), decreasing = FALSE)
 ```
 
-    ##                                                 case-control,randomized controlled trial 
-    ##                                                                                        1 
     ##              cross-sectional observational, not case-control,randomized controlled trial 
     ##                                                                                        1 
-    ## cross-sectional observational, not case-control,time series / longitudinal observational 
+    ##                                        laboratory experiment,randomized controlled trial 
+    ##                                                                                        1 
+    ##                                                         meta-analysis,prospective cohort 
+    ##                                                                                        1 
+    ##                                                 prospective cohort,laboratory experiment 
+    ##                                                                                        1 
+    ##                                                         prospective cohort,meta-analysis 
     ##                                                                                        1 
     ##                                           prospective cohort,randomized controlled trial 
     ##                                                                                        1 
-    ##                                                      laboratory experiment,meta-analysis 
+    ##                                                 randomized controlled trial,case-control 
+    ##                                                                                        1 
+    ## time series / longitudinal observational,cross-sectional observational, not case-control 
+    ##                                                                                        1 
+    ##                    cross-sectional observational, not case-control,laboratory experiment 
     ##                                                                                        2 
-    ##                                                         meta-analysis,prospective cohort 
+    ##                                                      meta-analysis,laboratory experiment 
+    ##                                                                                        2 
+    ##                                    time series / longitudinal observational,case-control 
+    ##                                                                                        2 
+    ##                     time series / longitudinal observational,randomized controlled trial 
     ##                                                                                        2 
     ##                                                          case-control,prospective cohort 
     ##                                                                                        3 
-    ##                       cross-sectional observational, not case-control,prospective cohort 
-    ##                                                                                        4 
+    ##                    laboratory experiment,cross-sectional observational, not case-control 
+    ##                                                                                        3 
     ##                                                 laboratory experiment,prospective cohort 
-    ##                                                                                        4 
-    ##                              prospective cohort,time series / longitudinal observational 
-    ##                                                                                        4 
-    ##                    cross-sectional observational, not case-control,laboratory experiment 
-    ##                                                                                        5 
-    ##                                        laboratory experiment,randomized controlled trial 
-    ##                                                                                        5 
+    ##                                                                                        3 
     ##                     randomized controlled trial,time series / longitudinal observational 
-    ##                                                                                        5 
+    ##                                                                                        3 
+    ##                                                       laboratory experiment,case-control 
+    ##                                                                                        4 
     ##                           laboratory experiment,time series / longitudinal observational 
-    ##                                                                                        8 
+    ##                                                                                        4 
+    ##                                                               meta-analysis,case-control 
+    ##                                                                                        4 
+    ##                       prospective cohort,cross-sectional observational, not case-control 
+    ##                                                                                        4 
+    ##                                        randomized controlled trial,laboratory experiment 
+    ##                                                                                        4 
+    ##                           time series / longitudinal observational,laboratory experiment 
+    ##                                                                                        4 
+    ##                              time series / longitudinal observational,prospective cohort 
+    ##                                                                                        4 
     ##                                                               case-control,meta-analysis 
-    ##                                                                                        9 
+    ##                                                                                        5 
     ##                                    case-control,time series / longitudinal observational 
-    ##                                                                                        9 
+    ##                                                                                        7 
     ##                                                       case-control,laboratory experiment 
-    ##                                                                                       16 
+    ##                                                                                       12 
     ##                                                                            meta-analysis 
     ##                                                                                       37 
     ##                                                              randomized controlled trial 
     ##                                                                                      107 
     ##                                                 time series / longitudinal observational 
-    ##                                                                                      178 
+    ##                                                                                      179 
     ##                                                                       prospective cohort 
-    ##                                                                                      226 
+    ##                                                                                      225 
     ##                                                                    laboratory experiment 
     ##                                                                                      253 
     ##                                          cross-sectional observational, not case-control 
     ##                                                                                      600 
     ##                                                                             case-control 
-    ##                                                                                      991
+    ##                                                                                      992
 
 ## Experiment stats
 
@@ -309,7 +327,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8810                   1081                    258 
+    ##                   8815                   1081                    258 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,7 +338,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4007                     1650                      375 
+    ##                     4012                     1650                      375 
     ##                    Spain              South Korea                  Germany 
     ##                      286                      252                      246 
     ##                    Italy                   Canada                  Denmark 
@@ -331,7 +349,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6832                       481                       368 
+    ##                      6837                       481                       368 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##                    Rectum               Nasopharynx               Oral cavity 
@@ -342,7 +360,7 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                       403                       308                       236 
+    ##                       399                       308                       236 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                       189                       143                       142 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
@@ -353,9 +371,9 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                      1475                      1220                       480 
+    ##                      1476                      1220                       480 
     ##                  6 months                   2 weeks                    1 week 
-    ##                       451                       345                        92 
+    ##                       454                       345                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                        70                        60                        58 
     ## Recent use of antibiotics 
@@ -373,20 +391,20 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09890                0.02360 
+    ##                0.80600                0.09880                0.02360 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01310                0.01260                0.00393 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                0.00375                0.00302                0.00256 
     ##    Macaca fascicularis 
-    ##                0.00220 
+    ##                0.00219 
     ## 
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
     ##                   0.3670                   0.1510                   0.0343 
     ##                    Spain              South Korea                  Germany 
-    ##                   0.0262                   0.0231                   0.0225 
+    ##                   0.0262                   0.0230                   0.0225 
     ##                    Italy                   Canada                  Denmark 
     ##                   0.0213                   0.0200                   0.0179 
     ##           United Kingdom 
@@ -395,31 +413,31 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62700                   0.04420                   0.03380 
+    ##                   0.62700                   0.04410                   0.03380 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                   0.01530                   0.00927                   0.00909 
     ##                    Rectum               Nasopharynx               Oral cavity 
-    ##                   0.00790                   0.00780                   0.00780 
+    ##                   0.00789                   0.00780                   0.00780 
     ##                     Mouth 
     ##                   0.00707 
     ## 
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                    0.0376                    0.0287                    0.0220 
+    ##                    0.0372                    0.0287                    0.0220 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                    0.0176                    0.0133                    0.0132 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
-    ##                    0.0123                    0.0119                    0.0117 
+    ##                    0.0123                    0.0118                    0.0117 
     ## Type II diabetes mellitus 
     ##                    0.0104 
     ## 
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.2980                    0.2470                    0.0970 
+    ##                    0.2980                    0.2460                    0.0969 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0912                    0.0697                    0.0186 
+    ##                    0.0917                    0.0697                    0.0186 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                    0.0141                    0.0121                    0.0117 
     ## Recent use of antibiotics 
@@ -434,13 +452,13 @@ ssize
 ```
 
     ##         Group 0 sample size Group 1 sample size
-    ## Min.                 0.0000              1.0000
-    ## 1st Qu.             12.0000             10.0000
-    ## Median              25.0000             22.0000
-    ## Mean               340.1755             67.6454
-    ## 3rd Qu.             54.0000             44.0000
-    ## Max.            308633.0000          10413.0000
-    ## NA's              2142.0000           2126.0000
+    ## Min.                 0.0000             1.00000
+    ## 1st Qu.             12.0000            10.00000
+    ## Median              25.0000            22.00000
+    ## Mean               339.9942            67.62952
+    ## 3rd Qu.             54.0000            44.00000
+    ## Max.            308633.0000         10413.00000
+    ## NA's              2141.0000          2125.00000
 
 ### Lab analysis
 
@@ -457,19 +475,19 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8567       1883         94         80         14          5 
+    ##       8569       1886         94         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      4012      2278       419       260       216       205       161        94 
+    ##      4013      2278       419       260       216       205       161        94 
     ##  23456789        56 
     ##        90        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9002                                   410 
+    ##                                  9007                                   410 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   141 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -491,7 +509,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##    0.80500    0.17700    0.00883    0.00752    0.00132    0.00047 
+    ##    0.80500    0.17700    0.00883    0.00751    0.00131    0.00047 
     ## 
     ## $`16S variable region`
     ## 
@@ -511,7 +529,7 @@ lab.tab
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
     ##                               0.00584                               0.00393 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
-    ##                               0.00307                               0.00297
+    ##                               0.00306                               0.00297
 
 ### Statistical analysis
 
@@ -628,9 +646,9 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1179   683     385             100      729
-    ## increased     92     899   517     258              83      557
-    ## unchanged    438    3433  1769    1379             367     1740
+    ## decreased    104    1180   683     383             100      730
+    ## increased     92     902   517     258              83      557
+    ## unchanged    436    3430  1766    1378             367     1737
 
 Correspondence of Shannon diversity and Richness:
 
@@ -641,9 +659,9 @@ table(exps$Shannon, exps$Richness)
 
     ##            
     ##             decreased increased unchanged
-    ##   decreased       397        21        90
+    ##   decreased       398        21        90
     ##   increased        15       277        85
-    ##   unchanged       173       137      1416
+    ##   unchanged       173       137      1413
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -690,6 +708,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Autism spectrum disorder                                          7         1
     ## Brain hypoxia-Ischemia                                            0         6
     ## Cervical intraepithelial neoplasia                                6         0
+    ## Constitutional deficiency anemia                                  6         0
     ## Graves disease                                                    1         7
     ## Mastitis                                                          0         6
     ## Parkinson's disease                                              20        14
@@ -715,7 +734,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Ethnic group                                                      5         9
     ## Female infertility                                                4         0
     ## Food allergy                                                      6         2
-    ## Gestational diabetes                                              7         3
     ## Human immunodeficiency virus                                      0         4
     ## Insecticide                                                       0         4
     ## Prostate cancer                                                   1         5
@@ -731,6 +749,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Cervical Intraepithelial Neoplasia Grade 2/3                      3         0
     ## Disease recurrence                                                0         3
     ## Extraction protocol                                              23        26
+    ## Gestational diabetes                                              7         4
     ## Hematopoietic stem cell                                           0         3
     ## Hypertension                                                      7         4
     ## Hypothyroidism                                                    0         3
@@ -937,6 +956,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Autism spectrum disorder                                         12
     ## Brain hypoxia-Ischemia                                            3
     ## Cervical intraepithelial neoplasia                                2
+    ## Constitutional deficiency anemia                                  0
     ## Graves disease                                                    7
     ## Mastitis                                                          2
     ## Parkinson's disease                                              95
@@ -962,7 +982,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Ethnic group                                                     11
     ## Female infertility                                                3
     ## Food allergy                                                     19
-    ## Gestational diabetes                                             43
     ## Human immunodeficiency virus                                      6
     ## Insecticide                                                       4
     ## Prostate cancer                                                  12
@@ -978,6 +997,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Cervical Intraepithelial Neoplasia Grade 2/3                      2
     ## Disease recurrence                                                7
     ## Extraction protocol                                              21
+    ## Gestational diabetes                                             43
     ## Hematopoietic stem cell                                           3
     ## Hypertension                                                     13
     ## Hypothyroidism                                                    4
@@ -1069,7 +1089,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Hypertrophy                                                       4
     ## Infant                                                            4
     ## Liver enzyme measurement                                          5
-    ## Major depressive disorder                                         9
+    ## Major depressive disorder                                         8
     ## Menopause                                                         5
     ## Multiple myeloma                                                  0
     ## Myocardial infarction                                             8
@@ -1190,6 +1210,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Autism spectrum disorder                                      0.350     0.050
     ## Brain hypoxia-Ischemia                                        0.000     0.670
     ## Cervical intraepithelial neoplasia                            0.750     0.000
+    ## Constitutional deficiency anemia                              1.000     0.000
     ## Graves disease                                                0.067     0.470
     ## Mastitis                                                      0.000     0.750
     ## Parkinson's disease                                           0.160     0.110
@@ -1215,7 +1236,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Ethnic group                                                  0.200     0.360
     ## Female infertility                                            0.570     0.000
     ## Food allergy                                                  0.220     0.074
-    ## Gestational diabetes                                          0.130     0.057
     ## Human immunodeficiency virus                                  0.000     0.400
     ## Insecticide                                                   0.000     0.500
     ## Prostate cancer                                               0.056     0.280
@@ -1231,6 +1251,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.600     0.000
     ## Disease recurrence                                            0.000     0.300
     ## Extraction protocol                                           0.330     0.370
+    ## Gestational diabetes                                          0.130     0.074
     ## Hematopoietic stem cell                                       0.000     0.500
     ## Hypertension                                                  0.290     0.170
     ## Hypothyroidism                                                0.000     0.430
@@ -1322,7 +1343,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Hypertrophy                                                   0.200     0.000
     ## Infant                                                        0.200     0.000
     ## Liver enzyme measurement                                      0.000     0.170
-    ## Major depressive disorder                                     0.000     0.100
+    ## Major depressive disorder                                     0.000     0.110
     ## Menopause                                                     0.200     0.300
     ## Multiple myeloma                                              0.400     0.600
     ## Myocardial infarction                                         0.091     0.180
@@ -1437,6 +1458,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Autism spectrum disorder                                      0.600
     ## Brain hypoxia-Ischemia                                        0.330
     ## Cervical intraepithelial neoplasia                            0.250
+    ## Constitutional deficiency anemia                              0.000
     ## Graves disease                                                0.470
     ## Mastitis                                                      0.250
     ## Parkinson's disease                                           0.740
@@ -1462,7 +1484,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Ethnic group                                                  0.440
     ## Female infertility                                            0.430
     ## Food allergy                                                  0.700
-    ## Gestational diabetes                                          0.810
     ## Human immunodeficiency virus                                  0.600
     ## Insecticide                                                   0.500
     ## Prostate cancer                                               0.670
@@ -1478,6 +1499,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.400
     ## Disease recurrence                                            0.700
     ## Extraction protocol                                           0.300
+    ## Gestational diabetes                                          0.800
     ## Hematopoietic stem cell                                       0.500
     ## Hypertension                                                  0.540
     ## Hypothyroidism                                                0.570
@@ -1569,7 +1591,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Hypertrophy                                                   0.800
     ## Infant                                                        0.800
     ## Liver enzyme measurement                                      0.830
-    ## Major depressive disorder                                     0.900
+    ## Major depressive disorder                                     0.890
     ## Menopause                                                     0.500
     ## Multiple myeloma                                              0.000
     ## Myocardial infarction                                         0.730
@@ -1759,7 +1781,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Down syndrome                                                     1         0
     ## Ethnic group                                                      3         2
     ## Exposure                                                          1         2
-    ## Gestational diabetes                                              7         6
     ## Glioma                                                            1         2
     ## Heart failure                                                     2         3
     ## Hepatic steatosis                                                 0         1
@@ -1791,6 +1812,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Diet measurement                                                  0         0
     ## Endometrial cancer                                                2         2
     ## Endometrial carcinoma                                             0         0
+    ## Gestational diabetes                                              7         7
     ## Head and neck squamous cell carcinoma                             0         0
     ## Hepatocellular carcinoma                                          3         3
     ## HIV mother to child transmission                                  0         0
@@ -1852,7 +1874,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Dry eye syndrome                                                  4
     ## Epilepsy                                                          3
     ## Fungal infectious disease                                         2
-    ## Major depressive disorder                                         4
+    ## Major depressive disorder                                         3
     ## Non-alcoholic steatohepatitis                                     1
     ## Obesity                                                          29
     ## Response to diet                                                 20
@@ -1916,7 +1938,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Down syndrome                                                     9
     ## Ethnic group                                                      1
     ## Exposure                                                          2
-    ## Gestational diabetes                                             32
     ## Glioma                                                            2
     ## Heart failure                                                     4
     ## Hepatic steatosis                                                 6
@@ -1948,6 +1969,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Diet measurement                                                  7
     ## Endometrial cancer                                                9
     ## Endometrial carcinoma                                             5
+    ## Gestational diabetes                                             32
     ## Head and neck squamous cell carcinoma                            11
     ## Hepatocellular carcinoma                                          0
     ## HIV mother to child transmission                                  8
@@ -2015,7 +2037,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Dry eye syndrome                                              0.000     0.500
     ## Epilepsy                                                      0.570     0.000
     ## Fungal infectious disease                                     0.000     0.670
-    ## Major depressive disorder                                     0.500     0.000
+    ## Major depressive disorder                                     0.570     0.000
     ## Non-alcoholic steatohepatitis                                 0.140     0.710
     ## Obesity                                                       0.240     0.160
     ## Response to diet                                              0.170     0.280
@@ -2079,7 +2101,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Down syndrome                                                 0.100     0.000
     ## Ethnic group                                                  0.500     0.330
     ## Exposure                                                      0.200     0.400
-    ## Gestational diabetes                                          0.160     0.130
     ## Glioma                                                        0.200     0.400
     ## Heart failure                                                 0.220     0.330
     ## Hepatic steatosis                                             0.000     0.140
@@ -2111,6 +2132,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Diet measurement                                              0.000     0.000
     ## Endometrial cancer                                            0.150     0.150
     ## Endometrial carcinoma                                         0.000     0.000
+    ## Gestational diabetes                                          0.150     0.150
     ## Head and neck squamous cell carcinoma                         0.000     0.000
     ## Hepatocellular carcinoma                                      0.500     0.500
     ## HIV mother to child transmission                              0.000     0.000
@@ -2172,7 +2194,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Dry eye syndrome                                               0.50
     ## Epilepsy                                                       0.43
     ## Fungal infectious disease                                      0.33
-    ## Major depressive disorder                                      0.50
+    ## Major depressive disorder                                      0.43
     ## Non-alcoholic steatohepatitis                                  0.14
     ## Obesity                                                        0.59
     ## Response to diet                                               0.56
@@ -2236,7 +2258,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Down syndrome                                                  0.90
     ## Ethnic group                                                   0.17
     ## Exposure                                                       0.40
-    ## Gestational diabetes                                           0.71
     ## Glioma                                                         0.40
     ## Heart failure                                                  0.44
     ## Hepatic steatosis                                              0.86
@@ -2268,6 +2289,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Diet measurement                                               1.00
     ## Endometrial cancer                                             0.69
     ## Endometrial carcinoma                                          1.00
+    ## Gestational diabetes                                           0.70
     ## Head and neck squamous cell carcinoma                          1.00
     ## Hepatocellular carcinoma                                       0.00
     ## HIV mother to child transmission                               1.00
@@ -2295,7 +2317,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 435       751      2040
+    ## Feces                                                 438       752      2037
     ## Vagina                                                 62        14        90
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2389,7 +2411,7 @@ tabDiv(exps, "Shannon", "Body site", perc = TRUE)
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                               0.130     0.230     0.630
+    ## Feces                                               0.140     0.230     0.630
     ## Vagina                                              0.370     0.084     0.540
     ## Posterior fornix of vagina                          0.560     0.062     0.380
     ## Sputum                                              0.130     0.430     0.430
@@ -2483,7 +2505,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              284       460      1035
+    ## Feces                              284       461      1032
     ## Sputum                               0        12        11
     ## Vagina                              20         8        32
     ## Posterior fornix of vagina          12         1         3
@@ -2678,7 +2700,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.996   9.000 467.000
+    ##   1.000   2.000   4.000   7.993   9.000 467.000
 
 ``` r
 
@@ -2727,15 +2749,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1862               1270               1147               1114 
+    ##               1862               1269               1147               1114 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1091               1090                945                941 
+    ##               1093               1090                945                940 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                904                904                800                786 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                653                650                617                611 
+    ##                652                650                617                611 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                588                565                555                540
+    ##                588                565                556                540
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2774,15 +2796,15 @@ top20.up
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                942                656                598                394 
+    ##                944                655                598                394 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                672                493                395                306 
+    ##                673                493                395                307 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                414                479                498                409 
+    ##                414                481                498                409 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                300                406                266                213 
+    ##                299                406                266                213 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                369                282                283                235
+    ##                369                282                284                235
 
 ``` r
 
@@ -2796,11 +2818,11 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                914                608                545                714 
+    ##                912                608                545                714 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                413                591                545                629 
+    ##                414                591                545                627 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                484                419                300                374 
+    ##                484                417                300                374 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
     ##                347                240                345                392 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
