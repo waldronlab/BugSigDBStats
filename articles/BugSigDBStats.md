@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17754    57
+    ## [1] 17777    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2476
+    ## [1] 2481
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17754
+    ## [1] 17777
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17754
+    ## [1] 17777
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17330
+    ##    17353
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -259,13 +259,13 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                 time series / longitudinal observational 
     ##                                                                                      180 
     ##                                                                       prospective cohort 
-    ##                                                                                      226 
+    ##                                                                                      227 
     ##                                                                    laboratory experiment 
-    ##                                                                                      254 
+    ##                                                                                      255 
     ##                                          cross-sectional observational, not case-control 
-    ##                                                                                      604 
+    ##                                                                                      607 
     ##                                                                             case-control 
-    ##                                                                                      994
+    ##                                                                                      995
 
 ## Experiment stats
 
@@ -327,7 +327,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8824                   1081                    260 
+    ##                   8836                   1081                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -338,18 +338,18 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4016                     1652                      377 
+    ##                     4016                     1654                      377 
     ##                    Spain              South Korea                  Germany 
-    ##                      286                      252                      246 
+    ##                      290                      252                      246 
     ##                    Italy                   Canada                  Denmark 
     ##                      233                      219                      196 
     ##           United Kingdom 
-    ##                      169 
+    ##                      171 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6843                       482                       369 
+    ##                      6854                       482                       370 
     ## Subgingival dental plaque                     Colon                    Caecum 
     ##                       167                       101                        99 
     ##                    Rectum               Nasopharynx               Oral cavity 
@@ -371,7 +371,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                      1476                      1221                       480 
+    ##                      1480                      1221                       480 
     ##                  6 months                   2 weeks                    1 week 
     ##                       453                       345                        92 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
@@ -391,11 +391,11 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09870                0.02370 
+    ##                0.80600                0.09860                0.02380 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
-    ##                0.01310                0.01260                0.00393 
+    ##                0.01300                0.01260                0.00392 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
-    ##                0.00374                0.00301                0.00256 
+    ##                0.00374                0.00301                0.00255 
     ##    Macaca fascicularis 
     ##                0.00219 
     ## 
@@ -404,27 +404,27 @@ sub.tab
     ##                    China United States of America                    Japan 
     ##                   0.3670                   0.1510                   0.0344 
     ##                    Spain              South Korea                  Germany 
-    ##                   0.0261                   0.0230                   0.0225 
+    ##                   0.0265                   0.0230                   0.0225 
     ##                    Italy                   Canada                  Denmark 
     ##                   0.0213                   0.0200                   0.0179 
     ##           United Kingdom 
-    ##                   0.0154 
+    ##                   0.0156 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62700                   0.04420                   0.03380 
+    ##                   0.62800                   0.04410                   0.03390 
     ## Subgingival dental plaque                     Colon                    Caecum 
-    ##                   0.01530                   0.00926                   0.00908 
+    ##                   0.01530                   0.00925                   0.00907 
     ##                    Rectum               Nasopharynx               Oral cavity 
-    ##                   0.00788                   0.00779                   0.00779 
+    ##                   0.00787                   0.00778                   0.00778 
     ##                     Mouth 
-    ##                   0.00706 
+    ##                   0.00705 
     ## 
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                    0.0372                    0.0288                    0.0220 
+    ##                    0.0371                    0.0288                    0.0220 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                    0.0176                    0.0133                    0.0132 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
@@ -435,9 +435,9 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                  3 months                   1 month                  2 months 
-    ##                    0.2970                    0.2460                    0.0966 
+    ##                    0.2980                    0.2460                    0.0965 
     ##                  6 months                   2 weeks                    1 week 
-    ##                    0.0912                    0.0694                    0.0185 
+    ##                    0.0911                    0.0694                    0.0185 
     ##  Currently on antibiotics     Recent antibiotic use                   6 weeks 
     ##                    0.0165                    0.0121                    0.0117 
     ## Recent use of antibiotics 
@@ -455,10 +455,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               339.6806            67.56052
+    ## Mean               339.3057            67.47889
     ## 3rd Qu.             54.0000            44.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2142.0000          2125.00000
+    ## NA's              2144.0000          2127.00000
 
 ### Lab analysis
 
@@ -475,23 +475,23 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8581       1885         94         80         14          5 
+    ##       8593       1886         94         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      4017      2282       419       260       216       207       161        94 
+    ##      4016      2288       421       260       216       208       161        94 
     ##  23456789        56 
-    ##        90        63 
+    ##        94        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9015                                   411 
+    ##                                  9022                                   415 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   141 
     ## PacBio Vega (VS)/Revio (RS)/Sequel II                              Nanopore 
-    ##                                   104                                   102 
+    ##                                   105                                   102 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
     ##                                    61                                    41 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
@@ -509,27 +509,27 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##   0.805000   0.177000   0.008820   0.007510   0.001310   0.000469 
+    ##   0.805000   0.177000   0.008810   0.007500   0.001310   0.000469 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##   0.50100   0.28400   0.05220   0.03240   0.02690   0.02580   0.02010   0.01170 
+    ##   0.50000   0.28500   0.05240   0.03240   0.02690   0.02590   0.02000   0.01170 
     ##  23456789        56 
-    ##   0.01120   0.00785 
+    ##   0.01170   0.00784 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86200                               0.03930 
+    ##                               0.86200                               0.03970 
     ##                              Roche454                               RT-qPCR 
-    ##                               0.03590                               0.01350 
+    ##                               0.03580                               0.01350 
     ## PacBio Vega (VS)/Revio (RS)/Sequel II                              Nanopore 
-    ##                               0.00995                               0.00976 
+    ##                               0.01000                               0.00975 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                               0.00584                               0.00392 
+    ##                               0.00583                               0.00392 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
-    ##                               0.00306                               0.00297
+    ##                               0.00306                               0.00296
 
 ### Statistical analysis
 
@@ -646,9 +646,9 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1184   684     385             100      730
-    ## increased     92     897   517     258              83      557
-    ## unchanged    436    3438  1768    1378             367     1740
+    ## decreased    105    1186   684     385             100      730
+    ## increased     92     898   517     259              84      557
+    ## unchanged    440    3447  1773    1379             368     1747
 
 Correspondence of Shannon diversity and Richness:
 
@@ -660,8 +660,8 @@ table(exps$Shannon, exps$Richness)
     ##            
     ##             decreased increased unchanged
     ##   decreased       398        22        91
-    ##   increased        15       277        85
-    ##   unchanged       173       137      1414
+    ##   increased        15       277        86
+    ##   unchanged       173       137      1420
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -837,6 +837,8 @@ tabDiv(exps, "Shannon", "Condition")
     ## Fungal infectious disease                                         2         1
     ## Gestational age                                                   1         2
     ## Glaucoma                                                          4         5
+    ## Gut microbiome measurement                                        2         3
+    ## Hepatic fibrosis                                                  1         0
     ## Hypertrophy                                                       1         0
     ## Infant                                                            1         0
     ## Liver enzyme measurement                                          0         1
@@ -891,7 +893,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Glioma                                                            0         0
     ## Head and neck squamous cell carcinoma                             0         0
     ## Health study participation                                        3         3
-    ## Hepatic fibrosis                                                  0         0
     ## High fat diet                                                     1         1
     ## HIV mother to child transmission                                  0         0
     ## Hydroxyproline measurement                                        1         1
@@ -928,7 +929,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Periodontitis                                                    17
     ## Ulcerative colitis                                                6
     ## Human papilloma virus infection                                  38
-    ## Non-alcoholic fatty liver disease                                25
+    ## Non-alcoholic fatty liver disease                                27
     ## Cervical cancer                                                  16
     ## COVID-19                                                         50
     ## Crohn's disease                                                   8
@@ -968,7 +969,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Epilepsy                                                          5
     ## Helminthiasis                                                     8
     ## Intrahepatic cholestasis of pregnancy                             3
-    ## Non-alcoholic steatohepatitis                                     4
+    ## Non-alcoholic steatohepatitis                                     6
     ## Oxygen                                                            0
     ## Premature birth                                                  11
     ## Acute lymphoblastic leukemia                                     10
@@ -998,7 +999,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Extraction protocol                                              21
     ## Gestational diabetes                                             43
     ## Hematopoietic stem cell                                           3
-    ## Hepatic steatosis                                                 5
+    ## Hepatic steatosis                                                 7
     ## Hypertension                                                     13
     ## Hypothyroidism                                                    4
     ## Lifestyle measurement                                            26
@@ -1085,6 +1086,8 @@ tabDiv(exps, "Shannon", "Condition")
     ## Fungal infectious disease                                         4
     ## Gestational age                                                   3
     ## Glaucoma                                                          6
+    ## Gut microbiome measurement                                        1
+    ## Hepatic fibrosis                                                  6
     ## Hypertrophy                                                       4
     ## Infant                                                            4
     ## Liver enzyme measurement                                          5
@@ -1139,7 +1142,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Glioma                                                            5
     ## Head and neck squamous cell carcinoma                             8
     ## Health study participation                                       18
-    ## Hepatic fibrosis                                                  5
     ## High fat diet                                                    18
     ## HIV mother to child transmission                                  8
     ## Hydroxyproline measurement                                        3
@@ -1182,7 +1184,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Periodontitis                                                 0.460     0.081
     ## Ulcerative colitis                                            0.048     0.670
     ## Human papilloma virus infection                               0.250     0.019
-    ## Non-alcoholic fatty liver disease                             0.120     0.370
+    ## Non-alcoholic fatty liver disease                             0.120     0.350
     ## Cervical cancer                                               0.410     0.034
     ## COVID-19                                                      0.170     0.280
     ## Crohn's disease                                               0.000     0.560
@@ -1222,7 +1224,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Epilepsy                                                      0.500     0.000
     ## Helminthiasis                                                 0.380     0.000
     ## Intrahepatic cholestasis of pregnancy                         0.620     0.000
-    ## Non-alcoholic steatohepatitis                                 0.091     0.550
+    ## Non-alcoholic steatohepatitis                                 0.077     0.460
     ## Oxygen                                                        1.000     0.000
     ## Premature birth                                               0.380     0.170
     ## Acute lymphoblastic leukemia                                  0.000     0.290
@@ -1252,7 +1254,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Extraction protocol                                           0.330     0.370
     ## Gestational diabetes                                          0.130     0.074
     ## Hematopoietic stem cell                                       0.000     0.500
-    ## Hepatic steatosis                                             0.000     0.380
+    ## Hepatic steatosis                                             0.000     0.300
     ## Hypertension                                                  0.290     0.170
     ## Hypothyroidism                                                0.000     0.430
     ## Lifestyle measurement                                         0.150     0.061
@@ -1339,6 +1341,8 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Fungal infectious disease                                     0.290     0.140
     ## Gestational age                                               0.170     0.330
     ## Glaucoma                                                      0.270     0.330
+    ## Gut microbiome measurement                                    0.330     0.500
+    ## Hepatic fibrosis                                              0.140     0.000
     ## Hypertrophy                                                   0.200     0.000
     ## Infant                                                        0.200     0.000
     ## Liver enzyme measurement                                      0.000     0.170
@@ -1393,7 +1397,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Glioma                                                        0.000     0.000
     ## Head and neck squamous cell carcinoma                         0.000     0.000
     ## Health study participation                                    0.120     0.120
-    ## Hepatic fibrosis                                              0.000     0.000
     ## High fat diet                                                 0.050     0.050
     ## HIV mother to child transmission                              0.000     0.000
     ## Hydroxyproline measurement                                    0.200     0.200
@@ -1430,7 +1433,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Periodontitis                                                 0.460
     ## Ulcerative colitis                                            0.290
     ## Human papilloma virus infection                               0.730
-    ## Non-alcoholic fatty liver disease                             0.510
+    ## Non-alcoholic fatty liver disease                             0.530
     ## Cervical cancer                                               0.550
     ## COVID-19                                                      0.540
     ## Crohn's disease                                               0.440
@@ -1470,7 +1473,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Epilepsy                                                      0.500
     ## Helminthiasis                                                 0.620
     ## Intrahepatic cholestasis of pregnancy                         0.380
-    ## Non-alcoholic steatohepatitis                                 0.360
+    ## Non-alcoholic steatohepatitis                                 0.460
     ## Oxygen                                                        0.000
     ## Premature birth                                               0.460
     ## Acute lymphoblastic leukemia                                  0.710
@@ -1500,7 +1503,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Extraction protocol                                           0.300
     ## Gestational diabetes                                          0.800
     ## Hematopoietic stem cell                                       0.500
-    ## Hepatic steatosis                                             0.620
+    ## Hepatic steatosis                                             0.700
     ## Hypertension                                                  0.540
     ## Hypothyroidism                                                0.570
     ## Lifestyle measurement                                         0.790
@@ -1587,6 +1590,8 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Fungal infectious disease                                     0.570
     ## Gestational age                                               0.500
     ## Glaucoma                                                      0.400
+    ## Gut microbiome measurement                                    0.170
+    ## Hepatic fibrosis                                              0.860
     ## Hypertrophy                                                   0.800
     ## Infant                                                        0.800
     ## Liver enzyme measurement                                      0.830
@@ -1641,7 +1646,6 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Glioma                                                        1.000
     ## Head and neck squamous cell carcinoma                         1.000
     ## Health study participation                                    0.750
-    ## Hepatic fibrosis                                              1.000
     ## High fat diet                                                 0.900
     ## HIV mother to child transmission                              1.000
     ## Hydroxyproline measurement                                    0.600
@@ -1814,6 +1818,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Endometrial carcinoma                                             0         0
     ## Gestational diabetes                                              7         7
     ## Head and neck squamous cell carcinoma                             0         0
+    ## Hepatic fibrosis                                                  0         0
     ## Hepatocellular carcinoma                                          3         3
     ## HIV mother to child transmission                                  0         0
     ## Liver fibrosis measurement                                        0         0
@@ -1875,7 +1880,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Epilepsy                                                          3
     ## Fungal infectious disease                                         2
     ## Major depressive disorder                                         3
-    ## Non-alcoholic steatohepatitis                                     1
+    ## Non-alcoholic steatohepatitis                                     3
     ## Obesity                                                          29
     ## Response to diet                                                 20
     ## Smoking behavior                                                  8
@@ -1940,11 +1945,11 @@ tabDiv(exps, "Richness", "Condition")
     ## Exposure                                                          2
     ## Glioma                                                            2
     ## Heart failure                                                     4
-    ## Hepatic steatosis                                                 6
+    ## Hepatic steatosis                                                 7
     ## Infant                                                            4
     ## Ischemic stroke                                                   3
     ## Neurodevelopmental delay                                          5
-    ## Non-alcoholic fatty liver disease                                13
+    ## Non-alcoholic fatty liver disease                                15
     ## Obsessive-compulsive disorder                                     4
     ## Ovarian cancer                                                   39
     ## Psoriasis                                                         8
@@ -1971,6 +1976,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Endometrial carcinoma                                             5
     ## Gestational diabetes                                             32
     ## Head and neck squamous cell carcinoma                            11
+    ## Hepatic fibrosis                                                  6
     ## Hepatocellular carcinoma                                          0
     ## HIV mother to child transmission                                  8
     ## Liver fibrosis measurement                                        6
@@ -2038,7 +2044,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Epilepsy                                                      0.570     0.000
     ## Fungal infectious disease                                     0.000     0.670
     ## Major depressive disorder                                     0.570     0.000
-    ## Non-alcoholic steatohepatitis                                 0.140     0.710
+    ## Non-alcoholic steatohepatitis                                 0.110     0.560
     ## Obesity                                                       0.240     0.160
     ## Response to diet                                              0.170     0.280
     ## Smoking behavior                                              0.250     0.420
@@ -2103,11 +2109,11 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Exposure                                                      0.200     0.400
     ## Glioma                                                        0.200     0.400
     ## Heart failure                                                 0.220     0.330
-    ## Hepatic steatosis                                             0.000     0.140
+    ## Hepatic steatosis                                             0.000     0.120
     ## Infant                                                        0.200     0.000
     ## Ischemic stroke                                               0.330     0.170
     ## Neurodevelopmental delay                                      0.170     0.000
-    ## Non-alcoholic fatty liver disease                             0.062     0.120
+    ## Non-alcoholic fatty liver disease                             0.056     0.110
     ## Obsessive-compulsive disorder                                 0.000     0.200
     ## Ovarian cancer                                                0.025     0.000
     ## Psoriasis                                                     0.000     0.110
@@ -2134,6 +2140,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Endometrial carcinoma                                         0.000     0.000
     ## Gestational diabetes                                          0.150     0.150
     ## Head and neck squamous cell carcinoma                         0.000     0.000
+    ## Hepatic fibrosis                                              0.000     0.000
     ## Hepatocellular carcinoma                                      0.500     0.500
     ## HIV mother to child transmission                              0.000     0.000
     ## Liver fibrosis measurement                                    0.000     0.000
@@ -2195,7 +2202,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Epilepsy                                                       0.43
     ## Fungal infectious disease                                      0.33
     ## Major depressive disorder                                      0.43
-    ## Non-alcoholic steatohepatitis                                  0.14
+    ## Non-alcoholic steatohepatitis                                  0.33
     ## Obesity                                                        0.59
     ## Response to diet                                               0.56
     ## Smoking behavior                                               0.33
@@ -2260,11 +2267,11 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Exposure                                                       0.40
     ## Glioma                                                         0.40
     ## Heart failure                                                  0.44
-    ## Hepatic steatosis                                              0.86
+    ## Hepatic steatosis                                              0.88
     ## Infant                                                         0.80
     ## Ischemic stroke                                                0.50
     ## Neurodevelopmental delay                                       0.83
-    ## Non-alcoholic fatty liver disease                              0.81
+    ## Non-alcoholic fatty liver disease                              0.83
     ## Obsessive-compulsive disorder                                  0.80
     ## Ovarian cancer                                                 0.98
     ## Psoriasis                                                      0.89
@@ -2291,6 +2298,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Endometrial carcinoma                                          1.00
     ## Gestational diabetes                                           0.70
     ## Head and neck squamous cell carcinoma                          1.00
+    ## Hepatic fibrosis                                               1.00
     ## Hepatocellular carcinoma                                       0.00
     ## HIV mother to child transmission                               1.00
     ## Liver fibrosis measurement                                     1.00
@@ -2317,7 +2325,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       754      2043
+    ## Feces                                                 433       756      2052
     ## Vagina                                                 62        15        90
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        23
@@ -2505,7 +2513,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              284       461      1032
+    ## Feces                              284       461      1039
     ## Vagina                              21         8        32
     ## Sputum                               0        12        11
     ## Posterior fornix of vagina          12         1         3
@@ -2643,7 +2651,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8702
+    ## [1] 8701
 
 Development of unique microbes captured over time:
 
@@ -2700,7 +2708,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.996   9.000 467.000
+    ##   1.000   2.000   4.000   7.991   9.000 467.000
 
 ``` r
 
@@ -2715,7 +2723,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8060
+    ## [1] 8068
 
 ### Microbe co-occurrence
 
@@ -2749,15 +2757,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1865               1269               1147               1114 
+    ##               1865               1270               1147               1115 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1094               1092                946                940 
+    ##               1097               1094                948                940 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                906                905                802                786 
+    ##                908                905                802                788 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                652                652                618                613 
+    ##                654                652                617                615 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                588                565                556                540
+    ##                587                565                557                541
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2796,15 +2804,15 @@ top20.up
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                946                655                598                394 
+    ##                946                655                598                393 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                674                494                395                307 
+    ##                677                495                394                307 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                414                481                500                409 
+    ##                414                481                500                410 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                406                299                267                213 
+    ##                406                299                266                213 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                369                282                284                235
+    ##                368                282                284                235
 
 ``` r
 
@@ -2818,15 +2826,15 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                913                608                545                714 
+    ##                913                609                545                716 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                414                592                546                627 
+    ##                414                593                549                627 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                486                418                300                374 
+    ##                488                418                300                375 
     ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                242                347                345                394 
+    ##                244                347                345                396 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                217                277                266                299
+    ##                217                277                267                300
 
 Plot the heatmap
 
