@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17822    57
+    ## [1] 17823    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17822
+    ## [1] 17823
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17822
+    ## [1] 17823
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17391
+    ##    17392
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -437,7 +437,7 @@ sub.tab
     ##                 3 months                  1 month                 2 months 
     ##                   0.2980                   0.2450                   0.0962 
     ##                 6 months                  2 weeks Currently on antibiotics 
-    ##                   0.0915                   0.0677                   0.0186 
+    ##                   0.0916                   0.0677                   0.0186 
     ##                   1 week    Recent antibiotic use                  6 weeks 
     ##                   0.0184                   0.0120                   0.0116 
     ##                  30 days 
@@ -648,7 +648,7 @@ apply(exps[,div.cols], 2, table)
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1185   684     385             100      730
     ## increased     90     898   516     259              84      557
-    ## unchanged    444    3452  1773    1380             368     1751
+    ## unchanged    443    3451  1772    1379             367     1750
 
 Correspondence of Shannon diversity and Richness:
 
@@ -661,7 +661,7 @@ table(exps$Shannon, exps$Richness)
     ##             decreased increased unchanged
     ##   decreased       398        21        91
     ##   increased        15       277        86
-    ##   unchanged       173       137      1422
+    ##   unchanged       173       137      1421
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -1100,7 +1100,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Osteoporosis                                                      7
     ## Peri-Implantitis                                                  3
     ## Pneumonia                                                         3
-    ## Postpartum depression                                             3
+    ## Postpartum depression                                             2
     ## Prediabetes syndrome                                              6
     ## Preeclampsia                                                      9
     ## Psoriasis                                                        14
@@ -1354,7 +1354,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Osteoporosis                                                  0.120     0.000
     ## Peri-Implantitis                                              0.330     0.170
     ## Pneumonia                                                     0.170     0.330
-    ## Postpartum depression                                         0.170     0.330
+    ## Postpartum depression                                         0.200     0.400
     ## Prediabetes syndrome                                          0.000     0.140
     ## Preeclampsia                                                  0.100     0.000
     ## Psoriasis                                                     0.067     0.000
@@ -1602,7 +1602,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Osteoporosis                                                  0.880
     ## Peri-Implantitis                                              0.500
     ## Pneumonia                                                     0.500
-    ## Postpartum depression                                         0.500
+    ## Postpartum depression                                         0.400
     ## Prediabetes syndrome                                          0.860
     ## Preeclampsia                                                  0.900
     ## Psoriasis                                                     0.930
@@ -2321,7 +2321,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 433       755      2057
+    ## Feces                                                 433       755      2056
     ## Vagina                                                 62        15        88
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        25
@@ -2509,7 +2509,7 @@ tabDiv(exps, "Richness", "Body site")
 ```
 
     ##                              increased decreased unchanged
-    ## Feces                              283       461      1041
+    ## Feces                              283       461      1040
     ## Vagina                              21         8        32
     ## Sputum                               0        12        11
     ## Posterior fornix of vagina          12         1         3
@@ -2647,7 +2647,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8701
+    ## [1] 8702
 
 Development of unique microbes captured over time:
 
@@ -2704,7 +2704,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.984   9.000 467.000
+    ##   1.000   2.000   4.000   7.983   9.000 467.000
 
 ``` r
 
@@ -2719,7 +2719,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8082
+    ## [1] 8081
 
 ### Microbe co-occurrence
 
@@ -2757,9 +2757,9 @@ top20
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
     ##               1099               1095                950                940 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                911                905                802                789 
+    ##                912                905                801                789 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
-    ##                654                654                617                616 
+    ##                654                654                617                615 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
     ##                588                565                558                541
 
@@ -2806,7 +2806,7 @@ top20.up
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                416                481                500                410 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
-    ##                406                299                213                266 
+    ##                406                299                213                265 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
     ##                369                282                284                235
 
@@ -2826,7 +2826,7 @@ top20.down
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
     ##                415                594                550                627 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                489                418                300                376 
+    ##                490                418                299                376 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
     ##                244                349                398                344 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
