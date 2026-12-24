@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17829    57
+    ## [1] 17836    57
 
 ``` r
 
@@ -83,7 +83,7 @@ length(pmids)
 nrow(full.dat)
 ```
 
-    ## [1] 17829
+    ## [1] 17836
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17829
+    ## [1] 17836
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17397
+    ##    17404
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -245,9 +245,9 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                                    laboratory experiment 
     ##                                                                                      257 
     ##                                          cross-sectional observational, not case-control 
-    ##                                                                                      609 
+    ##                                                                                      608 
     ##                                                                             case-control 
-    ##                                                                                     1000
+    ##                                                                                     1001
 
 ## Experiment stats
 
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8858                   1086                    261 
+    ##                   8864                   1086                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,9 +320,9 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4023                     1657                      377 
+    ##                     4024                     1657                      377 
     ##                    Spain              South Korea                  Germany 
-    ##                      290                      252                      248 
+    ##                      290                      252                      249 
     ##                    Italy                   Canada                  Denmark 
     ##                      233                      219                      196 
     ##           United Kingdom 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6870                       486                       361 
+    ##                      6875                       486                       362 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                       167                       102                       101 
     ##               Nasopharynx               Oral cavity                    Rectum 
@@ -342,7 +342,7 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                       401                       309                       236 
+    ##                       402                       309                       236 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                       189                       145                       142 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
@@ -353,7 +353,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                 3 months                  1 month                 2 months 
-    ##                     1488                     1220                      482 
+    ##                     1488                     1226                      482 
     ##                 6 months                  2 weeks Currently on antibiotics 
     ##                      457                      338                       94 
     ##                   1 week    Recent antibiotic use                  6 weeks 
@@ -373,7 +373,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09880                0.02380 
+    ##                0.80600                0.09880                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01300                0.01260                0.00391 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -386,7 +386,7 @@ sub.tab
     ##                    China United States of America                    Japan 
     ##                   0.3660                   0.1510                   0.0343 
     ##                    Spain              South Korea                  Germany 
-    ##                   0.0264                   0.0229                   0.0226 
+    ##                   0.0264                   0.0229                   0.0227 
     ##                    Italy                   Canada                  Denmark 
     ##                   0.0212                   0.0199                   0.0178 
     ##           United Kingdom 
@@ -397,7 +397,7 @@ sub.tab
     ##                     Feces                    Saliva                    Vagina 
     ##                   0.62800                   0.04440                   0.03300 
     ## Subgingival dental plaque                    Caecum                     Colon 
-    ##                   0.01530                   0.00932                   0.00923 
+    ##                   0.01520                   0.00931                   0.00922 
     ##               Nasopharynx               Oral cavity                    Rectum 
     ##                   0.00776                   0.00776                   0.00758 
     ##                     Mouth 
@@ -406,20 +406,20 @@ sub.tab
     ## $Condition
     ## 
     ##         Colorectal cancer                      Diet       Parkinson's disease 
-    ##                    0.0372                    0.0287                    0.0219 
+    ##                    0.0373                    0.0287                    0.0219 
     ##                   Obesity          Response to diet                  COVID-19 
     ##                    0.0175                    0.0135                    0.0132 
     ## Polycystic ovary syndrome    Response to transplant          Diet measurement 
-    ##                    0.0123                    0.0118                    0.0116 
+    ##                    0.0122                    0.0118                    0.0116 
     ## Type II diabetes mellitus 
     ##                    0.0103 
     ## 
     ## $`Antibiotics exclusion`
     ## 
     ##                 3 months                  1 month                 2 months 
-    ##                   0.2980                   0.2440                   0.0965 
+    ##                   0.2980                   0.2450                   0.0964 
     ##                 6 months                  2 weeks Currently on antibiotics 
-    ##                   0.0915                   0.0677                   0.0188 
+    ##                   0.0914                   0.0676                   0.0188 
     ##                   1 week    Recent antibiotic use                  6 weeks 
     ##                   0.0184                   0.0120                   0.0116 
     ##                  30 days 
@@ -434,13 +434,13 @@ ssize
 ```
 
     ##         Group 0 sample size Group 1 sample size
-    ## Min.                 0.0000              1.0000
-    ## 1st Qu.             12.0000             10.0000
-    ## Median              25.0000             22.0000
-    ## Mean               338.5303             67.3152
-    ## 3rd Qu.             54.0000             43.0000
-    ## Max.            308633.0000          10413.0000
-    ## NA's              2149.0000           2136.0000
+    ## Min.                 0.0000             1.00000
+    ## 1st Qu.             12.0000            10.00000
+    ## Median              25.0000            22.00000
+    ## Mean               338.3543            67.37846
+    ## 3rd Qu.             54.0000            43.00000
+    ## Max.            308633.0000         10413.00000
+    ## NA's              2147.0000          2134.00000
 
 ### Lab analysis
 
@@ -457,19 +457,19 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8616       1889         95         80         14          5 
+    ##       8617       1890         99         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345  23456789 
-    ##      4031      2279       426       260       220       216       161        95 
+    ##      4032      2281       426       260       220       216       161        95 
     ##         3        56 
     ##        94        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9030                                   416 
+    ##                                  9032                                   416 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   142 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -491,7 +491,7 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##   0.805000   0.177000   0.008880   0.007480   0.001310   0.000467 
+    ##   0.805000   0.177000   0.009250   0.007470   0.001310   0.000467 
     ## 
     ## $`16S variable region`
     ## 
@@ -628,9 +628,9 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1185   685     385             100      731
+    ## decreased    105    1185   685     386             100      731
     ## increased     90     898   516     259              84      556
-    ## unchanged    444    3456  1777    1381             367     1759
+    ## unchanged    444    3456  1777    1380             367     1759
 
 Correspondence of Shannon diversity and Richness:
 
@@ -1014,7 +1014,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Environmental factor                                             22
     ## Esophageal adenocarcinoma                                         4
     ## Esophageal cancer                                                 2
-    ## Hepatocellular carcinoma                                         11
+    ## Hepatocellular carcinoma                                         12
     ## Iron biomarker measurement                                        2
     ## Irritable bowel syndrome                                         29
     ## Metastatic colorectal cancer                                      4
@@ -1269,7 +1269,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Environmental factor                                          0.210     0.150
     ## Esophageal adenocarcinoma                                     0.000     0.330
     ## Esophageal cancer                                             0.170     0.500
-    ## Hepatocellular carcinoma                                      0.190     0.290
+    ## Hepatocellular carcinoma                                      0.180     0.270
     ## Iron biomarker measurement                                    0.170     0.500
     ## Irritable bowel syndrome                                      0.120     0.170
     ## Metastatic colorectal cancer                                  0.120     0.380
@@ -1518,7 +1518,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Environmental factor                                          0.650
     ## Esophageal adenocarcinoma                                     0.670
     ## Esophageal cancer                                             0.330
-    ## Hepatocellular carcinoma                                      0.520
+    ## Hepatocellular carcinoma                                      0.550
     ## Iron biomarker measurement                                    0.330
     ## Irritable bowel syndrome                                      0.710
     ## Metastatic colorectal cancer                                  0.500
@@ -1962,7 +1962,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Gestational diabetes                                             32
     ## Head and neck squamous cell carcinoma                            11
     ## Hepatic fibrosis                                                  6
-    ## Hepatocellular carcinoma                                          1
+    ## Hepatocellular carcinoma                                          2
     ## HIV mother to child transmission                                  8
     ## Liver fibrosis measurement                                        6
     ## Male homosexuality                                                9
@@ -2127,7 +2127,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Gestational diabetes                                          0.150     0.150
     ## Head and neck squamous cell carcinoma                         0.000     0.000
     ## Hepatic fibrosis                                              0.000     0.000
-    ## Hepatocellular carcinoma                                      0.430     0.430
+    ## Hepatocellular carcinoma                                      0.380     0.380
     ## HIV mother to child transmission                              0.000     0.000
     ## Liver fibrosis measurement                                    0.000     0.000
     ## Male homosexuality                                            0.000     0.000
@@ -2286,7 +2286,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Gestational diabetes                                           0.70
     ## Head and neck squamous cell carcinoma                          1.00
     ## Hepatic fibrosis                                               1.00
-    ## Hepatocellular carcinoma                                       0.14
+    ## Hepatocellular carcinoma                                       0.25
     ## HIV mother to child transmission                               1.00
     ## Liver fibrosis measurement                                     1.00
     ## Male homosexuality                                             1.00
@@ -2696,7 +2696,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.981   9.000 467.000
+    ##   1.000   2.000   4.000   7.978   9.000 467.000
 
 ``` r
 
@@ -2711,7 +2711,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8080
+    ## [1] 8081
 
 ### Microbe co-occurrence
 
@@ -2747,13 +2747,13 @@ top20
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##               1865               1271               1148               1118 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1100               1095                951                940 
+    ##               1099               1095                950                940 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                912                905                801                789 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                654                654                617                617 
+    ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
+    ##                654                654                617                616 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                589                565                558                541
+    ##                593                565                558                541
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2794,13 +2794,13 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                946                655                599                393 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                679                495                396                307 
+    ##                678                495                395                307 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                416                481                500                410 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                406                299                265                213 
+    ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
+    ##                406                299                213                265 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                370                282                284                235
+    ##                374                282                284                235
 
 ``` r
 
@@ -2819,8 +2819,8 @@ top20.down
     ##                415                594                550                627 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                490                418                299                376 
-    ##        Akkermansia              Dorea        Eubacterium        Lachnospira 
-    ##                244                349                346                398 
+    ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
+    ##                244                349                398                345 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
     ##                217                277                268                300
 
