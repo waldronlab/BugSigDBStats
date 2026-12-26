@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17839    57
+    ## [1] 17837    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2490
+    ## [1] 2489
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17839
+    ## [1] 17837
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17839
+    ## [1] 17837
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17404
+    ##    17402
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -247,7 +247,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                          cross-sectional observational, not case-control 
     ##                                                                                      608 
     ##                                                                             case-control 
-    ##                                                                                     1001
+    ##                                                                                     1000
 
 ## Experiment stats
 
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8867                   1086                    261 
+    ##                   8866                   1086                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4026                     1654                      377 
+    ##                     4026                     1653                      377 
     ##                    Spain              South Korea                  Germany 
     ##                      290                      252                      249 
     ##                    Italy                   Canada                  Denmark 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6877                       486                       363 
+    ##                      6876                       486                       363 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                       167                       102                       101 
     ##               Nasopharynx               Oral cavity                    Rectum 
@@ -373,7 +373,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09870                0.02370 
+    ##                0.80600                0.09880                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                0.01300                0.01250                0.00391 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -437,10 +437,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               337.8344            66.95786
+    ## Mean               337.7968            66.95831
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2147.0000          2134.00000
+    ## NA's              2145.0000          2133.00000
 
 ### Lab analysis
 
@@ -457,23 +457,23 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8620       1890         99         80         14          5 
+    ##       8619       1890         99         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345  23456789 
-    ##      4034      2278       426       260       220       216       161        95 
+    ##      4034      2278       426       260       220       220       161        95 
     ##         3        56 
     ##        94        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9031                                   416 
+    ##                                  9030                                   416 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   142 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
-    ##                                   107                                   105 
+    ##                                   111                                   105 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
     ##                                    61                                    41 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
@@ -496,18 +496,18 @@ lab.tab
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345  23456789 
-    ##   0.50000   0.28200   0.05280   0.03220   0.02730   0.02680   0.02000   0.01180 
+    ##   0.50000   0.28200   0.05280   0.03220   0.02730   0.02730   0.02000   0.01180 
     ##         3        56 
-    ##   0.01170   0.00781 
+    ##   0.01160   0.00781 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86200                               0.03970 
+    ##                               0.86100                               0.03970 
     ##                              Roche454                               RT-qPCR 
     ##                               0.03580                               0.01350 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
-    ##                               0.01020                               0.01000 
+    ##                               0.01060                               0.01000 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
     ##                               0.00582                               0.00391 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
@@ -629,7 +629,7 @@ apply(exps[,div.cols], 2, table)
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1187   687     388             100      733
-    ## increased     90     900   516     259              84      557
+    ## increased     90     899   516     259              84      557
     ## unchanged    444    3458  1777    1380             367     1762
 
 Correspondence of Shannon diversity and Richness:
@@ -673,7 +673,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Alzheimer's disease                                               2        11
     ## Cesarean section                                                 10         1
     ## Chronic constipation                                              9         0
-    ## Clostridium difficile infection                                  10         1
+    ## Clostridium difficile infection                                   9         1
     ## Gingivitis                                                        1         9
     ## Pancreatic carcinoma                                              9         1
     ## Pregnancy                                                        10         2
@@ -728,7 +728,6 @@ tabDiv(exps, "Shannon", "Condition")
     ## Birth measurement                                                 3         0
     ## Breastfeeding duration                                            3         6
     ## Breed                                                             0         3
-    ## Cervical carcinoma                                                3         0
     ## Cervical Intraepithelial Neoplasia Grade 2/3                      3         0
     ## Disease recurrence                                                0         3
     ## Extraction protocol                                              23        26
@@ -946,7 +945,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Type II diabetes mellitus                                        43
     ## Bacterial vaginosis                                               0
     ## Bronchiectasis                                                    0
-    ## Cervical intraepithelial neoplasia                                2
+    ## Cervical intraepithelial neoplasia                                3
     ## Cutaneous melanoma                                                0
     ## Cystic fibrosis                                                   3
     ## Epilepsy                                                          5
@@ -978,8 +977,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Birth measurement                                                 4
     ## Breastfeeding duration                                           10
     ## Breed                                                             7
-    ## Cervical carcinoma                                                2
-    ## Cervical Intraepithelial Neoplasia Grade 2/3                      2
+    ## Cervical Intraepithelial Neoplasia Grade 2/3                      3
     ## Disease recurrence                                                7
     ## Extraction protocol                                              21
     ## Gestational diabetes                                             44
@@ -1179,7 +1177,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Alzheimer's disease                                           0.047     0.260
     ## Cesarean section                                              0.230     0.023
     ## Chronic constipation                                          0.430     0.000
-    ## Clostridium difficile infection                               0.830     0.083
+    ## Clostridium difficile infection                               0.820     0.091
     ## Gingivitis                                                    0.043     0.390
     ## Pancreatic carcinoma                                          0.560     0.062
     ## Pregnancy                                                     0.260     0.051
@@ -1202,7 +1200,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Type II diabetes mellitus                                     0.200     0.098
     ## Bacterial vaginosis                                           0.860     0.140
     ## Bronchiectasis                                                0.000     1.000
-    ## Cervical intraepithelial neoplasia                            0.710     0.000
+    ## Cervical intraepithelial neoplasia                            0.620     0.000
     ## Cutaneous melanoma                                            0.000     1.000
     ## Cystic fibrosis                                               0.000     0.620
     ## Epilepsy                                                      0.500     0.000
@@ -1234,8 +1232,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Birth measurement                                             0.430     0.000
     ## Breastfeeding duration                                        0.160     0.320
     ## Breed                                                         0.000     0.300
-    ## Cervical carcinoma                                            0.600     0.000
-    ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.600     0.000
+    ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.500     0.000
     ## Disease recurrence                                            0.000     0.300
     ## Extraction protocol                                           0.330     0.370
     ## Gestational diabetes                                          0.130     0.073
@@ -1429,7 +1426,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Alzheimer's disease                                           0.700
     ## Cesarean section                                              0.740
     ## Chronic constipation                                          0.570
-    ## Clostridium difficile infection                               0.083
+    ## Clostridium difficile infection                               0.091
     ## Gingivitis                                                    0.570
     ## Pancreatic carcinoma                                          0.380
     ## Pregnancy                                                     0.690
@@ -1452,7 +1449,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Type II diabetes mellitus                                     0.700
     ## Bacterial vaginosis                                           0.000
     ## Bronchiectasis                                                0.000
-    ## Cervical intraepithelial neoplasia                            0.290
+    ## Cervical intraepithelial neoplasia                            0.380
     ## Cutaneous melanoma                                            0.000
     ## Cystic fibrosis                                               0.380
     ## Epilepsy                                                      0.500
@@ -1484,8 +1481,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Birth measurement                                             0.570
     ## Breastfeeding duration                                        0.530
     ## Breed                                                         0.700
-    ## Cervical carcinoma                                            0.400
-    ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.400
+    ## Cervical Intraepithelial Neoplasia Grade 2/3                  0.500
     ## Disease recurrence                                            0.700
     ## Extraction protocol                                           0.300
     ## Gestational diabetes                                          0.800
@@ -2315,7 +2311,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 433       757      2066
+    ## Feces                                                 432       757      2066
     ## Vagina                                                 64        15        86
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        25
@@ -2700,7 +2696,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.983   9.000 467.000
+    ##   1.000   2.000   4.000   7.984   9.000 467.000
 
 ``` r
 
