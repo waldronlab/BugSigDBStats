@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17837    57
+    ## [1] 17839    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2489
+    ## [1] 2490
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17837
+    ## [1] 17839
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17837
+    ## [1] 17839
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17402
+    ##    17404
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -225,7 +225,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                        laboratory experiment,randomized controlled trial 
     ##                                                                                        5 
     ##                     randomized controlled trial,time series / longitudinal observational 
-    ##                                                                                        5 
+    ##                                                                                        6 
     ##                           laboratory experiment,time series / longitudinal observational 
     ##                                                                                        8 
     ##                                                               case-control,meta-analysis 
@@ -237,13 +237,13 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                                            meta-analysis 
     ##                                                                                       37 
     ##                                                              randomized controlled trial 
-    ##                                                                                      107 
+    ##                                                                                      106 
     ##                                                 time series / longitudinal observational 
     ##                                                                                      180 
     ##                                                                       prospective cohort 
     ##                                                                                      227 
     ##                                                                    laboratory experiment 
-    ##                                                                                      257 
+    ##                                                                                      258 
     ##                                          cross-sectional observational, not case-control 
     ##                                                                                      608 
     ##                                                                             case-control 
@@ -311,7 +311,7 @@ sub.tab
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
     ##                   8866                   1086                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
-    ##                    143                    138                     43 
+    ##                    143                    138                     44 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                     41                     33                     28 
     ##    Macaca fascicularis 
@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4026                     1653                      377 
+    ##                     4027                     1653                      377 
     ##                    Spain              South Korea                  Germany 
     ##                      290                      252                      249 
     ##                    Italy                   Canada                  Denmark 
@@ -373,9 +373,9 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09880                0.02370 
+    ##                0.80600                0.09870                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
-    ##                0.01300                0.01250                0.00391 
+    ##                0.01300                0.01250                0.00400 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                0.00373                0.00300                0.00255 
     ##    Macaca fascicularis 
@@ -437,10 +437,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               337.7968            66.95831
+    ## Mean               337.1243            66.29044
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2145.0000          2133.00000
+    ## NA's              2146.0000          2134.00000
 
 ### Lab analysis
 
@@ -630,7 +630,7 @@ apply(exps[,div.cols], 2, table)
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1187   687     388             100      733
     ## increased     90     899   516     259              84      557
-    ## unchanged    444    3458  1777    1380             367     1762
+    ## unchanged    444    3456  1777    1380             367     1762
 
 Correspondence of Shannon diversity and Richness:
 
@@ -920,7 +920,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Multiple sclerosis                                               32
     ## Systemic inflammatory response syndrome                           4
     ## Alzheimer's disease                                              30
-    ## Cesarean section                                                 32
+    ## Cesarean section                                                 30
     ## Chronic constipation                                             12
     ## Clostridium difficile infection                                   1
     ## Gingivitis                                                       13
@@ -1175,7 +1175,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Multiple sclerosis                                            0.043     0.260
     ## Systemic inflammatory response syndrome                       0.210     0.620
     ## Alzheimer's disease                                           0.047     0.260
-    ## Cesarean section                                              0.230     0.023
+    ## Cesarean section                                              0.240     0.024
     ## Chronic constipation                                          0.430     0.000
     ## Clostridium difficile infection                               0.820     0.091
     ## Gingivitis                                                    0.043     0.390
@@ -1424,7 +1424,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Multiple sclerosis                                            0.700
     ## Systemic inflammatory response syndrome                       0.170
     ## Alzheimer's disease                                           0.700
-    ## Cesarean section                                              0.740
+    ## Cesarean section                                              0.730
     ## Chronic constipation                                          0.570
     ## Clostridium difficile infection                               0.091
     ## Gingivitis                                                    0.570
@@ -2311,7 +2311,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       757      2066
+    ## Feces                                                 432       757      2064
     ## Vagina                                                 64        15        86
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        25
@@ -2639,7 +2639,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8701
+    ## [1] 8703
 
 Development of unique microbes captured over time:
 
@@ -2696,7 +2696,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.984   9.000 467.000
+    ##   1.000   2.000   4.000   7.986   9.000 467.000
 
 ``` r
 
@@ -2711,7 +2711,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8083
+    ## [1] 8086
 
 ### Microbe co-occurrence
 
@@ -2747,13 +2747,13 @@ top20
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##               1865               1273               1150               1120 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1101               1095                950                942 
+    ##               1101               1095                950                943 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                912                905                801                789 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
     ##                654                654                619                616 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                593                565                560                541
+    ##                593                565                560                542
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2794,7 +2794,7 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                946                657                601                393 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                680                495                395                307 
+    ##                680                495                395                308 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
     ##                416                481                500                410 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
@@ -2822,7 +2822,7 @@ top20.down
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
     ##                244                349                400                345 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                217                277                268                300
+    ##                217                277                268                301
 
 Plot the heatmap
 
