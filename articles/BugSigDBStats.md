@@ -76,7 +76,7 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2490
+    ## [1] 2491
 
 ``` r
 
@@ -247,7 +247,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                          cross-sectional observational, not case-control 
     ##                                                                                      608 
     ##                                                                             case-control 
-    ##                                                                                     1000
+    ##                                                                                     1001
 
 ## Experiment stats
 
@@ -309,9 +309,9 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8866                   1086                    261 
+    ##                   8866                   1087                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
-    ##                    143                    138                     44 
+    ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                     41                     33                     28 
     ##    Macaca fascicularis 
@@ -353,7 +353,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                 3 months                  1 month                 2 months 
-    ##                     1490                     1226                      482 
+    ##                     1490                     1226                      481 
     ##                 6 months                  2 weeks Currently on antibiotics 
     ##                      457                      338                       94 
     ##                   1 week    Recent antibiotic use                  6 weeks 
@@ -373,9 +373,9 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                0.80600                0.09870                0.02370 
+    ##                0.80600                0.09880                0.02370 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
-    ##                0.01300                0.01250                0.00400 
+    ##                0.01300                0.01250                0.00391 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
     ##                0.00373                0.00300                0.00255 
     ##    Macaca fascicularis 
@@ -417,7 +417,7 @@ sub.tab
     ## $`Antibiotics exclusion`
     ## 
     ##                 3 months                  1 month                 2 months 
-    ##                   0.2980                   0.2450                   0.0964 
+    ##                   0.2980                   0.2450                   0.0962 
     ##                 6 months                  2 weeks Currently on antibiotics 
     ##                   0.0914                   0.0676                   0.0188 
     ##                   1 week    Recent antibiotic use                  6 weeks 
@@ -437,10 +437,10 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               337.1243            66.29044
+    ## Mean               337.0858            66.28376
     ## 3rd Qu.             54.0000            43.00000
     ## Max.            308633.0000         10413.00000
-    ## NA's              2146.0000          2134.00000
+    ## NA's              2145.0000          2133.00000
 
 ### Lab analysis
 
@@ -457,12 +457,12 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8619       1890         99         80         14          5 
+    ##       8620       1890         99         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
-    ##        34         4        12       123        45 123456789       345  23456789 
-    ##      4034      2278       426       260       220       220       161        95 
+    ##        34         4        12       123 123456789        45       345  23456789 
+    ##      4035      2278       426       260       220       219       161        95 
     ##         3        56 
     ##        94        63 
     ## 
@@ -495,8 +495,8 @@ lab.tab
     ## 
     ## $`16S variable region`
     ## 
-    ##        34         4        12       123        45 123456789       345  23456789 
-    ##   0.50000   0.28200   0.05280   0.03220   0.02730   0.02730   0.02000   0.01180 
+    ##        34         4        12       123 123456789        45       345  23456789 
+    ##   0.50000   0.28200   0.05280   0.03220   0.02730   0.02710   0.02000   0.01180 
     ##         3        56 
     ##   0.01160   0.00781 
     ## 
@@ -628,9 +628,9 @@ apply(exps[,div.cols], 2, table)
 ```
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
-    ## decreased    105    1187   687     388             100      733
-    ## increased     90     899   516     259              84      557
-    ## unchanged    444    3456  1777    1380             367     1762
+    ## decreased    105    1186   687     388             100      733
+    ## increased     91     899   516     259              84      557
+    ## unchanged    444    3457  1776    1380             367     1762
 
 Correspondence of Shannon diversity and Richness:
 
@@ -2311,7 +2311,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       757      2064
+    ## Feces                                                 432       756      2065
     ## Vagina                                                 64        15        86
     ## Posterior fornix of vagina                             18         2        12
     ## Sputum                                                  7        23        25
@@ -2696,7 +2696,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.986   9.000 467.000
+    ##   1.000   2.000   4.000   7.987   9.000 467.000
 
 ``` r
 
@@ -2711,7 +2711,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8086
+    ## [1] 8087
 
 ### Microbe co-occurrence
 
@@ -2747,9 +2747,9 @@ top20
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##               1865               1273               1150               1120 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1101               1095                950                943 
+    ##               1101               1096                950                943 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                912                905                801                789 
+    ##                913                905                801                789 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
     ##                654                654                619                616 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
@@ -2794,9 +2794,9 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                946                657                601                393 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                680                495                395                308 
+    ##                680                496                395                308 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                416                481                500                410 
+    ##                417                481                500                410 
     ##        Akkermansia              Dorea        Lachnospira        Eubacterium 
     ##                406                299                213                265 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
