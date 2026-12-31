@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17874    57
+    ## [1] 17876    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2495
+    ## [1] 2497
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17874
+    ## [1] 17876
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17874
+    ## [1] 17876
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17437
+    ##    17438
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -239,13 +239,13 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                                              randomized controlled trial 
     ##                                                                                      106 
     ##                                                 time series / longitudinal observational 
-    ##                                                                                      180 
+    ##                                                                                      182 
     ##                                                                       prospective cohort 
-    ##                                                                                      228 
+    ##                                                                                      229 
     ##                                                                    laboratory experiment 
     ##                                                                                      260 
     ##                                          cross-sectional observational, not case-control 
-    ##                                                                                      606 
+    ##                                                                                      605 
     ##                                                                             case-control 
     ##                                                                                     1004
 
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8885                   1089                    261 
+    ##                   8888                   1089                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -320,7 +320,7 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                     4042                     1653                      377 
+    ##                     4043                     1653                      378 
     ##                    Spain              South Korea                  Germany 
     ##                      292                      252                      249 
     ##                    Italy                   Canada                  Denmark 
@@ -331,7 +331,7 @@ sub.tab
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                      6886                       486                       364 
+    ##                      6885                       486                       364 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                       167                       102                       101 
     ##               Nasopharynx               Oral cavity                    Rectum 
@@ -384,18 +384,18 @@ sub.tab
     ## $`Location of subjects`
     ## 
     ##                    China United States of America                    Japan 
-    ##                   0.3670                   0.1500                   0.0342 
+    ##                   0.3670                   0.1500                   0.0343 
     ##                    Spain              South Korea                  Germany 
     ##                   0.0265                   0.0229                   0.0226 
     ##                    Italy                   Canada                  Denmark 
-    ##                   0.0212                   0.0199                   0.0178 
+    ##                   0.0211                   0.0199                   0.0178 
     ##           United Kingdom 
     ##                   0.0155 
     ## 
     ## $`Body site`
     ## 
     ##                     Feces                    Saliva                    Vagina 
-    ##                   0.62700                   0.04430                   0.03320 
+    ##                   0.62700                   0.04430                   0.03310 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                   0.01520                   0.00929                   0.00920 
     ##               Nasopharynx               Oral cavity                    Rectum 
@@ -434,13 +434,13 @@ ssize
 ```
 
     ##         Group 0 sample size Group 1 sample size
-    ## Min.                  0.000             1.00000
-    ## 1st Qu.              12.000            10.00000
-    ## Median               25.000            22.00000
-    ## Mean                336.651            66.36338
-    ## 3rd Qu.              54.000            44.00000
-    ## Max.             308633.000         10413.00000
-    ## NA's               2149.000          2137.00000
+    ## Min.                 0.0000             1.00000
+    ## 1st Qu.             12.0000            10.00000
+    ## Median              25.0000            22.00000
+    ## Mean               336.5576            66.34716
+    ## 3rd Qu.             54.0000            44.00000
+    ## Max.            308633.0000         10413.00000
+    ## NA's              2149.0000          2137.00000
 
 ### Lab analysis
 
@@ -457,21 +457,21 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8631       1900         99         80         14          5 
+    ##       8634       1900         99         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
-    ##        34         4        12       123 123456789        45       345  23456789 
-    ##      4045      2278       426       260       220       219       161        95 
+    ##        34         4        12       123        45 123456789       345  23456789 
+    ##      4046      2278       426       260       220       220       161        95 
     ##         3        56 
     ##        94        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9040                                   416 
+    ##                                  9041                                   417 
     ##                              Roche454                               RT-qPCR 
-    ##                                   375                                   142 
+    ##                                   375                                   143 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                                   111                                   105 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
@@ -491,25 +491,25 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##   0.804000   0.177000   0.009230   0.007460   0.001300   0.000466 
+    ##   0.805000   0.177000   0.009220   0.007450   0.001300   0.000466 
     ## 
     ## $`16S variable region`
     ## 
-    ##        34         4        12       123 123456789        45       345  23456789 
-    ##    0.5010    0.2820    0.0527    0.0322    0.0272    0.0271    0.0199    0.0118 
+    ##        34         4        12       123        45 123456789       345  23456789 
+    ##    0.5010    0.2820    0.0527    0.0322    0.0272    0.0272    0.0199    0.0118 
     ##         3        56 
     ##    0.0116    0.0078 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                               0.86100                               0.03960 
+    ##                               0.86100                               0.03970 
     ##                              Roche454                               RT-qPCR 
-    ##                               0.03570                               0.01350 
+    ##                               0.03570                               0.01360 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
     ##                               0.01060                               0.01000 
     ##                           MGISEQ-2000                 BGISEQ-500 Sequencing 
-    ##                               0.00581                               0.00467 
+    ##                               0.00581                               0.00466 
     ##                             DNBSEQ-T7           Human Intestinal Tract Chip 
     ##                               0.00305                               0.00295
 
@@ -630,7 +630,7 @@ apply(exps[,div.cols], 2, table)
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1190   687     388             100      734
     ## increased     91     903   515     259              84      557
-    ## unchanged    445    3463  1777    1382             367     1764
+    ## unchanged    445    3464  1778    1382             368     1764
 
 Correspondence of Shannon diversity and Richness:
 
@@ -1043,7 +1043,7 @@ tabDiv(exps, "Shannon", "Condition")
     ## Squamous cell carcinoma                                           4
     ## Streptococcus pneumoniae                                          4
     ## Stroke                                                           16
-    ## Treatment                                                        10
+    ## Treatment                                                        11
     ## Tuberculosis                                                      0
     ## Acute respiratory failure                                         0
     ## Adenomyosis                                                       8
@@ -1298,7 +1298,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Squamous cell carcinoma                                       0.330     0.000
     ## Streptococcus pneumoniae                                      0.000     0.330
     ## Stroke                                                        0.110     0.000
-    ## Treatment                                                     0.280     0.170
+    ## Treatment                                                     0.260     0.160
     ## Tuberculosis                                                  0.380     0.620
     ## Acute respiratory failure                                     0.550     0.450
     ## Adenomyosis                                                   0.110     0.000
@@ -1547,7 +1547,7 @@ tabDiv(exps, "Shannon", "Condition", perc = TRUE)
     ## Squamous cell carcinoma                                       0.670
     ## Streptococcus pneumoniae                                      0.670
     ## Stroke                                                        0.890
-    ## Treatment                                                     0.560
+    ## Treatment                                                     0.580
     ## Tuberculosis                                                  0.000
     ## Acute respiratory failure                                     0.000
     ## Adenomyosis                                                   0.890
@@ -2311,7 +2311,7 @@ tabDiv(exps, "Shannon", "Body site")
 ```
 
     ##                                                 increased decreased unchanged
-    ## Feces                                                 432       757      2069
+    ## Feces                                                 432       757      2070
     ## Vagina                                                 64        15        86
     ## Posterior fornix of vagina                             23         2        12
     ## Sputum                                                  7        23        25
@@ -2639,7 +2639,7 @@ Number unique microbes contained in the signatures:
 (nuniq <- length(unique(unlist(sigs))))
 ```
 
-    ## [1] 8705
+    ## [1] 8721
 
 Development of unique microbes captured over time:
 
@@ -2696,7 +2696,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.993   9.000 467.000
+    ##   1.000   2.000   4.000   7.996   9.000 467.000
 
 ``` r
 
@@ -2711,7 +2711,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8099
+    ## [1] 8102
 
 ### Microbe co-occurrence
 
@@ -2745,15 +2745,15 @@ top20
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##               1869               1274               1154               1122 
+    ##               1869               1274               1155               1122 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##               1105               1098                951                947 
+    ##               1105               1098                952                946 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                915                907                803                791 
+    ##                915                907                802                790 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                656                655                620                620 
+    ##                656                654                620                619 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                593                566                563                544
+    ##                591                566                563                544
 
 Subset heatmaps to the top 20 genera most frequently reported as
 differentially abundant:
@@ -2794,13 +2794,13 @@ top20.up
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
     ##                949                657                603                394 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                682                497                394                310 
+    ##                682                497                395                310 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                419                483                500                411 
+    ##                419                483                500                412 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
     ##                299                407                266                213 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
-    ##                374                282                288                235
+    ##                372                282                288                235
 
 ``` r
 
@@ -2814,13 +2814,13 @@ top20.down
 
     ## 
     ##        Bacteroides    Bifidobacterium        Clostridium   Faecalibacterium 
-    ##                914                611                547                722 
+    ##                914                611                548                722 
     ##      Streptococcus            Blautia       Ruminococcus          Roseburia 
-    ##                417                595                552                631 
+    ##                417                595                552                630 
     ##          Alistipes    Parabacteroides      Lactobacillus         Prevotella 
-    ##                490                418                301                377 
+    ##                490                418                300                375 
     ##              Dorea        Akkermansia        Eubacterium        Lachnospira 
-    ##                351                244                348                401 
+    ##                351                243                348                400 
     ##        Veillonella        Collinsella Mediterraneibacter       Anaerostipes 
     ##                217                278                269                303
 
