@@ -20,7 +20,7 @@ full.dat <- bugsigdbr::importBugSigDB(version = "devel", cache = FALSE)
 dim(full.dat)
 ```
 
-    ## [1] 17873    57
+    ## [1] 17874    57
 
 ``` r
 
@@ -76,14 +76,14 @@ pmids <- unique(full.dat[,"PMID"])
 length(pmids)
 ```
 
-    ## [1] 2496
+    ## [1] 2497
 
 ``` r
 
 nrow(full.dat)
 ```
 
-    ## [1] 17873
+    ## [1] 17874
 
 ### Publication date of the curated papers:
 
@@ -114,7 +114,7 @@ dat <- full.dat[ind1 & ind2,]
 nrow(dat)
 ```
 
-    ## [1] 17873
+    ## [1] 17874
 
 Papers containing only empty UP and DOWN signatures (under curation?):
 
@@ -161,7 +161,7 @@ table(dat[["State"]])
 
     ## 
     ## Complete 
-    ##    17435
+    ##    17436
 
 Revisions stratified by editor. Signatures revised by several people are
 credited to each of them, and the WikiWorks maintenance accounts are
@@ -247,7 +247,7 @@ sort(lengths(sds), decreasing = FALSE)
     ##                                          cross-sectional observational, not case-control 
     ##                                                                                      604 
     ##                                                                             case-control 
-    ##                                                                                     1004
+    ##                                                                                     1005
 
 ## Experiment stats
 
@@ -309,7 +309,7 @@ sub.tab
     ## $`Host species`
     ## 
     ##           Homo sapiens           Mus musculus      Rattus norvegicus 
-    ##                   8885                   1089                    261 
+    ##                   8886                   1089                    261 
     ##  Sus scrofa domesticus Canis lupus familiaris          Not specified 
     ##                    143                    138                     43 
     ##             Bos taurus         Macaca mulatta             Ovis aries 
@@ -334,8 +334,8 @@ sub.tab
     ##                      6882                       486                       364 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                       167                       102                       101 
-    ##               Nasopharynx               Oral cavity                    Rectum 
-    ##                        85                        85                        83 
+    ##               Oral cavity               Nasopharynx                    Rectum 
+    ##                        86                        85                        83 
     ##                     Mouth 
     ##                        77 
     ## 
@@ -398,8 +398,8 @@ sub.tab
     ##                   0.62700                   0.04430                   0.03320 
     ## Subgingival dental plaque                    Caecum                     Colon 
     ##                   0.01520                   0.00929                   0.00920 
-    ##               Nasopharynx               Oral cavity                    Rectum 
-    ##                   0.00774                   0.00774                   0.00756 
+    ##               Oral cavity               Nasopharynx                    Rectum 
+    ##                   0.00783                   0.00774                   0.00756 
     ##                     Mouth 
     ##                   0.00701 
     ## 
@@ -437,8 +437,8 @@ ssize
     ## Min.                 0.0000             1.00000
     ## 1st Qu.             12.0000            10.00000
     ## Median              25.0000            22.00000
-    ## Mean               336.5201            66.33609
-    ## 3rd Qu.             54.0000            43.75000
+    ## Mean               336.4868            66.33369
+    ## 3rd Qu.             54.0000            44.00000
     ## Max.            308633.0000         10413.00000
     ## NA's              2145.0000          2133.00000
 
@@ -457,19 +457,19 @@ lab.tab
     ## $`Sequencing type`
     ## 
     ##        16S        WMS        PCR ITS / ITS2    RNA-Seq        18S 
-    ##       8631       1900         99         80         14          5 
+    ##       8632       1900         99         80         14          5 
     ## 
     ## $`16S variable region`
     ## 
     ##        34         4        12       123        45 123456789       345         3 
-    ##      4045      2278       426       260       220       220       161        94 
+    ##      4046      2278       426       260       220       220       161        94 
     ##  23456789        56 
     ##        93        63 
     ## 
     ## $`Sequencing platform`
     ## 
     ##                              Illumina                           Ion Torrent 
-    ##                                  9040                                   415 
+    ##                                  9041                                   415 
     ##                              Roche454                               RT-qPCR 
     ##                                   375                                   143 
     ##                              Nanopore PacBio Vega (VS)/Revio (RS)/Sequel II 
@@ -629,8 +629,8 @@ apply(exps[,div.cols], 2, table)
 
     ##           Pielou Shannon Chao1 Simpson Inverse Simpson Richness
     ## decreased    105    1189   687     388             100      734
-    ## increased     91     903   515     259              84      557
-    ## unchanged    439    3459  1772    1375             364     1757
+    ## increased     91     903   515     259              84      556
+    ## unchanged    439    3459  1772    1375             364     1758
 
 Correspondence of Shannon diversity and Richness:
 
@@ -643,7 +643,7 @@ table(exps$Shannon, exps$Richness)
     ##             decreased increased unchanged
     ##   decreased       401        20        91
     ##   increased        15       278        87
-    ##   unchanged       173       137      1426
+    ##   unchanged       173       136      1427
 
 Conditions with consistently increased or decreased alpha diversity:
 
@@ -1759,7 +1759,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Biological sex                                                    0         1
     ## Bone density                                                      0         1
     ## Breastfeeding duration                                            2         3
-    ## Cesarean section                                                  3         2
     ## Chronic periodontitis                                             1         0
     ## Clinical treatment                                                0         1
     ## Coccidiosis                                                       0         1
@@ -1794,6 +1793,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Attention deficit-hyperactivity disorder                          0         0
     ## Bacterial vaginosis                                               1         1
     ## Cervical cancer                                                   2         2
+    ## Cesarean section                                                  2         2
     ## Chlamydia trachomatis                                             1         1
     ## Constipation                                                      7         7
     ## Diabetes mellitus                                                 0         0
@@ -1918,7 +1918,6 @@ tabDiv(exps, "Richness", "Condition")
     ## Biological sex                                                   11
     ## Bone density                                                      5
     ## Breastfeeding duration                                            8
-    ## Cesarean section                                                 18
     ## Chronic periodontitis                                             6
     ## Clinical treatment                                                9
     ## Coccidiosis                                                       4
@@ -1953,6 +1952,7 @@ tabDiv(exps, "Richness", "Condition")
     ## Attention deficit-hyperactivity disorder                          5
     ## Bacterial vaginosis                                               3
     ## Cervical cancer                                                   4
+    ## Cesarean section                                                 19
     ## Chlamydia trachomatis                                             3
     ## Constipation                                                     12
     ## Diabetes mellitus                                                 6
@@ -2083,7 +2083,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Biological sex                                                0.000     0.083
     ## Bone density                                                  0.000     0.170
     ## Breastfeeding duration                                        0.150     0.230
-    ## Cesarean section                                              0.130     0.087
     ## Chronic periodontitis                                         0.140     0.000
     ## Clinical treatment                                            0.000     0.100
     ## Coccidiosis                                                   0.000     0.200
@@ -2118,6 +2117,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Attention deficit-hyperactivity disorder                      0.000     0.000
     ## Bacterial vaginosis                                           0.200     0.200
     ## Cervical cancer                                               0.250     0.250
+    ## Cesarean section                                              0.087     0.087
     ## Chlamydia trachomatis                                         0.200     0.200
     ## Constipation                                                  0.270     0.270
     ## Diabetes mellitus                                             0.000     0.000
@@ -2242,7 +2242,6 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Biological sex                                                 0.92
     ## Bone density                                                   0.83
     ## Breastfeeding duration                                         0.62
-    ## Cesarean section                                               0.78
     ## Chronic periodontitis                                          0.86
     ## Clinical treatment                                             0.90
     ## Coccidiosis                                                    0.80
@@ -2277,6 +2276,7 @@ tabDiv(exps, "Richness", "Condition", perc = TRUE)
     ## Attention deficit-hyperactivity disorder                       1.00
     ## Bacterial vaginosis                                            0.60
     ## Cervical cancer                                                0.50
+    ## Cesarean section                                               0.83
     ## Chlamydia trachomatis                                          0.60
     ## Constipation                                                   0.46
     ## Diabetes mellitus                                              1.00
@@ -2532,6 +2532,7 @@ tabDiv(exps, "Richness", "Body site")
     ## Ear                                  2         0         3
     ## Esophagus                            0         2         4
     ## Lung                                 0         2         4
+    ## Meconium                             2         4        18
     ## Semen                                1         3         3
     ## Surface of tongue                    4         2         1
     ## Tongue                               2         4         7
@@ -2542,7 +2543,6 @@ tabDiv(exps, "Richness", "Body site")
     ## Endometrium                          1         0        16
     ## feces                                1         2         4
     ## Intestine                            2         1        16
-    ## Meconium                             3         4        17
     ## Saliva                              29        30       114
     ## Vagina,Uterine cervix                1         0        11
     ## Blood plasma                         0         0         7
@@ -2595,6 +2595,7 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## Ear                              0.400     0.000      0.60
     ## Esophagus                        0.000     0.330      0.67
     ## Lung                             0.000     0.330      0.67
+    ## Meconium                         0.083     0.170      0.75
     ## Semen                            0.140     0.430      0.43
     ## Surface of tongue                0.570     0.290      0.14
     ## Tongue                           0.150     0.310      0.54
@@ -2605,7 +2606,6 @@ tabDiv(exps, "Richness", "Body site", perc = TRUE)
     ## Endometrium                      0.059     0.000      0.94
     ## feces                            0.140     0.290      0.57
     ## Intestine                        0.110     0.053      0.84
-    ## Meconium                         0.120     0.170      0.71
     ## Saliva                           0.170     0.170      0.66
     ## Vagina,Uterine cervix            0.083     0.000      0.92
     ## Blood plasma                     0.000     0.000      1.00
@@ -2694,7 +2694,7 @@ summary(lengths(sigs))
 ```
 
     ##    Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-    ##   1.000   2.000   4.000   7.998   9.000 467.000
+    ##   1.000   2.000   4.000   7.999   9.000 467.000
 
 ``` r
 
@@ -2709,7 +2709,7 @@ gghistogram(lengths(sigs), bins = 30, ylab = "number of signatures",
 sum(lengths(sigs) > 4)
 ```
 
-    ## [1] 8101
+    ## [1] 8102
 
 ### Microbe co-occurrence
 
